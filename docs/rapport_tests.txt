@@ -1,0 +1,60 @@
+backend/tests/test_api.py::test_health PASSED
+backend/tests/test_api.py::test_format_erreur_homogene PASSED
+backend/tests/test_api.py::test_sans_jeton_401 PASSED
+backend/tests/test_api.py::test_jeton_invalide_401 PASSED
+backend/tests/test_api.py::test_jeton_expire_401 PASSED
+backend/tests/test_api.py::test_jeton_signature_falsifiee_401 PASSED
+backend/tests/test_api.py::test_login_invalide_puis_blocage_force_brute PASSED
+backend/tests/test_api.py::test_me PASSED
+backend/tests/test_api.py::test_import_reserve_admin PASSED
+backend/tests/test_api.py::test_import_valeurs_hors_echelle_et_doublons PASSED
+backend/tests/test_api.py::test_import_extension_taille_et_contenu PASSED
+backend/tests/test_api.py::test_import_complet_et_doublon_en_base PASSED
+backend/tests/test_api.py::test_statistiques_coherentes_avec_pandas PASSED
+backend/tests/test_api.py::test_filtres_et_agregations PASSED
+backend/tests/test_api.py::test_parametres_invalides_422 PASSED
+backend/tests/test_api.py::test_enseignant_groupe_non_autorise_403 PASSED
+backend/tests/test_api.py::test_enseignant_perimetre_restreint PASSED
+backend/tests/test_api.py::test_fiche_autorisee PASSED
+backend/tests/test_api.py::test_audit_reserve_admin PASSED
+backend/tests/test_api.py::test_prediction_par_etudiant PASSED
+backend/tests/test_api.py::test_prediction_indicateurs_cas_extremes PASSED
+backend/tests/test_api.py::test_prediction_monotone_sur_la_moyenne PASSED
+backend/tests/test_api.py::test_prediction_entree_non_exploitable PASSED
+backend/tests/test_api.py::test_evaluation_jeu_separe PASSED
+backend/tests/test_api.py::test_vue_risques_lot PASSED
+backend/tests/test_api.py::test_modele_indisponible_503 PASSED
+backend/tests/test_api.py::test_export_sans_donnees_identifiantes PASSED
+backend/tests/test_api.py::test_export_perimetre_enseignant PASSED
+backend/tests/test_api.py::test_quota_depasse_429 PASSED
+backend/tests/test_api.py::test_aucun_secret_dans_les_logs PASSED
+backend/tests/test_api.py::test_temps_de_reponse PASSED
+backend/tests/test_api.py::test_noms_absents_des_exports_et_du_journal PASSED
+backend/tests/test_api.py::test_liste_enseignant_ne_montre_que_ses_etudiants PASSED
+backend/tests/test_api.py::test_catalogue_des_cours PASSED
+backend/tests/test_api.py::test_export_pdf_agrege_sans_identifiant PASSED
+backend/tests/test_api.py::test_export_pdf_perimetre_enseignant PASSED
+backend/tests/test_unitaires.py::test_ligne_valide_et_note_finale PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,21,10,0,0.5-hors \xe9chelle] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,-0.5,10,0,0.5-hors \xe9chelle] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,,10,0,0.5-manquante] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,abc,10,0,0.5-n'est pas un nombre] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,10,10,2.5,0.5-entier] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S1,Maths,10,10,0,1.5-hors \xe9chelle] PASSED
+backend/tests/test_unitaires.py::test_rejets[1234,G1,S1,Maths,10,10,0,0.5-etudiant_id] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,Groupe1,S1,Maths,10,10,0,0.5-groupe] PASSED
+backend/tests/test_unitaires.py::test_rejets[ETU-0001,G1,S8,Maths,10,10,0,0.5-semestre] PASSED
+backend/tests/test_unitaires.py::test_doublon_dans_fichier_et_en_base PASSED
+backend/tests/test_unitaires.py::test_virgule_decimale_acceptee PASSED
+backend/tests/test_unitaires.py::test_fichier_invalide[-vide] PASSED
+backend/tests/test_unitaires.py::test_fichier_invalide[etudiant_id,groupe\nETU-0001,G1\n-Colonnes manquantes] PASSED
+backend/tests/test_unitaires.py::test_fichier_invalide[etudiant_id,groupe,semestre,matiere,note_cc,note_examen,absences,taux_devoirs\n-aucune ligne] PASSED
+backend/tests/test_unitaires.py::test_fichier_invalide[\xe9\n-UTF-8] PASSED
+backend/tests/test_unitaires.py::test_indicateurs_exacts PASSED
+backend/tests/test_unitaires.py::test_distribution_inclut_20 PASSED
+backend/tests/test_unitaires.py::test_masquage_petits_effectifs PASSED
+backend/tests/test_unitaires.py::test_indicateurs_vides PASSED
+backend/tests/test_unitaires.py::test_features_et_cible PASSED
+backend/tests/test_unitaires.py::test_moyenne_ponderee_par_coefficient PASSED
+backend/tests/test_unitaires.py::test_abandon_compte_comme_risque PASSED
+============================= 59 passed in 10.91s ==============================

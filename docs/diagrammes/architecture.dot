@@ -1,0 +1,15 @@
+digraph G {
+  rankdir=LR; bgcolor="white"; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#1f4e8c"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  user [label="Enseignant\nResponsable\nAdministrateur", shape=box, fillcolor="#fff4e0", color="#c07a00"];
+  subgraph cluster_ui { label="Présentation"; style="rounded"; color="#999999"; ui [label="Interface Streamlit\n(tableau de bord, fiches,\nrisque, import, rapports)"]; }
+  subgraph cluster_api { label="API REST FastAPI /api/v1"; style="rounded"; color="#999999";
+    sec [label="Sécurité\nJWT · RBAC · quotas\nanti-force brute · audit"];
+    routes [label="Routes\nauth · imports · étudiants\nstatistiques · risque · rapports"];
+    svc [label="Services métier\nvalidation CSV\ncalcul des indicateurs"];
+    ia [label="Service IA\nfeatures · régression logistique\nexplication · pistes"];
+  }
+  db [label="SQLite\nnotes · users · imports\npredictions · audit_log", shape=cylinder, fillcolor="#e8f5e9", color="#2e7d32"];
+  model [label="model.joblib\nevaluation.json", shape=note, fillcolor="#f3e5f5", color="#6a1b9a"];
+  train [label="train.py\n(découpage temporel,\nbaseline, métriques)", shape=box, fillcolor="#f3e5f5", color="#6a1b9a"];
+  user -> ui [label="HTTPS"]; ui -> sec [label="JSON + Bearer"]; sec -> routes; routes -> svc; routes -> ia; svc -> db; ia -> db [style=dashed, label="lecture"]; ia -> model [label="chargement"]; train -> model [label="sauvegarde"];
+}

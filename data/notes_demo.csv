@@ -1,0 +1,2797 @@
+etudiant_id,groupe,semestre,matiere,note_cc,note_examen,absences,taux_devoirs
+ETU-0001,G1,S1,Analyse 1,14.5,12.25,1,0.67
+ETU-0001,G1,S1,Algèbre linéaire,16.0,15.0,0,1.0
+ETU-0001,G1,S1,Algorithmique et programmation C,13.75,12.0,2,0.83
+ETU-0001,G1,S1,Architecture des ordinateurs,17.25,14.0,0,1.0
+ETU-0001,G1,S1,Anglais 1,17.75,17.0,0,1.0
+ETU-0001,G1,S1,Techniques d'expression,15.75,12.0,1,0.75
+ETU-0001,G1,S2,Analyse 2,16.75,14.5,2,1.0
+ETU-0001,G1,S2,Probabilités et statistiques,13.25,13.75,2,0.8
+ETU-0001,G1,S2,Structures de données,14.5,17.25,1,0.83
+ETU-0001,G1,S2,Systèmes d'exploitation,12.5,13.0,1,1.0
+ETU-0001,G1,S2,Anglais 2,17.75,17.25,1,1.0
+ETU-0001,G1,S2,Gestion de projet,17.75,14.75,0,1.0
+ETU-0001,G1,S3,Bases de données,15.5,12.25,1,1.0
+ETU-0001,G1,S3,Réseaux informatiques,13.25,13.5,2,0.8
+ETU-0001,G1,S3,Programmation orientée objet,14.5,11.0,1,1.0
+ETU-0001,G1,S3,Recherche opérationnelle,15.75,15.5,1,1.0
+ETU-0001,G1,S3,Anglais 3,16.0,14.0,1,1.0
+ETU-0001,G1,S3,Économie de l'entreprise,13.25,11.25,1,1.0
+ETU-0001,G1,S4,Développement web,13.75,14.75,1,0.5
+ETU-0001,G1,S4,Génie logiciel,13.5,13.0,1,1.0
+ETU-0001,G1,S4,Administration systèmes,15.0,13.5,1,1.0
+ETU-0001,G1,S4,Introduction à l'apprentissage automatique,14.5,11.75,0,0.67
+ETU-0001,G1,S4,Anglais 4,18.0,13.75,0,0.75
+ETU-0001,G1,S4,Droit du numérique,15.5,17.0,0,1.0
+ETU-0002,G1,S1,Analyse 1,11.5,12.5,0,0.33
+ETU-0002,G1,S1,Algèbre linéaire,18.5,13.5,1,0.8
+ETU-0002,G1,S1,Algorithmique et programmation C,11.75,8.0,4,0.67
+ETU-0002,G1,S1,Architecture des ordinateurs,12.0,13.5,2,0.8
+ETU-0002,G1,S1,Anglais 1,11.25,7.75,3,1.0
+ETU-0002,G1,S1,Techniques d'expression,13.25,15.5,2,0.75
+ETU-0002,G1,S2,Analyse 2,12.75,17.5,2,1.0
+ETU-0002,G1,S2,Probabilités et statistiques,11.75,14.25,3,0.6
+ETU-0002,G1,S2,Structures de données,11.25,8.5,2,0.67
+ETU-0002,G1,S2,Systèmes d'exploitation,10.0,7.75,1,1.0
+ETU-0002,G1,S2,Anglais 2,11.5,9.75,3,0.5
+ETU-0002,G1,S2,Gestion de projet,13.25,10.75,1,0.75
+ETU-0002,G1,S3,Bases de données,8.75,13.25,2,0.5
+ETU-0002,G1,S3,Réseaux informatiques,11.0,13.75,3,1.0
+ETU-0002,G1,S3,Programmation orientée objet,10.75,12.5,4,1.0
+ETU-0002,G1,S3,Recherche opérationnelle,13.25,13.0,5,0.8
+ETU-0002,G1,S3,Anglais 3,14.25,7.25,0,1.0
+ETU-0002,G1,S3,Économie de l'entreprise,11.25,9.75,1,0.75
+ETU-0002,G1,S4,Développement web,13.5,10.25,1,1.0
+ETU-0002,G1,S4,Génie logiciel,12.75,13.5,1,0.8
+ETU-0002,G1,S4,Administration systèmes,10.25,10.0,1,0.6
+ETU-0002,G1,S4,Introduction à l'apprentissage automatique,13.5,12.75,2,1.0
+ETU-0002,G1,S4,Anglais 4,10.25,9.5,3,0.75
+ETU-0002,G1,S4,Droit du numérique,12.5,13.5,1,0.75
+ETU-0003,G1,S1,Analyse 1,4.5,2.75,3,0.83
+ETU-0003,G1,S1,Algèbre linéaire,4.75,4.5,4,1.0
+ETU-0003,G1,S1,Algorithmique et programmation C,7.75,7.5,1,0.5
+ETU-0003,G1,S1,Architecture des ordinateurs,9.5,8.5,5,1.0
+ETU-0003,G1,S1,Anglais 1,9.25,9.0,0,1.0
+ETU-0003,G1,S1,Techniques d'expression,12.0,9.5,0,0.75
+ETU-0003,G1,S2,Analyse 2,6.25,9.75,5,1.0
+ETU-0003,G1,S2,Probabilités et statistiques,5.5,2.75,3,0.8
+ETU-0003,G1,S2,Structures de données,10.25,4.0,5,1.0
+ETU-0003,G1,S2,Systèmes d'exploitation,6.25,5.75,4,0.4
+ETU-0003,G1,S2,Anglais 2,8.0,6.75,2,0.75
+ETU-0003,G1,S2,Gestion de projet,12.5,2.75,2,0.75
+ETU-0003,G1,S3,Bases de données,9.25,11.25,1,0.67
+ETU-0003,G1,S3,Réseaux informatiques,8.25,7.25,2,0.8
+ETU-0003,G1,S3,Programmation orientée objet,11.25,9.25,4,0.83
+ETU-0003,G1,S3,Recherche opérationnelle,7.0,9.0,2,0.8
+ETU-0003,G1,S3,Anglais 3,7.0,6.25,2,0.5
+ETU-0003,G1,S3,Économie de l'entreprise,7.25,9.75,1,0.5
+ETU-0003,G1,S4,Développement web,11.25,5.25,1,0.67
+ETU-0003,G1,S4,Génie logiciel,8.25,11.25,1,0.4
+ETU-0003,G1,S4,Administration systèmes,6.75,7.25,3,0.6
+ETU-0003,G1,S4,Introduction à l'apprentissage automatique,6.75,7.75,3,1.0
+ETU-0003,G1,S4,Anglais 4,8.75,7.0,2,0.75
+ETU-0003,G1,S4,Droit du numérique,6.0,6.5,2,0.75
+ETU-0004,G1,S1,Analyse 1,9.5,9.25,1,1.0
+ETU-0004,G1,S1,Algèbre linéaire,12.5,7.25,0,1.0
+ETU-0004,G1,S1,Algorithmique et programmation C,9.25,7.25,0,0.83
+ETU-0004,G1,S1,Architecture des ordinateurs,11.0,12.75,1,1.0
+ETU-0004,G1,S1,Anglais 1,11.75,14.75,1,0.75
+ETU-0004,G1,S1,Techniques d'expression,13.0,8.25,0,1.0
+ETU-0004,G1,S2,Analyse 2,10.0,10.75,0,1.0
+ETU-0004,G1,S2,Probabilités et statistiques,9.0,4.75,1,1.0
+ETU-0004,G1,S2,Structures de données,11.5,11.0,1,1.0
+ETU-0004,G1,S2,Systèmes d'exploitation,10.5,10.75,2,1.0
+ETU-0004,G1,S2,Anglais 2,10.25,9.5,0,1.0
+ETU-0004,G1,S2,Gestion de projet,10.25,10.75,0,1.0
+ETU-0004,G1,S3,Bases de données,9.0,4.75,0,1.0
+ETU-0004,G1,S3,Réseaux informatiques,10.75,10.25,0,1.0
+ETU-0004,G1,S3,Programmation orientée objet,12.0,13.75,0,1.0
+ETU-0004,G1,S3,Recherche opérationnelle,11.25,7.5,0,1.0
+ETU-0004,G1,S3,Anglais 3,13.5,14.75,0,1.0
+ETU-0004,G1,S3,Économie de l'entreprise,9.75,11.25,0,1.0
+ETU-0004,G1,S4,Développement web,11.5,10.5,0,1.0
+ETU-0004,G1,S4,Génie logiciel,12.75,11.75,1,0.8
+ETU-0004,G1,S4,Administration systèmes,9.5,13.0,2,1.0
+ETU-0004,G1,S4,Introduction à l'apprentissage automatique,12.25,10.0,1,0.67
+ETU-0004,G1,S4,Anglais 4,16.25,11.75,0,1.0
+ETU-0004,G1,S4,Droit du numérique,10.5,11.25,0,1.0
+ETU-0005,G1,S1,Analyse 1,12.25,9.5,2,0.67
+ETU-0005,G1,S1,Algèbre linéaire,12.25,9.25,3,0.6
+ETU-0005,G1,S1,Algorithmique et programmation C,12.0,16.75,3,0.83
+ETU-0005,G1,S1,Architecture des ordinateurs,12.25,12.25,2,0.6
+ETU-0005,G1,S1,Anglais 1,10.5,11.5,1,0.75
+ETU-0005,G1,S1,Techniques d'expression,14.0,13.25,3,0.75
+ETU-0005,G1,S2,Analyse 2,13.75,6.75,2,1.0
+ETU-0005,G1,S2,Probabilités et statistiques,9.75,14.0,0,0.6
+ETU-0005,G1,S2,Structures de données,9.5,3.75,1,0.67
+ETU-0005,G1,S2,Systèmes d'exploitation,10.5,7.25,5,0.2
+ETU-0005,G1,S2,Anglais 2,10.75,10.25,2,0.75
+ETU-0005,G1,S2,Gestion de projet,14.75,14.5,0,1.0
+ETU-0005,G1,S3,Bases de données,14.0,10.0,2,0.67
+ETU-0005,G1,S3,Réseaux informatiques,14.5,11.0,1,0.8
+ETU-0005,G1,S3,Programmation orientée objet,12.25,9.25,2,0.83
+ETU-0005,G1,S3,Recherche opérationnelle,10.25,13.0,3,1.0
+ETU-0005,G1,S3,Anglais 3,8.25,8.75,1,0.75
+ETU-0005,G1,S3,Économie de l'entreprise,14.0,11.75,0,0.5
+ETU-0005,G1,S4,Développement web,14.5,13.0,2,0.83
+ETU-0005,G1,S4,Génie logiciel,15.75,11.0,1,0.6
+ETU-0005,G1,S4,Administration systèmes,10.25,7.75,3,0.8
+ETU-0005,G1,S4,Introduction à l'apprentissage automatique,10.75,10.75,2,0.83
+ETU-0005,G1,S4,Anglais 4,10.5,12.25,3,0.75
+ETU-0005,G1,S4,Droit du numérique,13.0,14.25,0,1.0
+ETU-0006,G1,S1,Analyse 1,3.75,3.5,4,0.5
+ETU-0006,G1,S1,Algèbre linéaire,8.5,10.75,3,0.4
+ETU-0006,G1,S1,Algorithmique et programmation C,9.75,11.75,3,0.67
+ETU-0006,G1,S1,Architecture des ordinateurs,12.5,4.5,6,0.8
+ETU-0006,G1,S1,Anglais 1,7.75,9.0,0,0.5
+ETU-0006,G1,S1,Techniques d'expression,10.25,6.75,1,0.25
+ETU-0007,G1,S1,Analyse 1,9.0,6.0,3,0.67
+ETU-0007,G1,S1,Algèbre linéaire,10.0,13.0,3,1.0
+ETU-0007,G1,S1,Algorithmique et programmation C,12.5,9.5,4,1.0
+ETU-0007,G1,S1,Architecture des ordinateurs,12.25,14.75,0,0.8
+ETU-0007,G1,S1,Anglais 1,14.25,16.25,0,0.5
+ETU-0007,G1,S1,Techniques d'expression,9.75,8.25,0,0.75
+ETU-0007,G1,S2,Analyse 2,11.75,14.25,2,0.67
+ETU-0007,G1,S2,Probabilités et statistiques,11.5,11.75,1,0.8
+ETU-0007,G1,S2,Structures de données,8.0,10.0,8,0.67
+ETU-0007,G1,S2,Systèmes d'exploitation,11.25,14.25,4,0.8
+ETU-0007,G1,S2,Anglais 2,13.0,9.25,0,1.0
+ETU-0007,G1,S2,Gestion de projet,10.0,5.25,2,0.75
+ETU-0007,G1,S3,Bases de données,8.0,10.5,5,0.83
+ETU-0007,G1,S3,Réseaux informatiques,11.75,10.0,2,0.6
+ETU-0007,G1,S3,Programmation orientée objet,13.25,11.25,2,0.83
+ETU-0007,G1,S3,Recherche opérationnelle,11.0,9.75,4,0.8
+ETU-0007,G1,S3,Anglais 3,11.75,12.5,3,0.75
+ETU-0007,G1,S3,Économie de l'entreprise,8.25,6.75,2,0.5
+ETU-0007,G1,S4,Développement web,12.5,10.0,3,0.5
+ETU-0007,G1,S4,Génie logiciel,10.5,8.75,0,0.4
+ETU-0007,G1,S4,Administration systèmes,10.75,10.5,1,1.0
+ETU-0007,G1,S4,Introduction à l'apprentissage automatique,9.25,9.5,2,1.0
+ETU-0007,G1,S4,Anglais 4,10.25,11.75,0,0.75
+ETU-0007,G1,S4,Droit du numérique,9.75,10.0,1,0.75
+ETU-0008,G1,S1,Analyse 1,8.5,7.5,2,0.83
+ETU-0008,G1,S1,Algèbre linéaire,12.25,7.0,1,0.8
+ETU-0008,G1,S1,Algorithmique et programmation C,10.5,10.25,3,0.67
+ETU-0008,G1,S1,Architecture des ordinateurs,10.75,11.0,1,0.4
+ETU-0008,G1,S1,Anglais 1,7.75,12.5,0,1.0
+ETU-0008,G1,S1,Techniques d'expression,10.5,12.5,2,0.75
+ETU-0008,G1,S2,Analyse 2,10.75,8.75,3,0.67
+ETU-0008,G1,S2,Probabilités et statistiques,14.75,13.25,1,0.8
+ETU-0008,G1,S2,Structures de données,12.0,10.75,3,0.83
+ETU-0008,G1,S2,Systèmes d'exploitation,12.25,11.25,1,0.8
+ETU-0008,G1,S2,Anglais 2,11.5,9.0,0,1.0
+ETU-0008,G1,S2,Gestion de projet,17.0,16.0,2,0.75
+ETU-0008,G1,S3,Bases de données,11.75,10.0,0,0.83
+ETU-0008,G1,S3,Réseaux informatiques,10.5,13.5,4,1.0
+ETU-0008,G1,S3,Programmation orientée objet,12.5,11.0,1,1.0
+ETU-0008,G1,S3,Recherche opérationnelle,11.5,8.75,1,0.8
+ETU-0008,G1,S3,Anglais 3,12.0,6.0,1,1.0
+ETU-0008,G1,S3,Économie de l'entreprise,16.0,15.5,0,0.75
+ETU-0008,G1,S4,Développement web,13.75,13.0,1,0.83
+ETU-0008,G1,S4,Génie logiciel,9.75,9.5,2,0.4
+ETU-0008,G1,S4,Administration systèmes,10.75,7.75,0,0.6
+ETU-0008,G1,S4,Introduction à l'apprentissage automatique,10.0,10.0,0,0.67
+ETU-0008,G1,S4,Anglais 4,9.25,12.0,0,0.5
+ETU-0008,G1,S4,Droit du numérique,10.75,6.5,2,0.5
+ETU-0009,G1,S1,Analyse 1,10.25,9.5,2,0.83
+ETU-0009,G1,S1,Algèbre linéaire,11.25,15.0,0,0.8
+ETU-0009,G1,S1,Algorithmique et programmation C,12.75,11.75,0,0.83
+ETU-0009,G1,S1,Architecture des ordinateurs,15.0,10.75,0,1.0
+ETU-0009,G1,S1,Anglais 1,13.5,15.0,0,0.75
+ETU-0009,G1,S1,Techniques d'expression,11.0,10.5,0,1.0
+ETU-0009,G1,S2,Analyse 2,12.5,11.5,1,1.0
+ETU-0009,G1,S2,Probabilités et statistiques,11.0,10.75,1,1.0
+ETU-0009,G1,S2,Structures de données,13.75,9.5,2,1.0
+ETU-0009,G1,S2,Systèmes d'exploitation,9.25,6.5,4,0.8
+ETU-0009,G1,S2,Anglais 2,14.75,13.75,0,1.0
+ETU-0009,G1,S2,Gestion de projet,8.0,5.75,2,0.25
+ETU-0009,G1,S3,Bases de données,10.5,10.0,2,1.0
+ETU-0009,G1,S3,Réseaux informatiques,13.5,11.25,1,1.0
+ETU-0009,G1,S3,Programmation orientée objet,12.0,13.25,3,0.83
+ETU-0009,G1,S3,Recherche opérationnelle,13.5,11.75,1,1.0
+ETU-0009,G1,S3,Anglais 3,17.75,12.5,0,0.5
+ETU-0009,G1,S3,Économie de l'entreprise,10.5,9.0,0,1.0
+ETU-0009,G1,S4,Développement web,16.0,13.5,2,0.67
+ETU-0009,G1,S4,Génie logiciel,13.75,11.0,0,1.0
+ETU-0009,G1,S4,Administration systèmes,12.5,15.75,2,0.8
+ETU-0009,G1,S4,Introduction à l'apprentissage automatique,12.0,11.25,1,0.83
+ETU-0009,G1,S4,Anglais 4,16.25,16.75,0,0.5
+ETU-0009,G1,S4,Droit du numérique,9.75,10.0,0,1.0
+ETU-0010,G1,S1,Analyse 1,7.0,7.5,6,0.67
+ETU-0010,G1,S1,Algèbre linéaire,11.75,10.75,0,0.6
+ETU-0010,G1,S1,Algorithmique et programmation C,19.0,14.25,1,0.67
+ETU-0010,G1,S1,Architecture des ordinateurs,16.75,12.75,2,1.0
+ETU-0010,G1,S1,Anglais 1,13.75,14.0,1,1.0
+ETU-0010,G1,S1,Techniques d'expression,17.0,15.0,0,0.75
+ETU-0010,G1,S2,Analyse 2,16.0,12.0,1,0.67
+ETU-0010,G1,S2,Probabilités et statistiques,15.5,10.0,2,0.8
+ETU-0010,G1,S2,Structures de données,16.75,16.5,1,0.83
+ETU-0010,G1,S2,Systèmes d'exploitation,15.0,13.0,1,0.6
+ETU-0010,G1,S2,Anglais 2,18.0,17.0,0,0.5
+ETU-0010,G1,S2,Gestion de projet,18.75,16.5,1,0.75
+ETU-0010,G1,S3,Bases de données,17.25,15.0,1,1.0
+ETU-0010,G1,S3,Réseaux informatiques,15.25,16.25,0,0.8
+ETU-0010,G1,S3,Programmation orientée objet,19.5,14.75,0,1.0
+ETU-0010,G1,S3,Recherche opérationnelle,13.5,13.75,2,1.0
+ETU-0010,G1,S3,Anglais 3,17.25,15.75,0,1.0
+ETU-0010,G1,S3,Économie de l'entreprise,18.5,11.5,2,1.0
+ETU-0010,G1,S4,Développement web,18.5,15.75,3,0.83
+ETU-0010,G1,S4,Génie logiciel,15.5,15.25,3,1.0
+ETU-0010,G1,S4,Administration systèmes,16.75,15.75,2,0.8
+ETU-0010,G1,S4,Introduction à l'apprentissage automatique,15.0,13.0,2,0.83
+ETU-0010,G1,S4,Anglais 4,15.0,16.0,1,1.0
+ETU-0010,G1,S4,Droit du numérique,13.25,13.5,2,0.25
+ETU-0011,G1,S1,Analyse 1,17.25,12.5,1,0.67
+ETU-0011,G1,S1,Algèbre linéaire,17.0,18.25,0,1.0
+ETU-0011,G1,S1,Algorithmique et programmation C,18.0,17.75,0,0.67
+ETU-0011,G1,S1,Architecture des ordinateurs,20.0,20.0,6,1.0
+ETU-0011,G1,S1,Anglais 1,20.0,17.0,1,0.5
+ETU-0011,G1,S1,Techniques d'expression,19.5,18.25,0,0.75
+ETU-0011,G1,S2,Analyse 2,14.0,13.75,1,0.83
+ETU-0011,G1,S2,Probabilités et statistiques,14.0,16.75,2,0.8
+ETU-0011,G1,S2,Structures de données,20.0,20.0,1,0.67
+ETU-0011,G1,S2,Systèmes d'exploitation,19.5,18.5,2,0.8
+ETU-0011,G1,S2,Anglais 2,14.75,13.75,1,0.5
+ETU-0011,G1,S2,Gestion de projet,20.0,17.25,1,1.0
+ETU-0011,G1,S3,Bases de données,17.5,17.5,5,1.0
+ETU-0011,G1,S3,Réseaux informatiques,18.75,15.75,0,1.0
+ETU-0011,G1,S3,Programmation orientée objet,18.5,20.0,4,1.0
+ETU-0011,G1,S3,Recherche opérationnelle,12.0,12.0,1,1.0
+ETU-0011,G1,S3,Anglais 3,18.75,14.75,1,0.5
+ETU-0011,G1,S3,Économie de l'entreprise,18.75,17.0,2,1.0
+ETU-0011,G1,S4,Développement web,19.0,19.25,1,1.0
+ETU-0011,G1,S4,Génie logiciel,20.0,19.75,0,1.0
+ETU-0011,G1,S4,Administration systèmes,17.0,14.0,1,0.4
+ETU-0011,G1,S4,Introduction à l'apprentissage automatique,13.5,15.5,1,0.83
+ETU-0011,G1,S4,Anglais 4,14.5,14.25,2,1.0
+ETU-0011,G1,S4,Droit du numérique,15.5,13.75,0,0.75
+ETU-0012,G1,S1,Analyse 1,14.25,13.75,4,0.67
+ETU-0012,G1,S1,Algèbre linéaire,16.0,11.5,2,0.8
+ETU-0012,G1,S1,Algorithmique et programmation C,14.25,14.5,1,1.0
+ETU-0012,G1,S1,Architecture des ordinateurs,16.25,18.75,3,1.0
+ETU-0012,G1,S1,Anglais 1,15.75,17.75,1,0.5
+ETU-0012,G1,S1,Techniques d'expression,13.75,17.5,2,1.0
+ETU-0012,G1,S2,Analyse 2,13.25,11.5,2,0.83
+ETU-0012,G1,S2,Probabilités et statistiques,18.75,14.5,2,1.0
+ETU-0012,G1,S2,Structures de données,14.75,12.0,4,0.83
+ETU-0012,G1,S2,Systèmes d'exploitation,12.75,9.25,1,1.0
+ETU-0012,G1,S2,Anglais 2,14.0,15.75,0,0.5
+ETU-0012,G1,S2,Gestion de projet,11.25,12.75,2,0.0
+ETU-0012,G1,S3,Bases de données,12.0,9.75,5,0.83
+ETU-0012,G1,S3,Réseaux informatiques,12.75,12.25,3,0.2
+ETU-0012,G1,S3,Programmation orientée objet,15.75,14.75,4,0.83
+ETU-0012,G1,S3,Recherche opérationnelle,11.75,15.75,1,0.4
+ETU-0012,G1,S3,Anglais 3,13.75,11.5,2,0.75
+ETU-0012,G1,S3,Économie de l'entreprise,11.0,14.25,4,0.75
+ETU-0012,G1,S4,Développement web,15.25,12.75,5,0.67
+ETU-0012,G1,S4,Génie logiciel,16.25,13.5,1,0.8
+ETU-0012,G1,S4,Administration systèmes,13.25,11.75,2,0.6
+ETU-0012,G1,S4,Introduction à l'apprentissage automatique,12.25,11.25,6,0.33
+ETU-0012,G1,S4,Anglais 4,11.75,12.0,0,0.25
+ETU-0012,G1,S4,Droit du numérique,12.25,15.75,2,1.0
+ETU-0013,G1,S1,Analyse 1,12.75,10.5,4,0.83
+ETU-0013,G1,S1,Algèbre linéaire,8.25,11.0,0,0.6
+ETU-0013,G1,S1,Algorithmique et programmation C,7.0,4.0,5,0.5
+ETU-0013,G1,S1,Architecture des ordinateurs,5.75,9.25,2,0.6
+ETU-0013,G1,S1,Anglais 1,5.5,6.0,1,0.75
+ETU-0013,G1,S1,Techniques d'expression,13.25,9.75,1,1.0
+ETU-0013,G1,S2,Analyse 2,11.75,11.5,1,0.67
+ETU-0013,G1,S2,Probabilités et statistiques,11.25,10.0,2,0.8
+ETU-0013,G1,S2,Structures de données,9.5,10.0,2,0.67
+ETU-0013,G1,S2,Systèmes d'exploitation,9.25,10.0,2,1.0
+ETU-0013,G1,S2,Anglais 2,11.5,9.25,1,1.0
+ETU-0013,G1,S2,Gestion de projet,13.0,12.5,2,0.25
+ETU-0013,G1,S3,Bases de données,8.0,5.0,2,1.0
+ETU-0013,G1,S3,Réseaux informatiques,7.0,9.0,4,1.0
+ETU-0013,G1,S3,Programmation orientée objet,10.0,4.75,4,1.0
+ETU-0013,G1,S3,Recherche opérationnelle,15.5,12.25,0,1.0
+ETU-0013,G1,S3,Anglais 3,7.75,6.5,1,0.5
+ETU-0013,G1,S3,Économie de l'entreprise,10.5,14.0,1,1.0
+ETU-0013,G1,S4,Développement web,10.5,4.25,0,0.67
+ETU-0013,G1,S4,Génie logiciel,5.0,6.25,4,0.6
+ETU-0013,G1,S4,Administration systèmes,7.75,7.0,3,0.8
+ETU-0013,G1,S4,Introduction à l'apprentissage automatique,5.25,7.75,5,0.67
+ETU-0013,G1,S4,Anglais 4,9.0,10.5,1,1.0
+ETU-0013,G1,S4,Droit du numérique,10.5,9.0,0,0.75
+ETU-0014,G1,S1,Analyse 1,10.5,8.5,1,1.0
+ETU-0014,G1,S1,Algèbre linéaire,11.0,10.75,0,0.8
+ETU-0014,G1,S1,Algorithmique et programmation C,8.5,13.0,2,1.0
+ETU-0014,G1,S1,Architecture des ordinateurs,10.75,5.25,3,0.6
+ETU-0014,G1,S1,Anglais 1,14.75,12.0,0,0.75
+ETU-0014,G1,S1,Techniques d'expression,12.5,14.0,2,0.75
+ETU-0014,G1,S2,Analyse 2,11.75,8.5,1,0.67
+ETU-0014,G1,S2,Probabilités et statistiques,9.0,11.0,1,1.0
+ETU-0014,G1,S2,Structures de données,4.25,4.75,2,0.83
+ETU-0014,G1,S2,Systèmes d'exploitation,9.25,4.25,2,0.8
+ETU-0014,G1,S2,Anglais 2,13.75,17.25,0,0.75
+ETU-0014,G1,S2,Gestion de projet,11.25,10.25,1,0.5
+ETU-0014,G1,S3,Bases de données,11.5,6.75,2,0.67
+ETU-0014,G1,S3,Réseaux informatiques,9.25,4.75,1,0.6
+ETU-0014,G1,S3,Programmation orientée objet,10.5,7.5,2,0.83
+ETU-0014,G1,S3,Recherche opérationnelle,8.0,4.75,3,0.8
+ETU-0014,G1,S3,Anglais 3,13.25,6.75,0,1.0
+ETU-0014,G1,S3,Économie de l'entreprise,15.75,7.75,3,1.0
+ETU-0014,G1,S4,Développement web,9.75,9.75,2,0.67
+ETU-0014,G1,S4,Génie logiciel,7.75,9.5,0,1.0
+ETU-0014,G1,S4,Administration systèmes,9.0,6.25,1,1.0
+ETU-0014,G1,S4,Introduction à l'apprentissage automatique,8.75,10.0,2,1.0
+ETU-0014,G1,S4,Anglais 4,11.0,10.25,1,0.75
+ETU-0014,G1,S4,Droit du numérique,13.25,11.0,0,1.0
+ETU-0015,G1,S1,Analyse 1,5.5,8.5,0,0.83
+ETU-0015,G1,S1,Algèbre linéaire,4.25,0.0,1,0.8
+ETU-0015,G1,S1,Algorithmique et programmation C,8.5,10.5,2,0.67
+ETU-0015,G1,S1,Architecture des ordinateurs,7.25,10.75,0,1.0
+ETU-0015,G1,S1,Anglais 1,10.0,4.5,0,1.0
+ETU-0015,G1,S1,Techniques d'expression,10.0,3.75,0,1.0
+ETU-0015,G1,S2,Analyse 2,7.5,9.5,0,1.0
+ETU-0015,G1,S2,Probabilités et statistiques,6.75,8.0,1,1.0
+ETU-0015,G1,S2,Structures de données,9.75,8.25,0,1.0
+ETU-0015,G1,S2,Systèmes d'exploitation,9.75,7.75,0,1.0
+ETU-0015,G1,S2,Anglais 2,8.5,6.5,0,1.0
+ETU-0015,G1,S2,Gestion de projet,8.0,6.25,0,1.0
+ETU-0015,G1,S3,Bases de données,10.75,8.75,1,1.0
+ETU-0015,G1,S3,Réseaux informatiques,8.25,6.25,1,1.0
+ETU-0015,G1,S3,Programmation orientée objet,8.0,11.0,0,1.0
+ETU-0015,G1,S3,Recherche opérationnelle,9.0,5.25,0,1.0
+ETU-0015,G1,S3,Anglais 3,4.75,9.5,0,0.75
+ETU-0015,G1,S3,Économie de l'entreprise,7.75,5.25,0,1.0
+ETU-0015,G1,S4,Développement web,12.5,14.5,1,1.0
+ETU-0015,G1,S4,Génie logiciel,13.25,13.0,1,0.8
+ETU-0015,G1,S4,Administration systèmes,13.5,11.0,0,1.0
+ETU-0015,G1,S4,Introduction à l'apprentissage automatique,6.5,6.5,2,0.67
+ETU-0015,G1,S4,Anglais 4,9.5,6.5,0,1.0
+ETU-0015,G1,S4,Droit du numérique,7.0,9.25,0,1.0
+ETU-0016,G1,S1,Analyse 1,11.75,10.5,0,0.67
+ETU-0016,G1,S1,Algèbre linéaire,14.25,15.0,2,1.0
+ETU-0016,G1,S1,Algorithmique et programmation C,15.25,13.5,3,0.83
+ETU-0016,G1,S1,Architecture des ordinateurs,11.5,15.5,2,0.6
+ETU-0016,G1,S1,Anglais 1,16.0,17.5,0,0.75
+ETU-0016,G1,S1,Techniques d'expression,14.75,17.0,1,0.75
+ETU-0016,G1,S2,Analyse 2,10.5,13.75,1,0.67
+ETU-0016,G1,S2,Probabilités et statistiques,11.0,11.0,4,0.4
+ETU-0016,G1,S2,Structures de données,13.0,13.5,2,0.33
+ETU-0016,G1,S2,Systèmes d'exploitation,13.75,13.25,3,0.8
+ETU-0016,G1,S2,Anglais 2,15.25,12.75,4,0.5
+ETU-0016,G1,S2,Gestion de projet,16.25,12.75,1,0.75
+ETU-0016,G1,S3,Bases de données,12.25,13.5,3,0.67
+ETU-0016,G1,S3,Réseaux informatiques,13.5,14.5,4,1.0
+ETU-0016,G1,S3,Programmation orientée objet,13.75,9.5,1,0.5
+ETU-0016,G1,S3,Recherche opérationnelle,9.75,11.25,3,0.4
+ETU-0016,G1,S3,Anglais 3,11.5,13.5,3,0.75
+ETU-0016,G1,S3,Économie de l'entreprise,13.5,6.75,4,0.5
+ETU-0016,G1,S4,Développement web,14.75,12.25,3,1.0
+ETU-0016,G1,S4,Génie logiciel,14.25,10.75,1,0.8
+ETU-0016,G1,S4,Administration systèmes,12.25,13.0,3,0.6
+ETU-0016,G1,S4,Introduction à l'apprentissage automatique,10.25,9.75,1,1.0
+ETU-0016,G1,S4,Anglais 4,14.5,11.0,4,1.0
+ETU-0016,G1,S4,Droit du numérique,13.75,12.25,1,0.75
+ETU-0017,G1,S1,Analyse 1,10.25,5.25,1,0.83
+ETU-0017,G1,S1,Algèbre linéaire,7.75,8.0,3,0.6
+ETU-0017,G1,S1,Algorithmique et programmation C,10.25,8.75,2,0.83
+ETU-0017,G1,S1,Architecture des ordinateurs,13.75,12.0,1,0.8
+ETU-0017,G1,S1,Anglais 1,11.25,11.75,2,0.75
+ETU-0017,G1,S1,Techniques d'expression,10.0,7.25,2,0.75
+ETU-0017,G1,S2,Analyse 2,13.25,6.5,2,0.83
+ETU-0017,G1,S2,Probabilités et statistiques,11.5,10.25,3,0.8
+ETU-0017,G1,S2,Structures de données,10.5,6.25,5,0.83
+ETU-0017,G1,S2,Systèmes d'exploitation,10.75,3.75,3,1.0
+ETU-0017,G1,S2,Anglais 2,13.75,13.0,3,0.75
+ETU-0017,G1,S2,Gestion de projet,13.0,6.25,1,1.0
+ETU-0018,G1,S1,Analyse 1,7.5,7.25,2,0.67
+ETU-0018,G1,S1,Algèbre linéaire,7.75,6.5,1,0.4
+ETU-0018,G1,S1,Algorithmique et programmation C,6.25,8.75,5,0.17
+ETU-0018,G1,S1,Architecture des ordinateurs,11.0,12.0,1,0.8
+ETU-0018,G1,S1,Anglais 1,10.25,4.5,5,0.75
+ETU-0018,G1,S1,Techniques d'expression,13.5,9.0,3,1.0
+ETU-0018,G1,S2,Analyse 2,9.0,6.75,6,0.5
+ETU-0018,G1,S2,Probabilités et statistiques,10.75,8.75,1,0.8
+ETU-0018,G1,S2,Structures de données,14.0,8.25,3,0.83
+ETU-0018,G1,S2,Systèmes d'exploitation,13.75,7.5,1,1.0
+ETU-0018,G1,S2,Anglais 2,12.5,8.5,1,1.0
+ETU-0018,G1,S2,Gestion de projet,12.75,13.0,0,1.0
+ETU-0018,G1,S3,Bases de données,13.5,11.5,2,1.0
+ETU-0018,G1,S3,Réseaux informatiques,9.5,13.25,2,0.8
+ETU-0018,G1,S3,Programmation orientée objet,12.0,10.0,3,0.67
+ETU-0018,G1,S3,Recherche opérationnelle,9.75,10.0,3,0.8
+ETU-0018,G1,S3,Anglais 3,10.0,8.25,1,0.75
+ETU-0018,G1,S3,Économie de l'entreprise,16.5,15.5,1,1.0
+ETU-0018,G1,S4,Développement web,10.5,13.25,2,1.0
+ETU-0018,G1,S4,Génie logiciel,10.5,13.0,2,0.8
+ETU-0018,G1,S4,Administration systèmes,10.75,6.25,0,0.8
+ETU-0018,G1,S4,Introduction à l'apprentissage automatique,8.0,10.25,0,1.0
+ETU-0018,G1,S4,Anglais 4,12.0,14.0,0,0.75
+ETU-0018,G1,S4,Droit du numérique,14.5,9.5,2,1.0
+ETU-0019,G1,S1,Analyse 1,13.0,9.25,4,0.83
+ETU-0019,G1,S1,Algèbre linéaire,13.5,6.0,3,1.0
+ETU-0019,G1,S1,Algorithmique et programmation C,11.25,10.5,3,0.67
+ETU-0019,G1,S1,Architecture des ordinateurs,15.0,8.5,3,0.8
+ETU-0019,G1,S1,Anglais 1,13.5,7.0,1,0.25
+ETU-0019,G1,S1,Techniques d'expression,12.25,11.25,3,0.75
+ETU-0019,G1,S2,Analyse 2,8.75,3.75,5,0.17
+ETU-0019,G1,S2,Probabilités et statistiques,9.75,14.5,4,0.8
+ETU-0019,G1,S2,Structures de données,9.75,9.75,5,0.83
+ETU-0019,G1,S2,Systèmes d'exploitation,13.25,7.75,3,0.4
+ETU-0019,G1,S2,Anglais 2,12.5,9.5,2,1.0
+ETU-0019,G1,S2,Gestion de projet,13.75,14.75,1,1.0
+ETU-0019,G1,S3,Bases de données,10.75,10.25,3,0.67
+ETU-0019,G1,S3,Réseaux informatiques,12.75,5.75,3,0.8
+ETU-0019,G1,S3,Programmation orientée objet,13.75,12.0,0,0.83
+ETU-0019,G1,S3,Recherche opérationnelle,9.75,7.0,4,0.8
+ETU-0019,G1,S3,Anglais 3,9.75,8.0,0,0.75
+ETU-0019,G1,S3,Économie de l'entreprise,13.75,12.0,0,0.5
+ETU-0019,G1,S4,Développement web,11.0,15.5,5,0.67
+ETU-0019,G1,S4,Génie logiciel,12.75,11.25,0,0.6
+ETU-0019,G1,S4,Administration systèmes,10.0,6.25,2,0.2
+ETU-0019,G1,S4,Introduction à l'apprentissage automatique,6.5,11.25,6,0.67
+ETU-0019,G1,S4,Anglais 4,11.0,9.5,2,1.0
+ETU-0019,G1,S4,Droit du numérique,13.25,11.25,0,0.75
+ETU-0020,G1,S1,Analyse 1,10.25,7.0,9,0.67
+ETU-0020,G1,S1,Algèbre linéaire,9.75,11.5,3,0.8
+ETU-0020,G1,S1,Algorithmique et programmation C,10.75,9.5,6,0.67
+ETU-0020,G1,S1,Architecture des ordinateurs,7.5,6.0,5,0.6
+ETU-0020,G1,S1,Anglais 1,10.25,6.0,3,0.75
+ETU-0020,G1,S1,Techniques d'expression,14.5,18.0,0,0.5
+ETU-0020,G1,S2,Analyse 2,7.5,4.5,8,0.5
+ETU-0020,G1,S2,Probabilités et statistiques,9.5,8.75,8,0.6
+ETU-0020,G1,S2,Structures de données,10.5,7.5,5,0.67
+ETU-0020,G1,S2,Systèmes d'exploitation,7.75,3.75,6,0.6
+ETU-0020,G1,S2,Anglais 2,9.75,5.25,1,0.75
+ETU-0020,G1,S2,Gestion de projet,9.25,9.25,2,0.75
+ETU-0021,G1,S1,Analyse 1,8.25,8.75,4,0.5
+ETU-0021,G1,S1,Algèbre linéaire,9.75,5.25,3,0.6
+ETU-0021,G1,S1,Algorithmique et programmation C,10.25,4.5,1,0.17
+ETU-0021,G1,S1,Architecture des ordinateurs,11.25,9.25,3,1.0
+ETU-0021,G1,S1,Anglais 1,9.0,9.5,2,0.5
+ETU-0021,G1,S1,Techniques d'expression,12.5,10.25,1,1.0
+ETU-0021,G1,S2,Analyse 2,9.5,8.25,2,0.5
+ETU-0021,G1,S2,Probabilités et statistiques,9.5,8.0,2,0.8
+ETU-0021,G1,S2,Structures de données,10.25,10.75,1,0.83
+ETU-0021,G1,S2,Systèmes d'exploitation,14.0,8.0,4,0.8
+ETU-0021,G1,S2,Anglais 2,9.0,8.75,4,0.5
+ETU-0021,G1,S2,Gestion de projet,12.25,8.75,0,0.5
+ETU-0021,G1,S3,Bases de données,9.5,11.75,2,1.0
+ETU-0021,G1,S3,Réseaux informatiques,10.75,11.25,0,0.8
+ETU-0021,G1,S3,Programmation orientée objet,11.75,11.5,0,0.67
+ETU-0021,G1,S3,Recherche opérationnelle,10.5,6.5,1,0.8
+ETU-0021,G1,S3,Anglais 3,13.5,11.5,0,1.0
+ETU-0021,G1,S3,Économie de l'entreprise,15.5,5.75,2,1.0
+ETU-0021,G1,S4,Développement web,9.5,11.0,2,0.83
+ETU-0021,G1,S4,Génie logiciel,12.0,11.25,1,0.8
+ETU-0021,G1,S4,Administration systèmes,11.0,5.0,2,1.0
+ETU-0021,G1,S4,Introduction à l'apprentissage automatique,7.75,6.25,4,0.67
+ETU-0021,G1,S4,Anglais 4,12.0,11.5,0,1.0
+ETU-0021,G1,S4,Droit du numérique,10.5,9.5,0,1.0
+ETU-0022,G1,S1,Analyse 1,10.25,10.5,5,0.83
+ETU-0022,G1,S1,Algèbre linéaire,13.0,12.5,0,0.8
+ETU-0022,G1,S1,Algorithmique et programmation C,11.25,11.25,2,1.0
+ETU-0022,G1,S1,Architecture des ordinateurs,11.25,7.75,3,0.8
+ETU-0022,G1,S1,Anglais 1,11.75,8.5,1,0.75
+ETU-0022,G1,S1,Techniques d'expression,13.25,13.0,2,1.0
+ETU-0022,G1,S2,Analyse 2,14.5,8.5,1,0.83
+ETU-0022,G1,S2,Probabilités et statistiques,12.0,8.75,0,0.6
+ETU-0022,G1,S2,Structures de données,10.5,7.5,1,0.5
+ETU-0022,G1,S2,Systèmes d'exploitation,11.75,7.75,1,1.0
+ETU-0022,G1,S2,Anglais 2,14.25,8.75,0,1.0
+ETU-0022,G1,S2,Gestion de projet,9.25,14.0,2,0.75
+ETU-0022,G1,S3,Bases de données,8.0,8.5,2,0.67
+ETU-0022,G1,S3,Réseaux informatiques,13.25,13.0,1,1.0
+ETU-0022,G1,S3,Programmation orientée objet,9.5,10.25,1,0.67
+ETU-0022,G1,S3,Recherche opérationnelle,13.75,13.5,0,1.0
+ETU-0022,G1,S3,Anglais 3,8.75,13.75,0,0.25
+ETU-0022,G1,S3,Économie de l'entreprise,15.0,11.75,1,0.75
+ETU-0022,G1,S4,Développement web,16.75,14.0,2,0.67
+ETU-0022,G1,S4,Génie logiciel,15.75,15.25,0,1.0
+ETU-0022,G1,S4,Administration systèmes,14.0,17.0,1,0.8
+ETU-0022,G1,S4,Introduction à l'apprentissage automatique,11.5,9.5,3,1.0
+ETU-0022,G1,S4,Anglais 4,11.75,12.0,2,1.0
+ETU-0022,G1,S4,Droit du numérique,12.5,14.25,2,0.75
+ETU-0023,G1,S1,Analyse 1,14.75,15.75,1,0.83
+ETU-0023,G1,S1,Algèbre linéaire,10.75,14.25,1,1.0
+ETU-0023,G1,S1,Algorithmique et programmation C,16.25,17.0,3,0.83
+ETU-0023,G1,S1,Architecture des ordinateurs,17.25,15.5,3,1.0
+ETU-0023,G1,S1,Anglais 1,19.5,15.75,0,0.75
+ETU-0023,G1,S1,Techniques d'expression,18.75,14.75,1,1.0
+ETU-0023,G1,S2,Analyse 2,13.0,16.25,6,1.0
+ETU-0023,G1,S2,Probabilités et statistiques,15.75,13.5,2,0.8
+ETU-0023,G1,S2,Structures de données,12.5,15.0,4,0.67
+ETU-0023,G1,S2,Systèmes d'exploitation,19.5,19.25,1,1.0
+ETU-0023,G1,S2,Anglais 2,16.0,19.75,3,1.0
+ETU-0023,G1,S2,Gestion de projet,16.75,14.0,0,1.0
+ETU-0023,G1,S3,Bases de données,15.25,9.0,4,1.0
+ETU-0023,G1,S3,Réseaux informatiques,15.5,14.0,0,0.6
+ETU-0023,G1,S3,Programmation orientée objet,13.25,13.25,4,0.67
+ETU-0023,G1,S3,Recherche opérationnelle,10.5,13.5,3,0.4
+ETU-0023,G1,S3,Anglais 3,11.0,14.5,1,0.5
+ETU-0023,G1,S3,Économie de l'entreprise,14.75,12.25,0,0.75
+ETU-0023,G1,S4,Développement web,17.5,15.25,3,0.67
+ETU-0023,G1,S4,Génie logiciel,16.75,12.5,3,0.8
+ETU-0023,G1,S4,Administration systèmes,15.0,8.75,0,0.8
+ETU-0023,G1,S4,Introduction à l'apprentissage automatique,16.0,8.25,3,1.0
+ETU-0023,G1,S4,Anglais 4,15.5,10.5,2,0.5
+ETU-0023,G1,S4,Droit du numérique,11.25,9.5,1,0.75
+ETU-0024,G1,S1,Analyse 1,13.75,14.25,1,0.83
+ETU-0024,G1,S1,Algèbre linéaire,12.75,13.75,3,0.6
+ETU-0024,G1,S1,Algorithmique et programmation C,16.25,16.25,1,0.5
+ETU-0024,G1,S1,Architecture des ordinateurs,18.75,20.0,2,1.0
+ETU-0024,G1,S1,Anglais 1,19.5,18.75,0,0.75
+ETU-0024,G1,S1,Techniques d'expression,20.0,17.0,1,1.0
+ETU-0024,G1,S2,Analyse 2,12.75,11.75,2,1.0
+ETU-0024,G1,S2,Probabilités et statistiques,14.25,13.25,3,1.0
+ETU-0024,G1,S2,Structures de données,19.75,17.75,1,1.0
+ETU-0024,G1,S2,Systèmes d'exploitation,15.25,15.25,2,0.4
+ETU-0024,G1,S2,Anglais 2,17.25,11.25,3,0.5
+ETU-0024,G1,S2,Gestion de projet,19.75,20.0,2,0.75
+ETU-0024,G1,S3,Bases de données,16.75,17.25,0,0.83
+ETU-0024,G1,S3,Réseaux informatiques,16.75,15.0,1,0.8
+ETU-0024,G1,S3,Programmation orientée objet,17.75,13.5,6,1.0
+ETU-0024,G1,S3,Recherche opérationnelle,15.25,9.0,2,0.8
+ETU-0024,G1,S3,Anglais 3,18.75,17.0,1,0.75
+ETU-0024,G1,S3,Économie de l'entreprise,20.0,20.0,1,1.0
+ETU-0024,G1,S4,Développement web,20.0,17.25,2,1.0
+ETU-0024,G1,S4,Génie logiciel,16.0,15.75,6,1.0
+ETU-0024,G1,S4,Administration systèmes,13.75,14.5,3,0.8
+ETU-0024,G1,S4,Introduction à l'apprentissage automatique,16.0,13.5,4,1.0
+ETU-0024,G1,S4,Anglais 4,19.5,17.0,2,1.0
+ETU-0024,G1,S4,Droit du numérique,19.25,20.0,1,1.0
+ETU-0025,G1,S1,Analyse 1,10.25,11.25,7,0.67
+ETU-0025,G1,S1,Algèbre linéaire,11.5,15.5,4,1.0
+ETU-0025,G1,S1,Algorithmique et programmation C,9.75,11.0,2,0.67
+ETU-0025,G1,S1,Architecture des ordinateurs,13.0,10.25,4,0.6
+ETU-0025,G1,S1,Anglais 1,17.0,16.75,2,1.0
+ETU-0025,G1,S1,Techniques d'expression,13.75,14.25,4,0.5
+ETU-0025,G1,S2,Analyse 2,11.75,15.0,4,0.67
+ETU-0025,G1,S2,Probabilités et statistiques,12.0,10.25,1,0.6
+ETU-0025,G1,S2,Structures de données,10.0,13.25,4,0.67
+ETU-0025,G1,S2,Systèmes d'exploitation,13.0,10.0,5,0.8
+ETU-0025,G1,S2,Anglais 2,14.0,11.25,2,0.25
+ETU-0025,G1,S2,Gestion de projet,12.75,8.5,3,0.5
+ETU-0025,G1,S3,Bases de données,12.5,10.0,5,0.67
+ETU-0025,G1,S3,Réseaux informatiques,10.75,13.5,3,1.0
+ETU-0025,G1,S3,Programmation orientée objet,13.5,8.25,3,0.67
+ETU-0025,G1,S3,Recherche opérationnelle,11.5,5.75,4,0.4
+ETU-0025,G1,S3,Anglais 3,11.5,10.25,2,0.5
+ETU-0025,G1,S3,Économie de l'entreprise,11.25,12.0,2,0.5
+ETU-0025,G1,S4,Développement web,11.25,8.5,4,0.5
+ETU-0025,G1,S4,Génie logiciel,13.75,8.0,1,0.6
+ETU-0025,G1,S4,Administration systèmes,9.5,9.5,1,0.8
+ETU-0025,G1,S4,Introduction à l'apprentissage automatique,10.75,6.75,5,0.33
+ETU-0025,G1,S4,Anglais 4,11.0,12.0,1,0.5
+ETU-0025,G1,S4,Droit du numérique,8.75,12.25,1,0.5
+ETU-0026,G1,S1,Analyse 1,12.5,8.75,3,0.17
+ETU-0026,G1,S1,Algèbre linéaire,11.0,9.75,3,0.4
+ETU-0026,G1,S1,Algorithmique et programmation C,14.25,14.0,2,0.5
+ETU-0026,G1,S1,Architecture des ordinateurs,15.25,12.25,2,0.4
+ETU-0026,G1,S1,Anglais 1,17.25,17.75,2,0.75
+ETU-0026,G1,S1,Techniques d'expression,17.5,14.75,1,0.75
+ETU-0026,G1,S2,Analyse 2,12.5,9.0,5,0.83
+ETU-0026,G1,S2,Probabilités et statistiques,14.25,16.25,1,0.8
+ETU-0026,G1,S2,Structures de données,13.25,13.5,4,0.5
+ETU-0026,G1,S2,Systèmes d'exploitation,16.0,14.25,4,0.4
+ETU-0026,G1,S2,Anglais 2,16.0,18.25,2,0.5
+ETU-0026,G1,S2,Gestion de projet,18.0,15.25,1,1.0
+ETU-0026,G1,S3,Bases de données,13.25,13.5,1,0.5
+ETU-0026,G1,S3,Réseaux informatiques,13.25,12.25,3,0.8
+ETU-0026,G1,S3,Programmation orientée objet,16.5,11.0,2,1.0
+ETU-0026,G1,S3,Recherche opérationnelle,9.5,11.5,3,0.8
+ETU-0026,G1,S3,Anglais 3,14.75,14.5,2,0.75
+ETU-0026,G1,S3,Économie de l'entreprise,11.75,9.5,3,1.0
+ETU-0026,G1,S4,Développement web,13.75,18.5,3,0.67
+ETU-0026,G1,S4,Génie logiciel,15.5,11.25,2,1.0
+ETU-0026,G1,S4,Administration systèmes,15.5,14.75,1,0.8
+ETU-0026,G1,S4,Introduction à l'apprentissage automatique,13.25,11.75,2,1.0
+ETU-0026,G1,S4,Anglais 4,16.5,17.5,0,0.75
+ETU-0026,G1,S4,Droit du numérique,12.0,12.0,1,0.25
+ETU-0027,G1,S1,Analyse 1,9.25,7.75,4,0.67
+ETU-0027,G1,S1,Algèbre linéaire,7.0,12.5,3,0.6
+ETU-0027,G1,S1,Algorithmique et programmation C,11.0,6.5,1,0.5
+ETU-0027,G1,S1,Architecture des ordinateurs,11.75,12.25,2,0.8
+ETU-0027,G1,S1,Anglais 1,12.0,10.75,0,0.5
+ETU-0027,G1,S1,Techniques d'expression,13.0,9.0,2,0.5
+ETU-0027,G1,S2,Analyse 2,8.5,5.75,5,0.67
+ETU-0027,G1,S2,Probabilités et statistiques,8.5,9.75,2,0.8
+ETU-0027,G1,S2,Structures de données,8.5,8.75,4,0.67
+ETU-0027,G1,S2,Systèmes d'exploitation,10.0,5.0,4,0.6
+ETU-0027,G1,S2,Anglais 2,11.5,9.5,1,0.75
+ETU-0027,G1,S2,Gestion de projet,9.5,12.25,0,0.75
+ETU-0027,G1,S3,Bases de données,6.25,6.75,1,0.33
+ETU-0027,G1,S3,Réseaux informatiques,10.5,2.25,1,0.2
+ETU-0027,G1,S3,Programmation orientée objet,10.0,9.25,8,0.83
+ETU-0027,G1,S3,Recherche opérationnelle,7.0,7.0,3,0.8
+ETU-0027,G1,S3,Anglais 3,9.25,7.5,1,0.0
+ETU-0027,G1,S3,Économie de l'entreprise,11.25,7.25,4,1.0
+ETU-0027,G1,S4,Développement web,8.0,10.25,5,0.67
+ETU-0027,G1,S4,Génie logiciel,7.25,10.75,5,1.0
+ETU-0027,G1,S4,Administration systèmes,7.75,5.0,0,0.8
+ETU-0027,G1,S4,Introduction à l'apprentissage automatique,3.5,10.5,4,0.5
+ETU-0027,G1,S4,Anglais 4,9.75,11.0,3,0.5
+ETU-0027,G1,S4,Droit du numérique,4.5,4.75,4,0.5
+ETU-0028,G1,S1,Analyse 1,9.0,5.75,2,0.67
+ETU-0028,G1,S1,Algèbre linéaire,7.25,4.75,1,0.6
+ETU-0028,G1,S1,Algorithmique et programmation C,6.5,4.25,3,0.83
+ETU-0028,G1,S1,Architecture des ordinateurs,4.5,2.75,1,0.4
+ETU-0028,G1,S1,Anglais 1,7.25,4.0,0,0.75
+ETU-0028,G1,S1,Techniques d'expression,6.75,10.0,1,1.0
+ETU-0028,G1,S2,Analyse 2,4.25,6.25,6,0.67
+ETU-0028,G1,S2,Probabilités et statistiques,7.0,0.5,3,0.6
+ETU-0028,G1,S2,Structures de données,8.5,9.0,2,1.0
+ETU-0028,G1,S2,Systèmes d'exploitation,4.75,5.25,1,1.0
+ETU-0028,G1,S2,Anglais 2,4.75,6.75,2,0.5
+ETU-0028,G1,S2,Gestion de projet,6.25,6.25,2,0.75
+ETU-0028,G1,S3,Bases de données,0.25,0.0,4,0.67
+ETU-0028,G1,S3,Réseaux informatiques,4.0,7.75,0,0.6
+ETU-0028,G1,S3,Programmation orientée objet,5.5,4.25,1,0.67
+ETU-0028,G1,S3,Recherche opérationnelle,7.75,7.5,3,0.6
+ETU-0028,G1,S3,Anglais 3,8.25,5.0,3,1.0
+ETU-0028,G1,S3,Économie de l'entreprise,6.75,8.25,2,0.75
+ETU-0028,G1,S4,Développement web,7.75,4.25,3,0.83
+ETU-0028,G1,S4,Génie logiciel,9.75,4.5,1,1.0
+ETU-0028,G1,S4,Administration systèmes,8.25,5.25,2,1.0
+ETU-0028,G1,S4,Introduction à l'apprentissage automatique,7.5,6.75,2,0.5
+ETU-0028,G1,S4,Anglais 4,5.0,4.75,2,0.25
+ETU-0028,G1,S4,Droit du numérique,8.75,11.25,3,1.0
+ETU-0029,G1,S1,Analyse 1,15.25,9.0,0,0.67
+ETU-0029,G1,S1,Algèbre linéaire,15.75,12.5,0,1.0
+ETU-0029,G1,S1,Algorithmique et programmation C,14.5,16.5,0,0.67
+ETU-0029,G1,S1,Architecture des ordinateurs,12.5,7.25,2,0.6
+ETU-0029,G1,S1,Anglais 1,16.0,18.75,1,1.0
+ETU-0029,G1,S1,Techniques d'expression,16.5,17.25,1,0.75
+ETU-0029,G1,S2,Analyse 2,10.75,5.5,3,0.67
+ETU-0029,G1,S2,Probabilités et statistiques,13.5,9.75,3,1.0
+ETU-0029,G1,S2,Structures de données,13.75,15.0,1,1.0
+ETU-0029,G1,S2,Systèmes d'exploitation,14.0,12.0,0,0.6
+ETU-0029,G1,S2,Anglais 2,15.75,16.5,1,1.0
+ETU-0029,G1,S2,Gestion de projet,17.5,14.5,2,1.0
+ETU-0029,G1,S3,Bases de données,14.5,12.0,0,0.83
+ETU-0029,G1,S3,Réseaux informatiques,15.75,16.5,0,1.0
+ETU-0029,G1,S3,Programmation orientée objet,13.75,13.75,0,1.0
+ETU-0029,G1,S3,Recherche opérationnelle,12.0,10.25,1,0.8
+ETU-0029,G1,S3,Anglais 3,17.5,14.75,0,1.0
+ETU-0029,G1,S3,Économie de l'entreprise,17.25,16.5,1,1.0
+ETU-0029,G1,S4,Développement web,17.0,11.75,0,0.83
+ETU-0029,G1,S4,Génie logiciel,14.75,14.75,1,0.8
+ETU-0029,G1,S4,Administration systèmes,17.75,13.5,0,1.0
+ETU-0029,G1,S4,Introduction à l'apprentissage automatique,13.25,11.75,0,1.0
+ETU-0029,G1,S4,Anglais 4,15.0,15.5,0,0.75
+ETU-0029,G1,S4,Droit du numérique,17.75,19.75,0,1.0
+ETU-0030,G1,S1,Analyse 1,13.75,12.5,4,0.83
+ETU-0030,G1,S1,Algèbre linéaire,12.0,11.0,4,1.0
+ETU-0030,G1,S1,Algorithmique et programmation C,20.0,19.0,0,1.0
+ETU-0030,G1,S1,Architecture des ordinateurs,18.0,17.25,0,1.0
+ETU-0030,G1,S1,Anglais 1,16.5,15.0,1,0.75
+ETU-0030,G1,S1,Techniques d'expression,20.0,19.75,1,1.0
+ETU-0030,G1,S2,Analyse 2,12.75,12.5,2,0.67
+ETU-0030,G1,S2,Probabilités et statistiques,13.5,16.75,0,1.0
+ETU-0030,G1,S2,Structures de données,20.0,15.5,2,0.67
+ETU-0030,G1,S2,Systèmes d'exploitation,17.5,17.0,2,1.0
+ETU-0030,G1,S2,Anglais 2,17.5,14.75,0,1.0
+ETU-0030,G1,S2,Gestion de projet,20.0,16.5,1,1.0
+ETU-0030,G1,S3,Bases de données,16.75,12.75,2,1.0
+ETU-0030,G1,S3,Réseaux informatiques,18.5,17.5,0,1.0
+ETU-0030,G1,S3,Programmation orientée objet,18.25,14.5,1,0.83
+ETU-0030,G1,S3,Recherche opérationnelle,12.25,15.25,3,1.0
+ETU-0030,G1,S3,Anglais 3,15.25,15.75,0,0.75
+ETU-0030,G1,S3,Économie de l'entreprise,18.75,18.75,3,0.75
+ETU-0030,G1,S4,Développement web,18.5,12.75,2,0.83
+ETU-0030,G1,S4,Génie logiciel,16.75,12.75,2,1.0
+ETU-0030,G1,S4,Administration systèmes,16.75,12.75,1,1.0
+ETU-0030,G1,S4,Introduction à l'apprentissage automatique,10.0,10.25,1,0.5
+ETU-0030,G1,S4,Anglais 4,13.25,15.5,2,0.75
+ETU-0030,G1,S4,Droit du numérique,18.75,16.0,1,1.0
+ETU-0031,G1,S1,Analyse 1,15.75,17.5,1,0.67
+ETU-0031,G1,S1,Algèbre linéaire,13.25,8.0,1,0.4
+ETU-0031,G1,S1,Algorithmique et programmation C,12.75,10.25,2,1.0
+ETU-0031,G1,S1,Architecture des ordinateurs,10.25,12.5,1,0.2
+ETU-0031,G1,S1,Anglais 1,17.25,11.0,0,1.0
+ETU-0031,G1,S1,Techniques d'expression,14.5,14.75,3,0.5
+ETU-0031,G1,S2,Analyse 2,15.0,13.75,0,1.0
+ETU-0031,G1,S2,Probabilités et statistiques,13.0,10.0,1,0.8
+ETU-0031,G1,S2,Structures de données,15.0,11.75,3,1.0
+ETU-0031,G1,S2,Systèmes d'exploitation,12.0,12.0,0,0.6
+ETU-0031,G1,S2,Anglais 2,13.0,12.25,0,1.0
+ETU-0031,G1,S2,Gestion de projet,15.5,17.25,2,1.0
+ETU-0031,G1,S3,Bases de données,10.25,12.75,1,0.83
+ETU-0031,G1,S3,Réseaux informatiques,11.0,6.0,2,1.0
+ETU-0031,G1,S3,Programmation orientée objet,9.5,9.75,0,1.0
+ETU-0031,G1,S3,Recherche opérationnelle,14.75,10.75,1,1.0
+ETU-0031,G1,S3,Anglais 3,14.75,8.75,0,1.0
+ETU-0031,G1,S3,Économie de l'entreprise,12.25,12.25,0,1.0
+ETU-0031,G1,S4,Développement web,13.75,11.75,0,0.67
+ETU-0031,G1,S4,Génie logiciel,14.0,16.5,1,1.0
+ETU-0031,G1,S4,Administration systèmes,17.0,12.0,3,1.0
+ETU-0031,G1,S4,Introduction à l'apprentissage automatique,11.5,10.75,2,1.0
+ETU-0031,G1,S4,Anglais 4,13.0,12.25,2,1.0
+ETU-0031,G1,S4,Droit du numérique,12.25,9.75,1,0.5
+ETU-0032,G1,S1,Analyse 1,11.75,11.0,2,0.83
+ETU-0032,G1,S1,Algèbre linéaire,12.0,11.5,1,1.0
+ETU-0032,G1,S1,Algorithmique et programmation C,16.0,11.25,1,1.0
+ETU-0032,G1,S1,Architecture des ordinateurs,16.25,17.75,1,0.8
+ETU-0032,G1,S1,Anglais 1,15.5,15.0,1,1.0
+ETU-0032,G1,S1,Techniques d'expression,15.75,16.0,0,1.0
+ETU-0032,G1,S2,Analyse 2,11.5,10.0,0,0.67
+ETU-0032,G1,S2,Probabilités et statistiques,13.5,7.0,0,1.0
+ETU-0032,G1,S2,Structures de données,16.25,11.25,0,1.0
+ETU-0032,G1,S2,Systèmes d'exploitation,15.5,14.0,1,1.0
+ETU-0032,G1,S2,Anglais 2,13.0,12.75,0,0.75
+ETU-0032,G1,S2,Gestion de projet,18.75,15.75,0,1.0
+ETU-0032,G1,S3,Bases de données,14.25,13.75,1,1.0
+ETU-0032,G1,S3,Réseaux informatiques,14.25,10.0,0,0.8
+ETU-0032,G1,S3,Programmation orientée objet,13.5,13.0,0,1.0
+ETU-0032,G1,S3,Recherche opérationnelle,14.75,10.5,0,1.0
+ETU-0032,G1,S3,Anglais 3,15.0,15.5,0,0.75
+ETU-0032,G1,S3,Économie de l'entreprise,19.5,13.25,0,1.0
+ETU-0032,G1,S4,Développement web,15.5,16.5,0,1.0
+ETU-0032,G1,S4,Génie logiciel,17.5,15.25,1,1.0
+ETU-0032,G1,S4,Administration systèmes,17.0,17.75,0,1.0
+ETU-0032,G1,S4,Introduction à l'apprentissage automatique,14.5,13.0,0,1.0
+ETU-0032,G1,S4,Anglais 4,20.0,17.25,0,1.0
+ETU-0032,G1,S4,Droit du numérique,20.0,19.25,0,1.0
+ETU-0033,G2,S1,Analyse 1,13.5,12.25,5,1.0
+ETU-0033,G2,S1,Algèbre linéaire,13.5,11.75,2,1.0
+ETU-0033,G2,S1,Algorithmique et programmation C,15.25,10.5,3,1.0
+ETU-0033,G2,S1,Architecture des ordinateurs,16.5,17.25,1,0.6
+ETU-0033,G2,S1,Anglais 1,12.75,12.25,2,1.0
+ETU-0033,G2,S1,Techniques d'expression,13.5,11.5,1,0.5
+ETU-0033,G2,S2,Analyse 2,16.75,15.25,1,0.67
+ETU-0033,G2,S2,Probabilités et statistiques,17.0,15.0,1,0.8
+ETU-0033,G2,S2,Structures de données,11.75,13.5,2,0.5
+ETU-0033,G2,S2,Systèmes d'exploitation,14.75,16.25,3,0.8
+ETU-0033,G2,S2,Anglais 2,14.75,14.5,4,0.5
+ETU-0033,G2,S2,Gestion de projet,18.0,16.0,2,1.0
+ETU-0033,G2,S3,Bases de données,14.0,15.0,3,0.5
+ETU-0033,G2,S3,Réseaux informatiques,15.75,13.0,0,0.6
+ETU-0033,G2,S3,Programmation orientée objet,12.75,13.75,4,0.5
+ETU-0033,G2,S3,Recherche opérationnelle,14.5,13.75,2,0.6
+ETU-0033,G2,S3,Anglais 3,11.0,10.5,1,0.5
+ETU-0033,G2,S3,Économie de l'entreprise,15.0,14.75,6,0.5
+ETU-0033,G2,S4,Développement web,14.5,14.5,3,0.83
+ETU-0033,G2,S4,Génie logiciel,14.0,18.0,1,0.8
+ETU-0033,G2,S4,Administration systèmes,12.0,13.0,3,0.8
+ETU-0033,G2,S4,Introduction à l'apprentissage automatique,15.0,12.5,3,0.67
+ETU-0033,G2,S4,Anglais 4,14.0,10.25,1,0.25
+ETU-0033,G2,S4,Droit du numérique,15.75,15.0,1,0.5
+ETU-0034,G2,S1,Analyse 1,8.5,12.0,1,0.67
+ETU-0034,G2,S1,Algèbre linéaire,12.0,11.25,2,0.8
+ETU-0034,G2,S1,Algorithmique et programmation C,12.75,8.25,1,1.0
+ETU-0034,G2,S1,Architecture des ordinateurs,15.0,12.75,2,0.8
+ETU-0034,G2,S1,Anglais 1,16.75,15.75,0,1.0
+ETU-0034,G2,S1,Techniques d'expression,15.25,12.5,0,1.0
+ETU-0034,G2,S2,Analyse 2,12.25,14.75,3,0.83
+ETU-0034,G2,S2,Probabilités et statistiques,12.75,15.5,0,0.8
+ETU-0034,G2,S2,Structures de données,10.5,9.25,3,0.83
+ETU-0034,G2,S2,Systèmes d'exploitation,14.5,11.25,3,0.8
+ETU-0034,G2,S2,Anglais 2,14.0,12.0,0,0.75
+ETU-0034,G2,S2,Gestion de projet,17.0,19.75,1,1.0
+ETU-0034,G2,S3,Bases de données,14.25,12.5,0,0.83
+ETU-0034,G2,S3,Réseaux informatiques,10.5,9.25,2,1.0
+ETU-0034,G2,S3,Programmation orientée objet,12.75,7.0,0,0.83
+ETU-0034,G2,S3,Recherche opérationnelle,10.75,11.25,1,0.8
+ETU-0034,G2,S3,Anglais 3,13.5,11.25,0,0.75
+ETU-0034,G2,S3,Économie de l'entreprise,17.75,13.25,2,0.75
+ETU-0034,G2,S4,Développement web,12.0,11.5,2,0.67
+ETU-0034,G2,S4,Génie logiciel,12.75,14.75,1,0.8
+ETU-0034,G2,S4,Administration systèmes,9.5,14.5,1,0.6
+ETU-0034,G2,S4,Introduction à l'apprentissage automatique,11.0,6.75,2,0.67
+ETU-0034,G2,S4,Anglais 4,18.0,14.5,0,1.0
+ETU-0034,G2,S4,Droit du numérique,16.25,15.25,1,0.75
+ETU-0035,G2,S1,Analyse 1,9.5,10.75,0,0.83
+ETU-0035,G2,S1,Algèbre linéaire,12.5,12.0,1,1.0
+ETU-0035,G2,S1,Algorithmique et programmation C,12.0,10.75,4,1.0
+ETU-0035,G2,S1,Architecture des ordinateurs,17.25,13.25,0,1.0
+ETU-0035,G2,S1,Anglais 1,13.5,11.75,1,1.0
+ETU-0035,G2,S1,Techniques d'expression,13.25,8.75,3,0.5
+ETU-0035,G2,S2,Analyse 2,10.25,9.0,0,0.83
+ETU-0035,G2,S2,Probabilités et statistiques,12.25,11.75,1,0.8
+ETU-0035,G2,S2,Structures de données,16.25,13.0,2,0.83
+ETU-0035,G2,S2,Systèmes d'exploitation,17.5,15.0,0,1.0
+ETU-0035,G2,S2,Anglais 2,13.5,12.0,0,1.0
+ETU-0035,G2,S2,Gestion de projet,15.75,14.75,0,1.0
+ETU-0035,G2,S3,Bases de données,17.5,16.0,0,1.0
+ETU-0035,G2,S3,Réseaux informatiques,17.75,14.75,2,0.8
+ETU-0035,G2,S3,Programmation orientée objet,18.75,17.0,1,1.0
+ETU-0035,G2,S3,Recherche opérationnelle,15.5,19.75,0,1.0
+ETU-0035,G2,S3,Anglais 3,13.5,11.75,1,1.0
+ETU-0035,G2,S3,Économie de l'entreprise,15.25,11.0,1,1.0
+ETU-0035,G2,S4,Développement web,15.25,18.75,2,0.83
+ETU-0035,G2,S4,Génie logiciel,17.25,14.75,1,0.8
+ETU-0035,G2,S4,Administration systèmes,16.5,14.5,1,0.8
+ETU-0035,G2,S4,Introduction à l'apprentissage automatique,12.5,8.5,2,0.5
+ETU-0035,G2,S4,Anglais 4,13.75,15.0,1,1.0
+ETU-0035,G2,S4,Droit du numérique,16.0,17.5,0,1.0
+ETU-0036,G2,S1,Analyse 1,15.0,12.75,3,1.0
+ETU-0036,G2,S1,Algèbre linéaire,11.5,11.0,1,1.0
+ETU-0036,G2,S1,Algorithmique et programmation C,13.75,13.5,0,1.0
+ETU-0036,G2,S1,Architecture des ordinateurs,14.25,12.75,0,0.6
+ETU-0036,G2,S1,Anglais 1,14.25,8.5,1,0.5
+ETU-0036,G2,S1,Techniques d'expression,10.75,9.75,3,1.0
+ETU-0036,G2,S2,Analyse 2,14.75,15.25,2,0.83
+ETU-0036,G2,S2,Probabilités et statistiques,15.5,13.75,1,1.0
+ETU-0036,G2,S2,Structures de données,15.25,13.25,0,1.0
+ETU-0036,G2,S2,Systèmes d'exploitation,14.5,12.25,1,1.0
+ETU-0036,G2,S2,Anglais 2,16.5,12.0,2,1.0
+ETU-0036,G2,S2,Gestion de projet,13.75,12.0,0,0.75
+ETU-0036,G2,S3,Bases de données,13.25,11.5,2,0.83
+ETU-0036,G2,S3,Réseaux informatiques,13.25,16.5,1,0.6
+ETU-0036,G2,S3,Programmation orientée objet,15.0,13.25,2,0.67
+ETU-0036,G2,S3,Recherche opérationnelle,14.75,14.25,1,0.8
+ETU-0036,G2,S3,Anglais 3,10.75,13.0,1,1.0
+ETU-0036,G2,S3,Économie de l'entreprise,13.25,14.5,1,1.0
+ETU-0036,G2,S4,Développement web,14.0,14.75,4,1.0
+ETU-0036,G2,S4,Génie logiciel,13.75,16.0,1,0.8
+ETU-0036,G2,S4,Administration systèmes,12.5,11.25,2,1.0
+ETU-0036,G2,S4,Introduction à l'apprentissage automatique,14.5,14.0,5,1.0
+ETU-0036,G2,S4,Anglais 4,13.25,9.75,0,0.75
+ETU-0036,G2,S4,Droit du numérique,12.75,9.5,0,0.75
+ETU-0037,G2,S1,Analyse 1,8.75,6.25,1,0.83
+ETU-0037,G2,S1,Algèbre linéaire,5.75,5.75,1,1.0
+ETU-0037,G2,S1,Algorithmique et programmation C,7.75,12.75,0,1.0
+ETU-0037,G2,S1,Architecture des ordinateurs,10.75,10.0,3,1.0
+ETU-0037,G2,S1,Anglais 1,9.5,16.5,0,1.0
+ETU-0037,G2,S1,Techniques d'expression,9.75,6.75,0,1.0
+ETU-0037,G2,S2,Analyse 2,10.0,8.5,0,1.0
+ETU-0037,G2,S2,Probabilités et statistiques,11.5,10.25,0,1.0
+ETU-0037,G2,S2,Structures de données,11.5,9.25,0,1.0
+ETU-0037,G2,S2,Systèmes d'exploitation,8.0,5.75,0,1.0
+ETU-0037,G2,S2,Anglais 2,13.75,12.0,0,1.0
+ETU-0037,G2,S2,Gestion de projet,12.5,13.75,1,1.0
+ETU-0037,G2,S3,Bases de données,10.0,11.75,0,1.0
+ETU-0037,G2,S3,Réseaux informatiques,13.25,5.5,0,1.0
+ETU-0037,G2,S3,Programmation orientée objet,10.75,16.25,0,1.0
+ETU-0037,G2,S3,Recherche opérationnelle,12.0,6.0,0,1.0
+ETU-0037,G2,S3,Anglais 3,12.5,10.5,1,1.0
+ETU-0037,G2,S3,Économie de l'entreprise,14.25,11.0,0,1.0
+ETU-0037,G2,S4,Développement web,11.0,7.75,0,1.0
+ETU-0037,G2,S4,Génie logiciel,15.0,9.25,0,1.0
+ETU-0037,G2,S4,Administration systèmes,11.0,12.0,0,1.0
+ETU-0037,G2,S4,Introduction à l'apprentissage automatique,11.0,9.25,0,1.0
+ETU-0037,G2,S4,Anglais 4,12.75,10.0,0,1.0
+ETU-0037,G2,S4,Droit du numérique,11.75,12.5,0,1.0
+ETU-0038,G2,S1,Analyse 1,9.5,13.0,2,0.83
+ETU-0038,G2,S1,Algèbre linéaire,7.5,7.75,3,0.4
+ETU-0038,G2,S1,Algorithmique et programmation C,12.0,10.75,3,0.83
+ETU-0038,G2,S1,Architecture des ordinateurs,11.5,9.75,3,0.6
+ETU-0038,G2,S1,Anglais 1,9.25,8.5,1,0.5
+ETU-0038,G2,S1,Techniques d'expression,10.75,8.25,2,1.0
+ETU-0038,G2,S2,Analyse 2,7.5,3.25,5,0.5
+ETU-0038,G2,S2,Probabilités et statistiques,9.5,5.75,1,0.6
+ETU-0038,G2,S2,Structures de données,9.75,7.0,6,0.67
+ETU-0038,G2,S2,Systèmes d'exploitation,10.25,9.25,2,0.8
+ETU-0038,G2,S2,Anglais 2,8.25,6.75,3,0.5
+ETU-0038,G2,S2,Gestion de projet,12.75,13.5,2,1.0
+ETU-0038,G2,S3,Bases de données,11.0,10.0,3,0.83
+ETU-0038,G2,S3,Réseaux informatiques,10.25,11.0,3,1.0
+ETU-0038,G2,S3,Programmation orientée objet,10.5,10.0,3,0.83
+ETU-0038,G2,S3,Recherche opérationnelle,7.5,1.25,4,0.8
+ETU-0038,G2,S3,Anglais 3,8.75,11.0,0,0.75
+ETU-0038,G2,S3,Économie de l'entreprise,6.25,8.0,4,0.5
+ETU-0038,G2,S4,Développement web,9.0,10.75,8,0.67
+ETU-0038,G2,S4,Génie logiciel,7.5,8.0,1,0.6
+ETU-0038,G2,S4,Administration systèmes,10.0,6.75,4,1.0
+ETU-0038,G2,S4,Introduction à l'apprentissage automatique,5.0,7.75,3,1.0
+ETU-0038,G2,S4,Anglais 4,8.0,8.5,3,0.75
+ETU-0038,G2,S4,Droit du numérique,14.25,9.25,3,1.0
+ETU-0039,G2,S1,Analyse 1,9.5,8.75,2,0.83
+ETU-0039,G2,S1,Algèbre linéaire,7.25,8.5,1,1.0
+ETU-0039,G2,S1,Algorithmique et programmation C,9.5,7.0,5,0.83
+ETU-0039,G2,S1,Architecture des ordinateurs,9.5,6.25,1,1.0
+ETU-0039,G2,S1,Anglais 1,8.5,6.5,1,1.0
+ETU-0039,G2,S1,Techniques d'expression,11.0,8.0,3,1.0
+ETU-0040,G2,S1,Analyse 1,13.0,15.75,3,0.33
+ETU-0040,G2,S1,Algèbre linéaire,13.5,12.0,4,0.8
+ETU-0040,G2,S1,Algorithmique et programmation C,13.25,11.25,4,0.5
+ETU-0040,G2,S1,Architecture des ordinateurs,12.25,7.0,3,0.2
+ETU-0040,G2,S1,Anglais 1,9.75,7.75,4,0.75
+ETU-0040,G2,S1,Techniques d'expression,16.0,14.5,2,0.75
+ETU-0040,G2,S2,Analyse 2,14.25,7.5,3,0.83
+ETU-0040,G2,S2,Probabilités et statistiques,13.5,8.75,2,0.4
+ETU-0040,G2,S2,Structures de données,11.5,10.5,5,0.83
+ETU-0040,G2,S2,Systèmes d'exploitation,13.75,11.25,6,0.8
+ETU-0040,G2,S2,Anglais 2,9.5,12.75,1,1.0
+ETU-0040,G2,S2,Gestion de projet,10.75,7.25,3,0.75
+ETU-0040,G2,S3,Bases de données,8.75,4.5,6,0.0
+ETU-0040,G2,S3,Réseaux informatiques,10.25,6.25,2,0.6
+ETU-0040,G2,S3,Programmation orientée objet,9.0,6.5,6,0.5
+ETU-0040,G2,S3,Recherche opérationnelle,14.25,13.5,5,1.0
+ETU-0040,G2,S3,Anglais 3,6.25,9.5,4,0.25
+ETU-0040,G2,S3,Économie de l'entreprise,8.75,7.75,3,0.5
+ETU-0040,G2,S4,Développement web,10.0,8.5,7,0.33
+ETU-0040,G2,S4,Génie logiciel,11.5,9.5,1,0.6
+ETU-0040,G2,S4,Administration systèmes,9.75,10.0,0,1.0
+ETU-0040,G2,S4,Introduction à l'apprentissage automatique,9.75,8.25,3,0.83
+ETU-0040,G2,S4,Anglais 4,7.5,5.75,3,0.25
+ETU-0040,G2,S4,Droit du numérique,8.75,11.75,2,0.25
+ETU-0041,G2,S1,Analyse 1,12.25,8.0,4,0.67
+ETU-0041,G2,S1,Algèbre linéaire,9.75,7.5,2,0.6
+ETU-0041,G2,S1,Algorithmique et programmation C,9.25,5.5,2,0.83
+ETU-0041,G2,S1,Architecture des ordinateurs,12.75,9.25,3,0.8
+ETU-0041,G2,S1,Anglais 1,10.75,9.0,3,1.0
+ETU-0041,G2,S1,Techniques d'expression,9.25,14.0,1,0.75
+ETU-0041,G2,S2,Analyse 2,11.0,10.75,4,0.83
+ETU-0041,G2,S2,Probabilités et statistiques,10.25,13.25,3,0.8
+ETU-0041,G2,S2,Structures de données,9.0,6.5,5,0.83
+ETU-0041,G2,S2,Systèmes d'exploitation,9.0,11.0,4,1.0
+ETU-0041,G2,S2,Anglais 2,9.75,8.5,2,0.25
+ETU-0041,G2,S2,Gestion de projet,14.5,7.25,1,0.75
+ETU-0041,G2,S3,Bases de données,9.5,9.75,0,1.0
+ETU-0041,G2,S3,Réseaux informatiques,13.25,5.5,1,0.6
+ETU-0041,G2,S3,Programmation orientée objet,9.5,6.0,3,0.83
+ETU-0041,G2,S3,Recherche opérationnelle,12.25,11.5,0,0.8
+ETU-0041,G2,S3,Anglais 3,8.5,12.5,1,0.75
+ETU-0041,G2,S3,Économie de l'entreprise,11.75,12.25,1,0.75
+ETU-0041,G2,S4,Développement web,9.0,6.75,2,0.67
+ETU-0041,G2,S4,Génie logiciel,7.75,2.75,3,1.0
+ETU-0041,G2,S4,Administration systèmes,7.25,3.75,3,0.6
+ETU-0041,G2,S4,Introduction à l'apprentissage automatique,8.0,6.5,2,0.67
+ETU-0041,G2,S4,Anglais 4,9.0,13.0,1,0.75
+ETU-0041,G2,S4,Droit du numérique,12.0,10.0,1,1.0
+ETU-0042,G2,S1,Analyse 1,8.25,7.0,3,0.5
+ETU-0042,G2,S1,Algèbre linéaire,9.25,14.5,4,0.4
+ETU-0042,G2,S1,Algorithmique et programmation C,11.0,12.5,3,0.5
+ETU-0042,G2,S1,Architecture des ordinateurs,13.75,7.75,3,0.6
+ETU-0042,G2,S1,Anglais 1,15.25,9.5,1,0.75
+ETU-0042,G2,S1,Techniques d'expression,14.0,12.25,2,0.25
+ETU-0042,G2,S2,Analyse 2,9.75,13.25,3,0.67
+ETU-0042,G2,S2,Probabilités et statistiques,10.0,10.0,5,0.6
+ETU-0042,G2,S2,Structures de données,13.0,9.25,7,0.83
+ETU-0042,G2,S2,Systèmes d'exploitation,10.5,7.5,3,0.6
+ETU-0042,G2,S2,Anglais 2,12.25,13.5,1,0.75
+ETU-0042,G2,S2,Gestion de projet,10.5,10.0,3,0.5
+ETU-0042,G2,S3,Bases de données,7.25,8.25,3,0.5
+ETU-0042,G2,S3,Réseaux informatiques,10.75,13.25,1,0.6
+ETU-0042,G2,S3,Programmation orientée objet,13.0,7.25,1,1.0
+ETU-0042,G2,S3,Recherche opérationnelle,7.25,9.25,3,0.8
+ETU-0042,G2,S3,Anglais 3,8.75,10.25,3,0.75
+ETU-0042,G2,S3,Économie de l'entreprise,12.5,9.25,0,0.5
+ETU-0042,G2,S4,Développement web,7.5,6.5,6,0.0
+ETU-0042,G2,S4,Génie logiciel,10.5,8.5,5,0.8
+ETU-0042,G2,S4,Administration systèmes,11.0,9.5,1,0.6
+ETU-0042,G2,S4,Introduction à l'apprentissage automatique,12.0,5.0,8,0.67
+ETU-0042,G2,S4,Anglais 4,11.75,9.75,1,0.25
+ETU-0042,G2,S4,Droit du numérique,11.25,8.5,1,0.5
+ETU-0043,G2,S1,Analyse 1,12.75,16.0,3,1.0
+ETU-0043,G2,S1,Algèbre linéaire,11.75,12.75,2,1.0
+ETU-0043,G2,S1,Algorithmique et programmation C,9.5,12.25,3,0.5
+ETU-0043,G2,S1,Architecture des ordinateurs,15.75,9.75,2,0.8
+ETU-0043,G2,S1,Anglais 1,16.0,14.0,0,0.25
+ETU-0043,G2,S1,Techniques d'expression,15.5,12.75,2,0.75
+ETU-0043,G2,S2,Analyse 2,14.75,11.75,2,1.0
+ETU-0043,G2,S2,Probabilités et statistiques,12.0,13.0,3,1.0
+ETU-0043,G2,S2,Structures de données,15.75,10.25,1,1.0
+ETU-0043,G2,S2,Systèmes d'exploitation,12.25,15.5,1,0.8
+ETU-0043,G2,S2,Anglais 2,17.5,10.0,1,1.0
+ETU-0043,G2,S2,Gestion de projet,14.25,15.0,0,1.0
+ETU-0043,G2,S3,Bases de données,12.5,14.0,1,0.83
+ETU-0043,G2,S3,Réseaux informatiques,14.0,16.0,0,1.0
+ETU-0043,G2,S3,Programmation orientée objet,16.25,11.75,3,1.0
+ETU-0043,G2,S3,Recherche opérationnelle,16.25,15.75,1,0.6
+ETU-0043,G2,S3,Anglais 3,16.5,11.0,1,1.0
+ETU-0043,G2,S3,Économie de l'entreprise,16.75,12.75,2,1.0
+ETU-0043,G2,S4,Développement web,16.5,16.25,0,1.0
+ETU-0043,G2,S4,Génie logiciel,15.0,12.75,2,0.6
+ETU-0043,G2,S4,Administration systèmes,11.0,12.75,2,0.4
+ETU-0043,G2,S4,Introduction à l'apprentissage automatique,14.0,10.0,1,0.67
+ETU-0043,G2,S4,Anglais 4,16.5,13.0,0,0.75
+ETU-0043,G2,S4,Droit du numérique,17.75,13.75,1,1.0
+ETU-0044,G2,S1,Analyse 1,16.5,16.0,0,1.0
+ETU-0044,G2,S1,Algèbre linéaire,16.75,18.0,1,1.0
+ETU-0044,G2,S1,Algorithmique et programmation C,12.75,12.75,0,1.0
+ETU-0044,G2,S1,Architecture des ordinateurs,11.5,14.75,0,1.0
+ETU-0044,G2,S1,Anglais 1,14.5,17.5,0,1.0
+ETU-0044,G2,S1,Techniques d'expression,15.25,18.75,0,1.0
+ETU-0044,G2,S2,Analyse 2,16.75,15.75,1,1.0
+ETU-0044,G2,S2,Probabilités et statistiques,18.0,15.0,0,1.0
+ETU-0044,G2,S2,Structures de données,12.75,9.0,0,1.0
+ETU-0044,G2,S2,Systèmes d'exploitation,12.0,13.25,2,1.0
+ETU-0044,G2,S2,Anglais 2,14.0,13.25,0,1.0
+ETU-0044,G2,S2,Gestion de projet,16.25,17.75,0,0.5
+ETU-0044,G2,S3,Bases de données,14.0,11.75,1,1.0
+ETU-0044,G2,S3,Réseaux informatiques,14.25,11.25,1,1.0
+ETU-0044,G2,S3,Programmation orientée objet,13.25,13.5,0,1.0
+ETU-0044,G2,S3,Recherche opérationnelle,14.5,15.0,0,1.0
+ETU-0044,G2,S3,Anglais 3,19.5,16.25,1,1.0
+ETU-0044,G2,S3,Économie de l'entreprise,19.75,13.75,0,0.5
+ETU-0044,G2,S4,Développement web,15.5,16.75,1,1.0
+ETU-0044,G2,S4,Génie logiciel,13.25,11.0,0,1.0
+ETU-0044,G2,S4,Administration systèmes,12.25,10.5,2,0.8
+ETU-0044,G2,S4,Introduction à l'apprentissage automatique,14.75,12.0,0,1.0
+ETU-0044,G2,S4,Anglais 4,17.5,15.0,0,1.0
+ETU-0044,G2,S4,Droit du numérique,17.25,17.0,0,1.0
+ETU-0045,G2,S1,Analyse 1,13.5,14.75,1,1.0
+ETU-0045,G2,S1,Algèbre linéaire,15.25,10.25,2,0.6
+ETU-0045,G2,S1,Algorithmique et programmation C,17.5,14.0,2,0.83
+ETU-0045,G2,S1,Architecture des ordinateurs,12.75,13.75,0,1.0
+ETU-0045,G2,S1,Anglais 1,15.5,16.5,2,1.0
+ETU-0045,G2,S1,Techniques d'expression,15.0,12.5,0,1.0
+ETU-0045,G2,S2,Analyse 2,15.0,12.0,2,0.67
+ETU-0045,G2,S2,Probabilités et statistiques,15.5,13.75,3,0.8
+ETU-0045,G2,S2,Structures de données,17.25,15.75,1,0.83
+ETU-0045,G2,S2,Systèmes d'exploitation,15.0,13.25,2,0.8
+ETU-0045,G2,S2,Anglais 2,17.0,16.5,0,1.0
+ETU-0045,G2,S2,Gestion de projet,14.5,14.75,0,0.75
+ETU-0045,G2,S3,Bases de données,17.0,18.75,2,0.83
+ETU-0045,G2,S3,Réseaux informatiques,14.75,17.25,2,0.8
+ETU-0045,G2,S3,Programmation orientée objet,17.25,9.5,1,0.67
+ETU-0045,G2,S3,Recherche opérationnelle,15.0,15.75,1,0.8
+ETU-0045,G2,S3,Anglais 3,15.75,14.75,1,1.0
+ETU-0045,G2,S3,Économie de l'entreprise,13.25,14.0,2,0.75
+ETU-0045,G2,S4,Développement web,17.5,11.25,5,1.0
+ETU-0045,G2,S4,Génie logiciel,16.25,17.75,1,0.8
+ETU-0045,G2,S4,Administration systèmes,16.5,12.75,2,0.6
+ETU-0045,G2,S4,Introduction à l'apprentissage automatique,14.25,13.5,3,0.83
+ETU-0045,G2,S4,Anglais 4,13.25,9.75,3,0.75
+ETU-0045,G2,S4,Droit du numérique,12.0,11.5,1,0.5
+ETU-0046,G2,S1,Analyse 1,10.75,14.0,1,1.0
+ETU-0046,G2,S1,Algèbre linéaire,11.0,9.75,0,1.0
+ETU-0046,G2,S1,Algorithmique et programmation C,10.0,8.75,0,1.0
+ETU-0046,G2,S1,Architecture des ordinateurs,11.75,8.0,0,0.8
+ETU-0046,G2,S1,Anglais 1,11.75,15.0,0,1.0
+ETU-0046,G2,S1,Techniques d'expression,9.5,6.25,0,1.0
+ETU-0046,G2,S2,Analyse 2,12.0,12.0,0,1.0
+ETU-0046,G2,S2,Probabilités et statistiques,16.75,8.25,0,1.0
+ETU-0046,G2,S2,Structures de données,11.75,11.25,0,1.0
+ETU-0046,G2,S2,Systèmes d'exploitation,10.75,13.25,1,0.8
+ETU-0046,G2,S2,Anglais 2,13.0,13.25,0,1.0
+ETU-0046,G2,S2,Gestion de projet,15.5,11.0,0,0.75
+ETU-0046,G2,S3,Bases de données,12.75,14.5,0,1.0
+ETU-0046,G2,S3,Réseaux informatiques,11.75,11.0,0,1.0
+ETU-0046,G2,S3,Programmation orientée objet,13.75,14.0,0,1.0
+ETU-0046,G2,S3,Recherche opérationnelle,15.75,11.5,0,1.0
+ETU-0046,G2,S3,Anglais 3,11.75,10.25,0,1.0
+ETU-0046,G2,S3,Économie de l'entreprise,12.0,12.25,0,1.0
+ETU-0046,G2,S4,Développement web,15.25,14.25,0,1.0
+ETU-0046,G2,S4,Génie logiciel,16.0,11.25,0,1.0
+ETU-0046,G2,S4,Administration systèmes,12.75,14.0,0,1.0
+ETU-0046,G2,S4,Introduction à l'apprentissage automatique,15.25,12.25,0,1.0
+ETU-0046,G2,S4,Anglais 4,15.0,15.5,0,1.0
+ETU-0046,G2,S4,Droit du numérique,12.5,8.0,0,1.0
+ETU-0047,G2,S1,Analyse 1,15.0,15.5,3,1.0
+ETU-0047,G2,S1,Algèbre linéaire,14.75,15.75,2,1.0
+ETU-0047,G2,S1,Algorithmique et programmation C,15.25,15.0,1,1.0
+ETU-0047,G2,S1,Architecture des ordinateurs,17.25,15.5,2,1.0
+ETU-0047,G2,S1,Anglais 1,16.75,16.75,0,1.0
+ETU-0047,G2,S1,Techniques d'expression,20.0,16.5,3,1.0
+ETU-0047,G2,S2,Analyse 2,16.25,13.5,2,0.83
+ETU-0047,G2,S2,Probabilités et statistiques,15.75,12.5,1,0.8
+ETU-0047,G2,S2,Structures de données,15.75,11.5,1,0.83
+ETU-0047,G2,S2,Systèmes d'exploitation,14.0,12.0,1,0.4
+ETU-0047,G2,S2,Anglais 2,18.75,14.0,1,0.75
+ETU-0047,G2,S2,Gestion de projet,15.5,20.0,0,1.0
+ETU-0047,G2,S3,Bases de données,16.75,10.5,1,0.67
+ETU-0047,G2,S3,Réseaux informatiques,14.0,14.75,2,0.6
+ETU-0047,G2,S3,Programmation orientée objet,17.75,15.25,1,0.83
+ETU-0047,G2,S3,Recherche opérationnelle,16.5,14.0,1,1.0
+ETU-0047,G2,S3,Anglais 3,15.25,12.75,1,1.0
+ETU-0047,G2,S3,Économie de l'entreprise,17.5,17.5,2,0.5
+ETU-0047,G2,S4,Développement web,16.75,15.75,0,1.0
+ETU-0047,G2,S4,Génie logiciel,15.75,18.25,2,0.8
+ETU-0047,G2,S4,Administration systèmes,15.5,8.75,1,0.6
+ETU-0047,G2,S4,Introduction à l'apprentissage automatique,17.5,10.5,4,0.83
+ETU-0047,G2,S4,Anglais 4,20.0,17.25,1,1.0
+ETU-0047,G2,S4,Droit du numérique,19.25,15.0,0,0.75
+ETU-0048,G2,S1,Analyse 1,9.5,7.5,5,0.67
+ETU-0048,G2,S1,Algèbre linéaire,8.0,8.0,1,1.0
+ETU-0048,G2,S1,Algorithmique et programmation C,7.5,7.0,4,0.67
+ETU-0048,G2,S1,Architecture des ordinateurs,10.25,5.5,0,0.6
+ETU-0048,G2,S1,Anglais 1,11.0,4.25,0,0.75
+ETU-0048,G2,S1,Techniques d'expression,9.75,5.25,2,0.5
+ETU-0048,G2,S2,Analyse 2,8.75,7.0,2,0.67
+ETU-0048,G2,S2,Probabilités et statistiques,8.0,6.75,1,1.0
+ETU-0048,G2,S2,Structures de données,10.5,11.0,0,1.0
+ETU-0048,G2,S2,Systèmes d'exploitation,6.25,12.0,0,0.8
+ETU-0048,G2,S2,Anglais 2,7.25,8.25,3,0.75
+ETU-0048,G2,S2,Gestion de projet,11.0,13.25,0,1.0
+ETU-0048,G2,S3,Bases de données,6.5,5.5,3,0.67
+ETU-0048,G2,S3,Réseaux informatiques,6.75,5.25,1,0.8
+ETU-0048,G2,S3,Programmation orientée objet,7.25,6.5,3,0.83
+ETU-0048,G2,S3,Recherche opérationnelle,9.25,9.0,1,1.0
+ETU-0048,G2,S3,Anglais 3,10.25,8.25,0,0.75
+ETU-0048,G2,S3,Économie de l'entreprise,6.75,4.25,1,0.5
+ETU-0049,G2,S1,Analyse 1,14.75,11.25,3,0.83
+ETU-0049,G2,S1,Algèbre linéaire,8.75,10.75,1,0.4
+ETU-0049,G2,S1,Algorithmique et programmation C,14.5,16.5,2,0.5
+ETU-0049,G2,S1,Architecture des ordinateurs,12.25,16.75,5,0.6
+ETU-0049,G2,S1,Anglais 1,15.5,13.75,1,0.5
+ETU-0049,G2,S1,Techniques d'expression,16.0,12.5,0,0.5
+ETU-0049,G2,S2,Analyse 2,11.75,10.25,1,0.67
+ETU-0049,G2,S2,Probabilités et statistiques,15.25,17.5,2,0.8
+ETU-0049,G2,S2,Structures de données,12.75,9.75,4,0.67
+ETU-0049,G2,S2,Systèmes d'exploitation,17.25,15.75,1,0.8
+ETU-0049,G2,S2,Anglais 2,11.0,10.75,2,0.5
+ETU-0049,G2,S2,Gestion de projet,13.75,9.5,2,0.0
+ETU-0049,G2,S3,Bases de données,13.25,13.0,3,0.83
+ETU-0049,G2,S3,Réseaux informatiques,15.0,13.75,4,0.8
+ETU-0049,G2,S3,Programmation orientée objet,12.25,11.25,3,0.5
+ETU-0049,G2,S3,Recherche opérationnelle,11.75,9.25,1,0.8
+ETU-0049,G2,S3,Anglais 3,9.75,8.5,1,0.5
+ETU-0049,G2,S3,Économie de l'entreprise,15.25,15.0,0,0.75
+ETU-0049,G2,S4,Développement web,16.75,15.75,2,1.0
+ETU-0049,G2,S4,Génie logiciel,11.5,16.5,1,1.0
+ETU-0049,G2,S4,Administration systèmes,14.25,12.5,3,1.0
+ETU-0049,G2,S4,Introduction à l'apprentissage automatique,11.75,13.0,3,0.67
+ETU-0049,G2,S4,Anglais 4,15.75,9.75,2,0.75
+ETU-0049,G2,S4,Droit du numérique,15.0,11.5,2,1.0
+ETU-0050,G2,S1,Analyse 1,14.0,16.25,0,1.0
+ETU-0050,G2,S1,Algèbre linéaire,15.5,10.0,0,1.0
+ETU-0050,G2,S1,Algorithmique et programmation C,14.5,16.0,0,1.0
+ETU-0050,G2,S1,Architecture des ordinateurs,18.0,17.25,0,1.0
+ETU-0050,G2,S1,Anglais 1,14.75,11.25,0,1.0
+ETU-0050,G2,S1,Techniques d'expression,19.25,19.0,0,1.0
+ETU-0050,G2,S2,Analyse 2,14.0,12.5,0,1.0
+ETU-0050,G2,S2,Probabilités et statistiques,15.75,11.5,0,1.0
+ETU-0050,G2,S2,Structures de données,18.0,13.75,0,1.0
+ETU-0050,G2,S2,Systèmes d'exploitation,20.0,17.0,0,1.0
+ETU-0050,G2,S2,Anglais 2,20.0,16.0,1,1.0
+ETU-0050,G2,S2,Gestion de projet,18.5,18.75,0,1.0
+ETU-0050,G2,S3,Bases de données,19.25,19.75,1,1.0
+ETU-0050,G2,S3,Réseaux informatiques,19.0,17.25,0,1.0
+ETU-0050,G2,S3,Programmation orientée objet,18.25,15.75,1,1.0
+ETU-0050,G2,S3,Recherche opérationnelle,16.25,16.75,0,1.0
+ETU-0050,G2,S3,Anglais 3,18.25,12.25,1,1.0
+ETU-0050,G2,S3,Économie de l'entreprise,18.5,20.0,0,1.0
+ETU-0050,G2,S4,Développement web,19.25,18.0,1,1.0
+ETU-0050,G2,S4,Génie logiciel,16.25,18.5,0,0.8
+ETU-0050,G2,S4,Administration systèmes,19.25,16.5,1,1.0
+ETU-0050,G2,S4,Introduction à l'apprentissage automatique,12.0,13.75,0,1.0
+ETU-0050,G2,S4,Anglais 4,19.75,17.25,0,0.75
+ETU-0050,G2,S4,Droit du numérique,19.25,19.75,0,1.0
+ETU-0051,G2,S1,Analyse 1,9.5,9.5,2,0.67
+ETU-0051,G2,S1,Algèbre linéaire,13.5,9.25,1,0.8
+ETU-0051,G2,S1,Algorithmique et programmation C,12.25,10.25,6,0.83
+ETU-0051,G2,S1,Architecture des ordinateurs,14.25,11.5,1,0.8
+ETU-0051,G2,S1,Anglais 1,8.75,7.25,3,0.75
+ETU-0051,G2,S1,Techniques d'expression,10.75,9.0,2,0.75
+ETU-0051,G2,S2,Analyse 2,9.5,9.0,5,1.0
+ETU-0051,G2,S2,Probabilités et statistiques,9.0,8.5,1,0.8
+ETU-0051,G2,S2,Structures de données,13.5,14.25,1,0.67
+ETU-0051,G2,S2,Systèmes d'exploitation,12.0,13.0,1,0.6
+ETU-0051,G2,S2,Anglais 2,10.25,11.0,2,0.75
+ETU-0051,G2,S2,Gestion de projet,12.0,13.75,0,1.0
+ETU-0051,G2,S3,Bases de données,10.0,12.75,0,0.67
+ETU-0051,G2,S3,Réseaux informatiques,11.0,13.75,1,1.0
+ETU-0051,G2,S3,Programmation orientée objet,13.5,14.0,0,0.83
+ETU-0051,G2,S3,Recherche opérationnelle,11.75,12.5,0,0.8
+ETU-0051,G2,S3,Anglais 3,11.0,6.75,0,1.0
+ETU-0051,G2,S3,Économie de l'entreprise,12.0,10.25,0,0.75
+ETU-0051,G2,S4,Développement web,15.75,13.0,1,0.83
+ETU-0051,G2,S4,Génie logiciel,11.0,12.25,3,0.8
+ETU-0051,G2,S4,Administration systèmes,13.5,10.5,1,1.0
+ETU-0051,G2,S4,Introduction à l'apprentissage automatique,10.0,11.25,1,0.67
+ETU-0051,G2,S4,Anglais 4,12.0,11.75,0,1.0
+ETU-0051,G2,S4,Droit du numérique,12.0,12.0,0,1.0
+ETU-0052,G2,S1,Analyse 1,11.75,10.25,3,1.0
+ETU-0052,G2,S1,Algèbre linéaire,11.75,13.75,3,1.0
+ETU-0052,G2,S1,Algorithmique et programmation C,16.75,15.0,3,0.67
+ETU-0052,G2,S1,Architecture des ordinateurs,14.0,11.5,3,0.8
+ETU-0052,G2,S1,Anglais 1,10.25,12.25,1,0.75
+ETU-0052,G2,S1,Techniques d'expression,15.0,11.75,2,0.5
+ETU-0052,G2,S2,Analyse 2,11.5,10.25,2,1.0
+ETU-0052,G2,S2,Probabilités et statistiques,12.25,9.0,1,0.6
+ETU-0052,G2,S2,Structures de données,15.0,13.0,2,0.67
+ETU-0052,G2,S2,Systèmes d'exploitation,12.25,12.0,2,1.0
+ETU-0052,G2,S2,Anglais 2,14.0,16.0,1,1.0
+ETU-0052,G2,S2,Gestion de projet,16.75,15.75,1,1.0
+ETU-0052,G2,S3,Bases de données,14.25,12.0,3,0.83
+ETU-0052,G2,S3,Réseaux informatiques,15.75,13.25,0,1.0
+ETU-0052,G2,S3,Programmation orientée objet,12.5,11.0,4,0.83
+ETU-0052,G2,S3,Recherche opérationnelle,11.25,12.25,3,1.0
+ETU-0052,G2,S3,Anglais 3,11.75,12.25,2,1.0
+ETU-0052,G2,S3,Économie de l'entreprise,16.0,13.75,0,0.5
+ETU-0052,G2,S4,Développement web,15.75,15.25,0,1.0
+ETU-0052,G2,S4,Génie logiciel,14.5,11.0,1,1.0
+ETU-0052,G2,S4,Administration systèmes,18.5,14.25,2,1.0
+ETU-0052,G2,S4,Introduction à l'apprentissage automatique,13.75,14.5,3,1.0
+ETU-0052,G2,S4,Anglais 4,13.75,14.25,0,0.75
+ETU-0052,G2,S4,Droit du numérique,15.25,15.5,2,0.75
+ETU-0053,G2,S1,Analyse 1,11.0,12.5,0,0.83
+ETU-0053,G2,S1,Algèbre linéaire,11.5,10.5,2,0.8
+ETU-0053,G2,S1,Algorithmique et programmation C,13.25,12.0,0,0.83
+ETU-0053,G2,S1,Architecture des ordinateurs,13.0,10.5,2,0.8
+ETU-0053,G2,S1,Anglais 1,15.75,14.5,2,1.0
+ETU-0053,G2,S1,Techniques d'expression,14.75,14.0,0,1.0
+ETU-0053,G2,S2,Analyse 2,15.25,13.5,0,0.83
+ETU-0053,G2,S2,Probabilités et statistiques,13.75,12.5,0,1.0
+ETU-0053,G2,S2,Structures de données,14.25,14.25,0,1.0
+ETU-0053,G2,S2,Systèmes d'exploitation,15.75,13.25,0,1.0
+ETU-0053,G2,S2,Anglais 2,12.5,15.75,0,0.75
+ETU-0053,G2,S2,Gestion de projet,18.75,8.5,0,1.0
+ETU-0053,G2,S3,Bases de données,13.5,12.75,0,1.0
+ETU-0053,G2,S3,Réseaux informatiques,13.75,15.5,0,1.0
+ETU-0053,G2,S3,Programmation orientée objet,10.5,9.75,3,1.0
+ETU-0053,G2,S3,Recherche opérationnelle,13.0,7.75,1,0.8
+ETU-0053,G2,S3,Anglais 3,13.75,13.0,0,0.75
+ETU-0053,G2,S3,Économie de l'entreprise,15.5,14.5,0,1.0
+ETU-0053,G2,S4,Développement web,14.25,13.75,0,1.0
+ETU-0053,G2,S4,Génie logiciel,14.75,11.25,0,1.0
+ETU-0053,G2,S4,Administration systèmes,12.75,11.25,0,1.0
+ETU-0053,G2,S4,Introduction à l'apprentissage automatique,13.25,11.75,1,1.0
+ETU-0053,G2,S4,Anglais 4,18.75,13.5,0,1.0
+ETU-0053,G2,S4,Droit du numérique,12.5,17.5,0,1.0
+ETU-0054,G2,S1,Analyse 1,13.0,8.5,0,1.0
+ETU-0054,G2,S1,Algèbre linéaire,14.75,12.75,0,1.0
+ETU-0054,G2,S1,Algorithmique et programmation C,19.5,17.75,0,1.0
+ETU-0054,G2,S1,Architecture des ordinateurs,19.25,9.25,1,0.8
+ETU-0054,G2,S1,Anglais 1,12.75,13.25,0,0.75
+ETU-0054,G2,S1,Techniques d'expression,18.0,16.25,0,1.0
+ETU-0054,G2,S2,Analyse 2,15.25,9.75,0,1.0
+ETU-0054,G2,S2,Probabilités et statistiques,13.25,9.0,0,1.0
+ETU-0054,G2,S2,Structures de données,18.75,16.75,0,1.0
+ETU-0054,G2,S2,Systèmes d'exploitation,19.5,13.25,0,1.0
+ETU-0054,G2,S2,Anglais 2,18.25,16.5,0,1.0
+ETU-0054,G2,S2,Gestion de projet,19.0,12.0,0,1.0
+ETU-0054,G2,S3,Bases de données,20.0,20.0,0,1.0
+ETU-0054,G2,S3,Réseaux informatiques,17.25,17.0,0,1.0
+ETU-0054,G2,S3,Programmation orientée objet,20.0,19.5,0,1.0
+ETU-0054,G2,S3,Recherche opérationnelle,15.0,14.5,0,1.0
+ETU-0054,G2,S3,Anglais 3,16.5,15.75,0,1.0
+ETU-0054,G2,S3,Économie de l'entreprise,17.5,19.0,0,1.0
+ETU-0054,G2,S4,Développement web,19.75,18.75,0,1.0
+ETU-0054,G2,S4,Génie logiciel,19.25,18.75,0,1.0
+ETU-0054,G2,S4,Administration systèmes,18.0,16.5,0,1.0
+ETU-0054,G2,S4,Introduction à l'apprentissage automatique,15.75,13.25,0,1.0
+ETU-0054,G2,S4,Anglais 4,17.75,20.0,1,1.0
+ETU-0054,G2,S4,Droit du numérique,18.5,15.5,0,1.0
+ETU-0055,G2,S1,Analyse 1,14.0,13.75,2,0.67
+ETU-0055,G2,S1,Algèbre linéaire,14.25,11.75,2,1.0
+ETU-0055,G2,S1,Algorithmique et programmation C,12.5,8.75,3,1.0
+ETU-0055,G2,S1,Architecture des ordinateurs,11.0,14.0,0,1.0
+ETU-0055,G2,S1,Anglais 1,12.75,10.75,2,1.0
+ETU-0055,G2,S1,Techniques d'expression,12.5,9.0,2,0.5
+ETU-0055,G2,S2,Analyse 2,10.5,10.25,2,0.5
+ETU-0055,G2,S2,Probabilités et statistiques,14.0,15.25,3,0.6
+ETU-0055,G2,S2,Structures de données,14.25,12.0,3,0.5
+ETU-0055,G2,S2,Systèmes d'exploitation,13.5,11.75,2,0.4
+ETU-0055,G2,S2,Anglais 2,11.0,12.0,2,0.25
+ETU-0055,G2,S2,Gestion de projet,14.75,14.0,1,0.5
+ETU-0055,G2,S3,Bases de données,11.0,13.25,2,0.67
+ETU-0055,G2,S3,Réseaux informatiques,10.5,14.5,5,0.4
+ETU-0055,G2,S3,Programmation orientée objet,10.0,13.25,1,0.5
+ETU-0055,G2,S3,Recherche opérationnelle,14.25,13.5,2,0.4
+ETU-0055,G2,S3,Anglais 3,10.25,8.75,5,0.25
+ETU-0055,G2,S3,Économie de l'entreprise,11.25,14.0,4,0.25
+ETU-0055,G2,S4,Développement web,11.75,13.75,4,0.83
+ETU-0055,G2,S4,Génie logiciel,11.25,12.75,5,0.2
+ETU-0055,G2,S4,Administration systèmes,10.75,8.75,3,0.6
+ETU-0055,G2,S4,Introduction à l'apprentissage automatique,10.25,9.5,10,0.67
+ETU-0055,G2,S4,Anglais 4,11.75,8.5,1,0.75
+ETU-0055,G2,S4,Droit du numérique,12.75,9.25,2,0.25
+ETU-0056,G2,S1,Analyse 1,9.5,7.25,1,0.67
+ETU-0056,G2,S1,Algèbre linéaire,13.5,12.0,1,1.0
+ETU-0056,G2,S1,Algorithmique et programmation C,12.0,11.25,0,1.0
+ETU-0056,G2,S1,Architecture des ordinateurs,11.25,9.25,2,1.0
+ETU-0056,G2,S1,Anglais 1,14.0,7.5,0,1.0
+ETU-0056,G2,S1,Techniques d'expression,8.5,14.5,0,0.75
+ETU-0056,G2,S2,Analyse 2,8.25,12.25,0,0.83
+ETU-0056,G2,S2,Probabilités et statistiques,13.25,10.75,1,1.0
+ETU-0056,G2,S2,Structures de données,13.75,8.0,0,0.83
+ETU-0056,G2,S2,Systèmes d'exploitation,10.0,14.75,2,1.0
+ETU-0056,G2,S2,Anglais 2,14.5,9.5,0,1.0
+ETU-0056,G2,S2,Gestion de projet,16.25,13.5,0,1.0
+ETU-0056,G2,S3,Bases de données,11.5,9.5,3,1.0
+ETU-0056,G2,S3,Réseaux informatiques,11.0,14.5,1,1.0
+ETU-0056,G2,S3,Programmation orientée objet,14.25,6.0,1,1.0
+ETU-0056,G2,S3,Recherche opérationnelle,11.25,11.25,0,0.8
+ETU-0056,G2,S3,Anglais 3,14.0,12.0,0,1.0
+ETU-0056,G2,S3,Économie de l'entreprise,11.25,12.75,0,1.0
+ETU-0056,G2,S4,Développement web,14.0,12.75,2,0.83
+ETU-0056,G2,S4,Génie logiciel,10.5,7.5,2,0.8
+ETU-0056,G2,S4,Administration systèmes,9.5,12.5,0,1.0
+ETU-0056,G2,S4,Introduction à l'apprentissage automatique,10.25,8.0,0,1.0
+ETU-0056,G2,S4,Anglais 4,13.75,10.25,1,1.0
+ETU-0056,G2,S4,Droit du numérique,11.75,12.0,1,0.75
+ETU-0057,G2,S1,Analyse 1,13.0,12.0,1,1.0
+ETU-0057,G2,S1,Algèbre linéaire,15.25,17.5,1,1.0
+ETU-0057,G2,S1,Algorithmique et programmation C,12.0,14.5,0,0.83
+ETU-0057,G2,S1,Architecture des ordinateurs,14.0,15.5,0,1.0
+ETU-0057,G2,S1,Anglais 1,15.0,11.75,0,0.75
+ETU-0057,G2,S1,Techniques d'expression,14.0,10.5,2,1.0
+ETU-0057,G2,S2,Analyse 2,15.25,14.75,0,0.83
+ETU-0057,G2,S2,Probabilités et statistiques,16.75,16.0,0,1.0
+ETU-0057,G2,S2,Structures de données,13.75,11.0,0,1.0
+ETU-0057,G2,S2,Systèmes d'exploitation,15.0,7.75,1,1.0
+ETU-0057,G2,S2,Anglais 2,20.0,12.25,0,1.0
+ETU-0057,G2,S2,Gestion de projet,15.0,10.75,1,1.0
+ETU-0057,G2,S3,Bases de données,13.0,13.5,2,0.67
+ETU-0057,G2,S3,Réseaux informatiques,14.25,15.0,0,1.0
+ETU-0057,G2,S3,Programmation orientée objet,13.75,16.25,0,0.67
+ETU-0057,G2,S3,Recherche opérationnelle,13.5,12.25,1,0.6
+ETU-0057,G2,S3,Anglais 3,16.5,14.25,0,0.5
+ETU-0057,G2,S3,Économie de l'entreprise,13.75,12.75,0,1.0
+ETU-0057,G2,S4,Développement web,13.25,11.5,1,0.67
+ETU-0057,G2,S4,Génie logiciel,19.0,16.75,0,1.0
+ETU-0057,G2,S4,Administration systèmes,14.5,10.25,1,1.0
+ETU-0057,G2,S4,Introduction à l'apprentissage automatique,16.5,12.75,1,0.83
+ETU-0057,G2,S4,Anglais 4,18.5,12.25,0,1.0
+ETU-0057,G2,S4,Droit du numérique,11.75,7.25,1,0.75
+ETU-0058,G2,S1,Analyse 1,18.25,13.5,1,0.67
+ETU-0058,G2,S1,Algèbre linéaire,16.5,19.5,1,1.0
+ETU-0058,G2,S1,Algorithmique et programmation C,15.5,12.5,1,0.83
+ETU-0058,G2,S1,Architecture des ordinateurs,15.5,15.25,3,1.0
+ETU-0058,G2,S1,Anglais 1,18.75,18.0,1,0.75
+ETU-0058,G2,S1,Techniques d'expression,20.0,18.75,0,1.0
+ETU-0058,G2,S2,Analyse 2,15.0,15.0,2,0.83
+ETU-0058,G2,S2,Probabilités et statistiques,16.75,17.25,1,0.8
+ETU-0058,G2,S2,Structures de données,17.75,11.5,1,1.0
+ETU-0058,G2,S2,Systèmes d'exploitation,17.5,12.75,3,0.6
+ETU-0058,G2,S2,Anglais 2,14.75,15.0,1,0.5
+ETU-0058,G2,S2,Gestion de projet,17.25,16.0,2,0.75
+ETU-0058,G2,S3,Bases de données,13.5,13.75,2,0.83
+ETU-0058,G2,S3,Réseaux informatiques,12.5,17.0,1,1.0
+ETU-0058,G2,S3,Programmation orientée objet,14.75,13.0,2,1.0
+ETU-0058,G2,S3,Recherche opérationnelle,15.75,16.0,4,0.8
+ETU-0058,G2,S3,Anglais 3,15.5,17.25,0,0.5
+ETU-0058,G2,S3,Économie de l'entreprise,14.5,13.75,1,0.5
+ETU-0058,G2,S4,Développement web,14.25,13.5,1,0.5
+ETU-0058,G2,S4,Génie logiciel,15.5,18.5,2,1.0
+ETU-0058,G2,S4,Administration systèmes,13.75,9.75,2,0.6
+ETU-0058,G2,S4,Introduction à l'apprentissage automatique,17.25,14.0,3,1.0
+ETU-0058,G2,S4,Anglais 4,19.75,18.75,1,1.0
+ETU-0058,G2,S4,Droit du numérique,18.0,14.25,0,0.75
+ETU-0059,G2,S1,Analyse 1,13.25,10.5,3,0.67
+ETU-0059,G2,S1,Algèbre linéaire,11.75,13.25,1,1.0
+ETU-0059,G2,S1,Algorithmique et programmation C,11.75,11.75,3,0.83
+ETU-0059,G2,S1,Architecture des ordinateurs,17.0,10.5,1,0.4
+ETU-0059,G2,S1,Anglais 1,15.75,14.25,2,0.75
+ETU-0059,G2,S1,Techniques d'expression,17.5,13.5,2,0.25
+ETU-0059,G2,S2,Analyse 2,11.75,8.5,3,0.67
+ETU-0059,G2,S2,Probabilités et statistiques,12.75,10.0,2,0.8
+ETU-0059,G2,S2,Structures de données,8.75,9.75,4,0.67
+ETU-0059,G2,S2,Systèmes d'exploitation,13.5,8.0,3,0.8
+ETU-0059,G2,S2,Anglais 2,13.75,15.75,1,0.75
+ETU-0059,G2,S2,Gestion de projet,15.75,9.25,3,0.75
+ETU-0059,G2,S3,Bases de données,14.0,9.25,2,0.83
+ETU-0059,G2,S3,Réseaux informatiques,11.75,5.75,2,0.6
+ETU-0059,G2,S3,Programmation orientée objet,10.0,10.25,5,0.83
+ETU-0059,G2,S3,Recherche opérationnelle,10.75,12.5,6,0.8
+ETU-0059,G2,S3,Anglais 3,12.0,9.75,0,0.5
+ETU-0059,G2,S3,Économie de l'entreprise,10.75,13.25,1,0.75
+ETU-0059,G2,S4,Développement web,13.25,9.0,3,1.0
+ETU-0059,G2,S4,Génie logiciel,12.0,9.75,2,0.8
+ETU-0059,G2,S4,Administration systèmes,11.75,8.0,0,0.8
+ETU-0059,G2,S4,Introduction à l'apprentissage automatique,14.0,9.75,3,0.83
+ETU-0059,G2,S4,Anglais 4,14.0,9.0,3,1.0
+ETU-0059,G2,S4,Droit du numérique,12.25,9.75,0,0.0
+ETU-0060,G2,S1,Analyse 1,11.0,11.25,0,1.0
+ETU-0060,G2,S1,Algèbre linéaire,12.5,10.5,0,1.0
+ETU-0060,G2,S1,Algorithmique et programmation C,16.5,11.5,0,1.0
+ETU-0060,G2,S1,Architecture des ordinateurs,18.25,11.0,0,1.0
+ETU-0060,G2,S1,Anglais 1,12.5,8.0,0,1.0
+ETU-0060,G2,S1,Techniques d'expression,16.25,11.25,0,1.0
+ETU-0060,G2,S2,Analyse 2,10.25,10.5,0,0.83
+ETU-0060,G2,S2,Probabilités et statistiques,13.25,9.75,1,0.8
+ETU-0060,G2,S2,Structures de données,14.25,18.0,1,1.0
+ETU-0060,G2,S2,Systèmes d'exploitation,13.75,9.25,1,0.6
+ETU-0060,G2,S2,Anglais 2,11.5,15.0,0,0.75
+ETU-0060,G2,S2,Gestion de projet,14.5,6.0,0,1.0
+ETU-0060,G2,S3,Bases de données,17.5,13.75,0,0.83
+ETU-0060,G2,S3,Réseaux informatiques,15.5,18.0,0,1.0
+ETU-0060,G2,S3,Programmation orientée objet,18.0,17.75,0,1.0
+ETU-0060,G2,S3,Recherche opérationnelle,14.25,12.25,1,1.0
+ETU-0060,G2,S3,Anglais 3,13.25,15.75,1,1.0
+ETU-0060,G2,S3,Économie de l'entreprise,13.25,16.0,2,1.0
+ETU-0060,G2,S4,Développement web,16.5,16.5,0,1.0
+ETU-0060,G2,S4,Génie logiciel,18.25,18.5,1,1.0
+ETU-0060,G2,S4,Administration systèmes,17.25,15.0,1,1.0
+ETU-0060,G2,S4,Introduction à l'apprentissage automatique,12.75,17.25,1,0.83
+ETU-0060,G2,S4,Anglais 4,13.5,12.25,0,0.75
+ETU-0060,G2,S4,Droit du numérique,12.5,12.5,1,1.0
+ETU-0061,G2,S1,Analyse 1,9.75,8.0,0,1.0
+ETU-0061,G2,S1,Algèbre linéaire,9.25,9.5,0,1.0
+ETU-0061,G2,S1,Algorithmique et programmation C,12.0,12.75,0,1.0
+ETU-0061,G2,S1,Architecture des ordinateurs,14.5,14.5,0,1.0
+ETU-0061,G2,S1,Anglais 1,12.0,12.75,0,1.0
+ETU-0061,G2,S1,Techniques d'expression,11.5,12.25,0,1.0
+ETU-0061,G2,S2,Analyse 2,9.5,7.75,1,1.0
+ETU-0061,G2,S2,Probabilités et statistiques,12.25,13.0,0,0.8
+ETU-0061,G2,S2,Structures de données,13.75,12.0,0,1.0
+ETU-0061,G2,S2,Systèmes d'exploitation,13.0,14.0,1,1.0
+ETU-0061,G2,S2,Anglais 2,11.75,13.75,0,1.0
+ETU-0061,G2,S2,Gestion de projet,15.5,9.25,0,0.75
+ETU-0061,G2,S3,Bases de données,13.75,13.75,0,1.0
+ETU-0061,G2,S3,Réseaux informatiques,12.5,15.25,0,1.0
+ETU-0061,G2,S3,Programmation orientée objet,12.75,9.0,1,0.83
+ETU-0061,G2,S3,Recherche opérationnelle,11.25,11.25,0,1.0
+ETU-0061,G2,S3,Anglais 3,11.75,11.0,0,1.0
+ETU-0061,G2,S3,Économie de l'entreprise,14.5,11.5,0,1.0
+ETU-0061,G2,S4,Développement web,13.0,12.0,1,1.0
+ETU-0061,G2,S4,Génie logiciel,12.75,12.25,0,1.0
+ETU-0061,G2,S4,Administration systèmes,11.0,9.0,0,1.0
+ETU-0061,G2,S4,Introduction à l'apprentissage automatique,12.25,12.0,0,1.0
+ETU-0061,G2,S4,Anglais 4,13.25,14.25,0,1.0
+ETU-0061,G2,S4,Droit du numérique,14.5,14.0,0,1.0
+ETU-0062,G2,S1,Analyse 1,15.25,13.5,4,0.83
+ETU-0062,G2,S1,Algèbre linéaire,13.5,12.25,2,0.4
+ETU-0062,G2,S1,Algorithmique et programmation C,9.25,9.5,2,0.67
+ETU-0062,G2,S1,Architecture des ordinateurs,16.75,14.0,2,0.8
+ETU-0062,G2,S1,Anglais 1,15.5,11.0,2,0.75
+ETU-0062,G2,S1,Techniques d'expression,16.25,13.75,2,0.5
+ETU-0062,G2,S2,Analyse 2,13.5,14.0,4,0.83
+ETU-0062,G2,S2,Probabilités et statistiques,12.5,13.5,2,0.6
+ETU-0062,G2,S2,Structures de données,13.25,13.25,5,0.67
+ETU-0062,G2,S2,Systèmes d'exploitation,12.5,10.5,2,0.6
+ETU-0062,G2,S2,Anglais 2,14.25,11.25,1,1.0
+ETU-0062,G2,S2,Gestion de projet,12.75,16.0,2,1.0
+ETU-0062,G2,S3,Bases de données,11.5,10.25,1,0.67
+ETU-0062,G2,S3,Réseaux informatiques,14.5,15.5,4,0.6
+ETU-0062,G2,S3,Programmation orientée objet,11.5,10.75,4,0.83
+ETU-0062,G2,S3,Recherche opérationnelle,14.25,11.25,1,1.0
+ETU-0062,G2,S3,Anglais 3,10.0,6.75,3,0.5
+ETU-0062,G2,S3,Économie de l'entreprise,13.75,11.75,1,0.75
+ETU-0062,G2,S4,Développement web,12.5,11.25,2,0.67
+ETU-0062,G2,S4,Génie logiciel,12.0,15.75,1,1.0
+ETU-0062,G2,S4,Administration systèmes,14.0,9.0,0,1.0
+ETU-0062,G2,S4,Introduction à l'apprentissage automatique,11.75,11.5,2,0.83
+ETU-0062,G2,S4,Anglais 4,14.5,10.0,0,0.75
+ETU-0062,G2,S4,Droit du numérique,16.25,10.0,1,0.75
+ETU-0063,G3,S1,Analyse 1,7.25,7.25,5,0.5
+ETU-0063,G3,S1,Algèbre linéaire,11.5,10.25,2,0.8
+ETU-0063,G3,S1,Algorithmique et programmation C,12.5,5.25,0,0.83
+ETU-0063,G3,S1,Architecture des ordinateurs,14.75,6.5,4,1.0
+ETU-0063,G3,S1,Anglais 1,11.75,7.75,1,0.75
+ETU-0063,G3,S1,Techniques d'expression,14.75,13.0,1,0.5
+ETU-0063,G3,S2,Analyse 2,10.25,7.75,3,0.67
+ETU-0063,G3,S2,Probabilités et statistiques,9.5,7.25,3,0.8
+ETU-0063,G3,S2,Structures de données,10.0,7.0,4,0.83
+ETU-0063,G3,S2,Systèmes d'exploitation,11.25,8.0,1,0.8
+ETU-0063,G3,S2,Anglais 2,13.75,12.0,4,1.0
+ETU-0063,G3,S2,Gestion de projet,14.0,9.75,2,0.75
+ETU-0063,G3,S3,Bases de données,10.75,13.25,3,0.83
+ETU-0063,G3,S3,Réseaux informatiques,7.75,10.75,1,0.6
+ETU-0063,G3,S3,Programmation orientée objet,8.25,12.5,3,0.67
+ETU-0063,G3,S3,Recherche opérationnelle,6.75,11.0,0,0.8
+ETU-0063,G3,S3,Anglais 3,8.5,8.5,0,0.75
+ETU-0063,G3,S3,Économie de l'entreprise,13.25,10.0,1,1.0
+ETU-0063,G3,S4,Développement web,11.5,6.0,3,0.83
+ETU-0063,G3,S4,Génie logiciel,11.5,8.25,1,0.4
+ETU-0063,G3,S4,Administration systèmes,9.5,11.25,3,1.0
+ETU-0063,G3,S4,Introduction à l'apprentissage automatique,5.75,5.75,6,0.5
+ETU-0063,G3,S4,Anglais 4,9.25,10.25,1,0.75
+ETU-0063,G3,S4,Droit du numérique,11.75,10.75,0,1.0
+ETU-0064,G3,S1,Analyse 1,7.75,7.25,4,0.83
+ETU-0064,G3,S1,Algèbre linéaire,8.75,7.0,1,0.6
+ETU-0064,G3,S1,Algorithmique et programmation C,15.75,12.0,2,1.0
+ETU-0064,G3,S1,Architecture des ordinateurs,15.25,12.5,2,1.0
+ETU-0064,G3,S1,Anglais 1,12.25,5.25,0,1.0
+ETU-0064,G3,S1,Techniques d'expression,13.75,15.0,3,1.0
+ETU-0064,G3,S2,Analyse 2,11.25,12.5,0,0.83
+ETU-0064,G3,S2,Probabilités et statistiques,6.75,11.0,1,0.8
+ETU-0064,G3,S2,Structures de données,12.5,9.0,5,0.5
+ETU-0064,G3,S2,Systèmes d'exploitation,11.25,14.75,0,1.0
+ETU-0064,G3,S2,Anglais 2,11.25,9.75,1,0.75
+ETU-0064,G3,S2,Gestion de projet,10.25,9.25,4,1.0
+ETU-0064,G3,S3,Bases de données,10.75,9.5,1,0.67
+ETU-0064,G3,S3,Réseaux informatiques,10.0,10.25,0,0.8
+ETU-0064,G3,S3,Programmation orientée objet,10.75,7.0,4,0.67
+ETU-0064,G3,S3,Recherche opérationnelle,5.5,5.75,3,0.6
+ETU-0064,G3,S3,Anglais 3,8.0,6.5,2,0.75
+ETU-0064,G3,S3,Économie de l'entreprise,10.25,6.25,0,0.25
+ETU-0064,G3,S4,Développement web,12.5,9.0,4,0.67
+ETU-0064,G3,S4,Génie logiciel,9.25,8.5,2,0.8
+ETU-0064,G3,S4,Administration systèmes,10.0,6.25,3,0.6
+ETU-0064,G3,S4,Introduction à l'apprentissage automatique,6.25,7.75,2,0.83
+ETU-0064,G3,S4,Anglais 4,8.0,8.25,1,0.75
+ETU-0064,G3,S4,Droit du numérique,7.5,10.25,0,0.75
+ETU-0065,G3,S1,Analyse 1,13.0,11.5,1,0.67
+ETU-0065,G3,S1,Algèbre linéaire,12.75,13.5,4,0.6
+ETU-0065,G3,S1,Algorithmique et programmation C,14.5,12.5,2,0.83
+ETU-0065,G3,S1,Architecture des ordinateurs,11.75,9.75,2,0.8
+ETU-0065,G3,S1,Anglais 1,11.0,4.75,1,0.75
+ETU-0065,G3,S1,Techniques d'expression,13.25,14.5,2,1.0
+ETU-0065,G3,S2,Analyse 2,13.0,14.75,2,1.0
+ETU-0065,G3,S2,Probabilités et statistiques,15.25,7.25,1,0.8
+ETU-0065,G3,S2,Structures de données,14.0,6.0,2,0.67
+ETU-0065,G3,S2,Systèmes d'exploitation,10.5,7.0,3,1.0
+ETU-0065,G3,S2,Anglais 2,9.0,11.25,1,0.75
+ETU-0065,G3,S2,Gestion de projet,11.5,11.75,0,0.75
+ETU-0065,G3,S3,Bases de données,9.5,10.0,2,0.83
+ETU-0065,G3,S3,Réseaux informatiques,9.5,7.75,0,0.6
+ETU-0065,G3,S3,Programmation orientée objet,13.0,7.0,1,0.83
+ETU-0065,G3,S3,Recherche opérationnelle,13.25,9.0,0,1.0
+ETU-0065,G3,S3,Anglais 3,10.75,10.25,0,0.75
+ETU-0065,G3,S3,Économie de l'entreprise,13.5,9.5,1,1.0
+ETU-0065,G3,S4,Développement web,11.0,12.25,2,1.0
+ETU-0065,G3,S4,Génie logiciel,12.5,10.25,4,0.8
+ETU-0065,G3,S4,Administration systèmes,15.25,11.5,0,1.0
+ETU-0065,G3,S4,Introduction à l'apprentissage automatique,11.0,13.0,2,0.83
+ETU-0065,G3,S4,Anglais 4,10.0,11.0,0,0.75
+ETU-0065,G3,S4,Droit du numérique,16.5,11.0,0,1.0
+ETU-0066,G3,S1,Analyse 1,19.5,12.75,0,1.0
+ETU-0066,G3,S1,Algèbre linéaire,17.0,12.5,0,1.0
+ETU-0066,G3,S1,Algorithmique et programmation C,18.5,15.75,0,1.0
+ETU-0066,G3,S1,Architecture des ordinateurs,15.75,15.5,0,0.8
+ETU-0066,G3,S1,Anglais 1,16.25,15.75,0,1.0
+ETU-0066,G3,S1,Techniques d'expression,17.75,14.75,0,1.0
+ETU-0066,G3,S2,Analyse 2,18.25,17.5,0,1.0
+ETU-0066,G3,S2,Probabilités et statistiques,16.25,18.0,0,1.0
+ETU-0066,G3,S2,Structures de données,14.5,18.0,0,1.0
+ETU-0066,G3,S2,Systèmes d'exploitation,18.75,12.5,1,1.0
+ETU-0066,G3,S2,Anglais 2,18.75,19.5,0,1.0
+ETU-0066,G3,S2,Gestion de projet,20.0,16.75,0,1.0
+ETU-0066,G3,S3,Bases de données,16.25,18.75,0,1.0
+ETU-0066,G3,S3,Réseaux informatiques,15.25,16.0,0,1.0
+ETU-0066,G3,S3,Programmation orientée objet,17.5,13.5,0,0.83
+ETU-0066,G3,S3,Recherche opérationnelle,15.0,17.25,1,1.0
+ETU-0066,G3,S3,Anglais 3,18.25,15.75,0,1.0
+ETU-0066,G3,S3,Économie de l'entreprise,19.25,18.25,0,1.0
+ETU-0066,G3,S4,Développement web,18.5,20.0,0,1.0
+ETU-0066,G3,S4,Génie logiciel,20.0,15.5,1,1.0
+ETU-0066,G3,S4,Administration systèmes,17.5,20.0,0,1.0
+ETU-0066,G3,S4,Introduction à l'apprentissage automatique,18.25,15.25,0,0.83
+ETU-0066,G3,S4,Anglais 4,19.5,20.0,0,1.0
+ETU-0066,G3,S4,Droit du numérique,19.75,18.25,0,1.0
+ETU-0067,G3,S1,Analyse 1,12.0,10.75,0,1.0
+ETU-0067,G3,S1,Algèbre linéaire,14.75,14.0,0,1.0
+ETU-0067,G3,S1,Algorithmique et programmation C,13.5,11.25,1,1.0
+ETU-0067,G3,S1,Architecture des ordinateurs,11.75,11.75,0,0.8
+ETU-0067,G3,S1,Anglais 1,11.75,13.25,1,0.75
+ETU-0067,G3,S1,Techniques d'expression,12.25,9.5,0,0.75
+ETU-0067,G3,S2,Analyse 2,11.0,7.75,3,0.83
+ETU-0067,G3,S2,Probabilités et statistiques,13.25,12.0,3,1.0
+ETU-0067,G3,S2,Structures de données,10.25,13.25,1,0.67
+ETU-0067,G3,S2,Systèmes d'exploitation,11.5,9.5,2,0.8
+ETU-0067,G3,S2,Anglais 2,12.75,9.75,0,1.0
+ETU-0067,G3,S2,Gestion de projet,12.75,11.75,1,0.75
+ETU-0067,G3,S3,Bases de données,10.5,10.75,1,0.83
+ETU-0067,G3,S3,Réseaux informatiques,9.75,12.0,3,0.8
+ETU-0067,G3,S3,Programmation orientée objet,10.5,9.25,2,0.83
+ETU-0067,G3,S3,Recherche opérationnelle,14.75,10.75,1,0.8
+ETU-0067,G3,S3,Anglais 3,15.25,10.0,0,1.0
+ETU-0067,G3,S3,Économie de l'entreprise,12.25,13.75,0,1.0
+ETU-0067,G3,S4,Développement web,12.75,10.0,2,0.83
+ETU-0067,G3,S4,Génie logiciel,13.25,16.25,0,1.0
+ETU-0067,G3,S4,Administration systèmes,11.5,12.0,0,1.0
+ETU-0067,G3,S4,Introduction à l'apprentissage automatique,11.5,12.25,2,0.83
+ETU-0067,G3,S4,Anglais 4,15.0,17.0,1,1.0
+ETU-0067,G3,S4,Droit du numérique,15.25,9.5,0,1.0
+ETU-0068,G3,S1,Analyse 1,5.75,8.25,4,1.0
+ETU-0068,G3,S1,Algèbre linéaire,7.0,9.25,2,0.8
+ETU-0068,G3,S1,Algorithmique et programmation C,12.0,12.0,1,0.83
+ETU-0068,G3,S1,Architecture des ordinateurs,12.75,11.25,1,1.0
+ETU-0068,G3,S1,Anglais 1,8.25,8.25,1,0.5
+ETU-0068,G3,S1,Techniques d'expression,9.75,8.5,0,0.75
+ETU-0068,G3,S2,Analyse 2,5.75,5.0,7,0.83
+ETU-0068,G3,S2,Probabilités et statistiques,8.75,7.75,1,1.0
+ETU-0068,G3,S2,Structures de données,10.25,10.5,0,0.83
+ETU-0068,G3,S2,Systèmes d'exploitation,8.0,8.25,1,1.0
+ETU-0068,G3,S2,Anglais 2,11.25,11.0,1,0.75
+ETU-0068,G3,S2,Gestion de projet,8.5,11.5,1,1.0
+ETU-0068,G3,S3,Bases de données,14.5,15.0,0,1.0
+ETU-0068,G3,S3,Réseaux informatiques,10.75,8.25,0,1.0
+ETU-0068,G3,S3,Programmation orientée objet,13.25,13.0,0,1.0
+ETU-0068,G3,S3,Recherche opérationnelle,8.5,9.0,0,1.0
+ETU-0068,G3,S3,Anglais 3,9.5,3.5,0,0.75
+ETU-0068,G3,S3,Économie de l'entreprise,8.75,9.5,0,1.0
+ETU-0068,G3,S4,Développement web,13.75,16.0,0,1.0
+ETU-0068,G3,S4,Génie logiciel,12.75,13.25,0,0.8
+ETU-0068,G3,S4,Administration systèmes,14.25,13.25,0,1.0
+ETU-0068,G3,S4,Introduction à l'apprentissage automatique,8.75,6.0,0,0.83
+ETU-0068,G3,S4,Anglais 4,8.75,9.0,0,1.0
+ETU-0068,G3,S4,Droit du numérique,10.75,8.25,1,1.0
+ETU-0069,G3,S1,Analyse 1,10.75,10.75,0,0.67
+ETU-0069,G3,S1,Algèbre linéaire,9.75,8.75,4,0.6
+ETU-0069,G3,S1,Algorithmique et programmation C,8.0,14.75,9,0.67
+ETU-0069,G3,S1,Architecture des ordinateurs,9.0,2.5,5,0.4
+ETU-0069,G3,S1,Anglais 1,7.75,6.75,3,0.75
+ETU-0069,G3,S1,Techniques d'expression,7.5,7.75,2,0.0
+ETU-0069,G3,S2,Analyse 2,10.5,8.75,5,1.0
+ETU-0069,G3,S2,Probabilités et statistiques,10.0,7.25,4,0.6
+ETU-0069,G3,S2,Structures de données,8.0,11.0,3,0.5
+ETU-0069,G3,S2,Systèmes d'exploitation,7.0,2.25,4,0.4
+ETU-0069,G3,S2,Anglais 2,7.75,10.5,0,1.0
+ETU-0069,G3,S2,Gestion de projet,10.0,5.25,4,0.25
+ETU-0069,G3,S3,Bases de données,9.5,2.75,3,1.0
+ETU-0069,G3,S3,Réseaux informatiques,5.75,6.0,5,0.6
+ETU-0069,G3,S3,Programmation orientée objet,8.25,6.5,6,0.83
+ETU-0069,G3,S3,Recherche opérationnelle,9.75,11.25,1,1.0
+ETU-0069,G3,S3,Anglais 3,4.5,7.0,2,0.5
+ETU-0069,G3,S3,Économie de l'entreprise,11.25,11.5,0,1.0
+ETU-0069,G3,S4,Développement web,9.75,5.0,3,0.33
+ETU-0069,G3,S4,Génie logiciel,8.75,10.5,1,0.8
+ETU-0069,G3,S4,Administration systèmes,3.75,6.25,3,0.8
+ETU-0069,G3,S4,Introduction à l'apprentissage automatique,9.25,6.0,6,0.83
+ETU-0069,G3,S4,Anglais 4,5.75,2.0,1,0.25
+ETU-0069,G3,S4,Droit du numérique,10.75,6.5,5,0.75
+ETU-0070,G3,S1,Analyse 1,6.5,4.75,1,0.83
+ETU-0070,G3,S1,Algèbre linéaire,8.25,7.0,0,0.8
+ETU-0070,G3,S1,Algorithmique et programmation C,13.0,10.0,2,0.83
+ETU-0070,G3,S1,Architecture des ordinateurs,8.0,12.0,0,0.8
+ETU-0070,G3,S1,Anglais 1,7.5,10.5,1,0.75
+ETU-0070,G3,S1,Techniques d'expression,12.25,14.0,0,1.0
+ETU-0070,G3,S2,Analyse 2,7.75,13.0,4,1.0
+ETU-0070,G3,S2,Probabilités et statistiques,7.75,4.5,1,1.0
+ETU-0070,G3,S2,Structures de données,9.75,6.25,1,0.67
+ETU-0070,G3,S2,Systèmes d'exploitation,10.0,10.75,1,0.6
+ETU-0070,G3,S2,Anglais 2,9.0,7.0,1,1.0
+ETU-0070,G3,S2,Gestion de projet,10.0,8.0,1,0.5
+ETU-0070,G3,S3,Bases de données,8.75,8.0,2,0.67
+ETU-0070,G3,S3,Réseaux informatiques,8.25,8.75,4,0.6
+ETU-0070,G3,S3,Programmation orientée objet,7.5,11.75,1,1.0
+ETU-0070,G3,S3,Recherche opérationnelle,6.25,4.5,1,0.4
+ETU-0070,G3,S3,Anglais 3,9.75,6.25,2,1.0
+ETU-0070,G3,S3,Économie de l'entreprise,10.5,4.0,4,0.75
+ETU-0071,G3,S1,Analyse 1,12.25,8.5,1,1.0
+ETU-0071,G3,S1,Algèbre linéaire,12.25,7.0,1,0.8
+ETU-0071,G3,S1,Algorithmique et programmation C,12.25,13.5,1,1.0
+ETU-0071,G3,S1,Architecture des ordinateurs,16.0,11.75,1,0.8
+ETU-0071,G3,S1,Anglais 1,18.75,14.5,0,1.0
+ETU-0071,G3,S1,Techniques d'expression,16.25,14.75,0,1.0
+ETU-0071,G3,S2,Analyse 2,14.25,10.5,0,1.0
+ETU-0071,G3,S2,Probabilités et statistiques,11.25,12.25,0,1.0
+ETU-0071,G3,S2,Structures de données,11.0,11.75,0,0.83
+ETU-0071,G3,S2,Systèmes d'exploitation,14.0,17.0,0,1.0
+ETU-0071,G3,S2,Anglais 2,18.25,15.75,0,1.0
+ETU-0071,G3,S2,Gestion de projet,13.75,14.75,0,0.75
+ETU-0071,G3,S3,Bases de données,9.5,9.5,0,0.83
+ETU-0071,G3,S3,Réseaux informatiques,15.25,11.5,2,1.0
+ETU-0071,G3,S3,Programmation orientée objet,15.25,14.5,0,1.0
+ETU-0071,G3,S3,Recherche opérationnelle,13.25,10.75,0,0.8
+ETU-0071,G3,S3,Anglais 3,18.0,15.5,1,1.0
+ETU-0071,G3,S3,Économie de l'entreprise,16.5,17.75,0,1.0
+ETU-0071,G3,S4,Développement web,13.25,13.75,1,0.83
+ETU-0071,G3,S4,Génie logiciel,14.0,13.25,0,0.8
+ETU-0071,G3,S4,Administration systèmes,11.75,11.75,0,1.0
+ETU-0071,G3,S4,Introduction à l'apprentissage automatique,14.75,13.0,0,0.83
+ETU-0071,G3,S4,Anglais 4,17.5,14.25,2,1.0
+ETU-0071,G3,S4,Droit du numérique,17.25,13.0,1,1.0
+ETU-0072,G3,S1,Analyse 1,9.75,7.25,3,1.0
+ETU-0072,G3,S1,Algèbre linéaire,12.75,7.5,1,0.8
+ETU-0072,G3,S1,Algorithmique et programmation C,12.0,11.25,5,1.0
+ETU-0072,G3,S1,Architecture des ordinateurs,8.5,9.5,2,0.8
+ETU-0072,G3,S1,Anglais 1,9.5,12.5,1,0.5
+ETU-0072,G3,S1,Techniques d'expression,10.0,5.0,3,1.0
+ETU-0072,G3,S2,Analyse 2,8.0,10.75,3,0.67
+ETU-0072,G3,S2,Probabilités et statistiques,11.75,8.0,2,1.0
+ETU-0072,G3,S2,Structures de données,10.5,2.75,3,1.0
+ETU-0072,G3,S2,Systèmes d'exploitation,11.0,5.75,1,1.0
+ETU-0072,G3,S2,Anglais 2,10.75,4.5,1,1.0
+ETU-0072,G3,S2,Gestion de projet,7.75,8.0,0,0.5
+ETU-0072,G3,S3,Bases de données,7.0,7.5,5,1.0
+ETU-0072,G3,S3,Réseaux informatiques,8.75,3.25,2,0.8
+ETU-0072,G3,S3,Programmation orientée objet,10.75,6.25,1,0.83
+ETU-0072,G3,S3,Recherche opérationnelle,8.5,4.75,1,0.6
+ETU-0072,G3,S3,Anglais 3,9.25,9.0,0,1.0
+ETU-0072,G3,S3,Économie de l'entreprise,7.25,5.75,1,1.0
+ETU-0072,G3,S4,Développement web,8.75,7.0,1,0.83
+ETU-0072,G3,S4,Génie logiciel,7.75,9.75,4,0.8
+ETU-0072,G3,S4,Administration systèmes,6.25,9.75,3,0.8
+ETU-0072,G3,S4,Introduction à l'apprentissage automatique,10.25,7.0,3,1.0
+ETU-0072,G3,S4,Anglais 4,10.5,5.0,1,1.0
+ETU-0072,G3,S4,Droit du numérique,7.75,6.75,2,1.0
+ETU-0073,G3,S1,Analyse 1,10.75,12.75,0,0.83
+ETU-0073,G3,S1,Algèbre linéaire,10.5,7.75,2,0.6
+ETU-0073,G3,S1,Algorithmique et programmation C,12.25,12.5,6,0.83
+ETU-0073,G3,S1,Architecture des ordinateurs,11.25,5.5,2,0.6
+ETU-0073,G3,S1,Anglais 1,7.75,5.5,2,0.75
+ETU-0073,G3,S1,Techniques d'expression,11.0,8.25,0,0.5
+ETU-0073,G3,S2,Analyse 2,11.0,10.0,2,0.67
+ETU-0073,G3,S2,Probabilités et statistiques,7.75,8.25,1,0.6
+ETU-0073,G3,S2,Structures de données,9.5,7.75,3,0.83
+ETU-0073,G3,S2,Systèmes d'exploitation,7.0,5.0,2,0.4
+ETU-0073,G3,S2,Anglais 2,7.25,5.75,1,0.75
+ETU-0073,G3,S2,Gestion de projet,12.25,13.5,0,0.75
+ETU-0073,G3,S3,Bases de données,7.25,7.75,1,0.33
+ETU-0073,G3,S3,Réseaux informatiques,7.75,9.5,1,0.8
+ETU-0073,G3,S3,Programmation orientée objet,8.0,5.25,0,0.83
+ETU-0073,G3,S3,Recherche opérationnelle,8.0,10.25,1,0.8
+ETU-0073,G3,S3,Anglais 3,5.75,3.75,0,0.5
+ETU-0073,G3,S3,Économie de l'entreprise,10.0,12.5,1,1.0
+ETU-0073,G3,S4,Développement web,9.25,7.25,3,1.0
+ETU-0073,G3,S4,Génie logiciel,7.5,5.75,3,1.0
+ETU-0073,G3,S4,Administration systèmes,8.25,7.0,2,0.8
+ETU-0073,G3,S4,Introduction à l'apprentissage automatique,8.5,6.5,3,0.83
+ETU-0073,G3,S4,Anglais 4,10.0,5.0,0,0.5
+ETU-0073,G3,S4,Droit du numérique,8.0,8.75,2,0.75
+ETU-0074,G3,S1,Analyse 1,8.0,8.25,4,0.67
+ETU-0074,G3,S1,Algèbre linéaire,8.0,8.0,4,0.4
+ETU-0074,G3,S1,Algorithmique et programmation C,9.0,4.5,4,1.0
+ETU-0074,G3,S1,Architecture des ordinateurs,8.75,11.25,2,0.8
+ETU-0074,G3,S1,Anglais 1,13.25,12.75,2,0.75
+ETU-0074,G3,S1,Techniques d'expression,11.5,11.0,3,1.0
+ETU-0074,G3,S2,Analyse 2,4.75,8.5,7,0.5
+ETU-0074,G3,S2,Probabilités et statistiques,9.5,5.25,2,0.8
+ETU-0074,G3,S2,Structures de données,8.25,5.5,2,0.67
+ETU-0074,G3,S2,Systèmes d'exploitation,6.5,9.5,6,0.8
+ETU-0074,G3,S2,Anglais 2,12.5,7.75,2,0.75
+ETU-0074,G3,S2,Gestion de projet,8.0,9.0,3,0.5
+ETU-0074,G3,S3,Bases de données,7.0,4.0,4,1.0
+ETU-0074,G3,S3,Réseaux informatiques,4.25,4.0,2,0.8
+ETU-0074,G3,S3,Programmation orientée objet,4.25,6.0,4,0.5
+ETU-0074,G3,S3,Recherche opérationnelle,8.75,8.25,5,0.6
+ETU-0074,G3,S3,Anglais 3,8.75,10.5,1,1.0
+ETU-0074,G3,S3,Économie de l'entreprise,6.75,9.0,2,0.75
+ETU-0074,G3,S4,Développement web,6.5,7.0,3,0.33
+ETU-0074,G3,S4,Génie logiciel,9.25,2.25,2,1.0
+ETU-0074,G3,S4,Administration systèmes,3.25,5.0,2,0.4
+ETU-0074,G3,S4,Introduction à l'apprentissage automatique,5.25,4.0,3,0.33
+ETU-0074,G3,S4,Anglais 4,11.25,9.5,2,1.0
+ETU-0074,G3,S4,Droit du numérique,7.75,3.5,1,0.75
+ETU-0075,G3,S1,Analyse 1,13.5,11.5,2,0.5
+ETU-0075,G3,S1,Algèbre linéaire,13.75,11.0,0,0.8
+ETU-0075,G3,S1,Algorithmique et programmation C,16.25,16.5,1,0.67
+ETU-0075,G3,S1,Architecture des ordinateurs,13.0,16.0,1,0.6
+ETU-0075,G3,S1,Anglais 1,13.75,14.5,0,0.5
+ETU-0075,G3,S1,Techniques d'expression,14.0,14.25,3,0.5
+ETU-0075,G3,S2,Analyse 2,11.25,13.25,7,0.67
+ETU-0075,G3,S2,Probabilités et statistiques,11.25,9.0,2,0.6
+ETU-0075,G3,S2,Structures de données,13.25,12.25,3,0.67
+ETU-0075,G3,S2,Systèmes d'exploitation,14.75,11.75,1,0.8
+ETU-0075,G3,S2,Anglais 2,16.5,15.0,1,0.75
+ETU-0075,G3,S2,Gestion de projet,11.25,10.5,1,1.0
+ETU-0075,G3,S3,Bases de données,12.0,8.25,3,0.5
+ETU-0075,G3,S3,Réseaux informatiques,9.75,12.75,2,0.6
+ETU-0075,G3,S3,Programmation orientée objet,11.75,11.5,4,0.67
+ETU-0075,G3,S3,Recherche opérationnelle,11.25,13.0,2,1.0
+ETU-0075,G3,S3,Anglais 3,11.0,8.5,2,0.25
+ETU-0075,G3,S3,Économie de l'entreprise,14.0,10.0,1,1.0
+ETU-0075,G3,S4,Développement web,14.0,9.75,4,0.67
+ETU-0075,G3,S4,Génie logiciel,10.5,9.0,1,0.6
+ETU-0075,G3,S4,Administration systèmes,10.25,12.25,1,0.6
+ETU-0075,G3,S4,Introduction à l'apprentissage automatique,11.25,11.5,2,0.67
+ETU-0075,G3,S4,Anglais 4,11.0,11.5,2,0.75
+ETU-0075,G3,S4,Droit du numérique,11.5,11.0,2,1.0
+ETU-0076,G3,S1,Analyse 1,11.25,4.75,2,0.5
+ETU-0076,G3,S1,Algèbre linéaire,9.5,6.5,3,0.2
+ETU-0076,G3,S1,Algorithmique et programmation C,11.75,9.5,3,0.83
+ETU-0076,G3,S1,Architecture des ordinateurs,12.75,12.75,1,0.8
+ETU-0076,G3,S1,Anglais 1,10.75,9.25,2,0.5
+ETU-0076,G3,S1,Techniques d'expression,8.0,10.25,2,0.75
+ETU-0076,G3,S2,Analyse 2,9.0,7.0,4,0.67
+ETU-0076,G3,S2,Probabilités et statistiques,10.0,6.5,2,0.8
+ETU-0076,G3,S2,Structures de données,11.25,6.75,3,0.67
+ETU-0076,G3,S2,Systèmes d'exploitation,11.0,5.25,4,0.6
+ETU-0076,G3,S2,Anglais 2,11.25,7.25,3,0.25
+ETU-0076,G3,S2,Gestion de projet,8.0,11.25,2,0.5
+ETU-0076,G3,S3,Bases de données,11.0,6.5,1,0.5
+ETU-0076,G3,S3,Réseaux informatiques,12.0,7.0,2,1.0
+ETU-0076,G3,S3,Programmation orientée objet,13.0,10.75,4,0.33
+ETU-0076,G3,S3,Recherche opérationnelle,6.0,5.25,4,0.8
+ETU-0076,G3,S3,Anglais 3,11.0,10.5,0,1.0
+ETU-0076,G3,S3,Économie de l'entreprise,8.5,6.5,3,0.5
+ETU-0076,G3,S4,Développement web,12.5,13.75,2,0.83
+ETU-0076,G3,S4,Génie logiciel,12.0,7.75,0,0.8
+ETU-0076,G3,S4,Administration systèmes,10.0,9.5,1,1.0
+ETU-0076,G3,S4,Introduction à l'apprentissage automatique,6.5,6.0,1,0.33
+ETU-0076,G3,S4,Anglais 4,9.0,8.25,2,0.25
+ETU-0076,G3,S4,Droit du numérique,8.0,7.0,3,0.5
+ETU-0077,G3,S1,Analyse 1,14.0,11.0,2,0.83
+ETU-0077,G3,S1,Algèbre linéaire,16.0,14.75,0,1.0
+ETU-0077,G3,S1,Algorithmique et programmation C,12.25,12.75,2,0.67
+ETU-0077,G3,S1,Architecture des ordinateurs,14.25,10.25,2,0.8
+ETU-0077,G3,S1,Anglais 1,16.5,11.75,0,0.75
+ETU-0077,G3,S1,Techniques d'expression,14.25,14.25,0,0.75
+ETU-0077,G3,S2,Analyse 2,15.5,14.0,2,0.83
+ETU-0077,G3,S2,Probabilités et statistiques,12.75,15.0,0,0.6
+ETU-0077,G3,S2,Structures de données,10.75,11.75,2,0.83
+ETU-0077,G3,S2,Systèmes d'exploitation,11.25,12.0,1,0.6
+ETU-0077,G3,S2,Anglais 2,17.0,13.75,0,0.75
+ETU-0077,G3,S2,Gestion de projet,13.75,16.75,0,1.0
+ETU-0077,G3,S3,Bases de données,14.5,9.0,0,1.0
+ETU-0077,G3,S3,Réseaux informatiques,15.5,14.75,0,1.0
+ETU-0077,G3,S3,Programmation orientée objet,13.5,8.75,1,1.0
+ETU-0077,G3,S3,Recherche opérationnelle,15.0,11.0,3,1.0
+ETU-0077,G3,S3,Anglais 3,15.25,8.75,1,0.75
+ETU-0077,G3,S3,Économie de l'entreprise,13.25,15.0,1,0.75
+ETU-0077,G3,S4,Développement web,16.5,7.5,0,0.83
+ETU-0077,G3,S4,Génie logiciel,13.5,10.0,2,1.0
+ETU-0077,G3,S4,Administration systèmes,11.75,11.75,2,1.0
+ETU-0077,G3,S4,Introduction à l'apprentissage automatique,13.0,13.25,1,0.67
+ETU-0077,G3,S4,Anglais 4,13.0,12.75,2,1.0
+ETU-0077,G3,S4,Droit du numérique,17.25,10.25,0,1.0
+ETU-0078,G3,S1,Analyse 1,13.25,14.25,1,0.5
+ETU-0078,G3,S1,Algèbre linéaire,12.0,8.25,3,0.6
+ETU-0078,G3,S1,Algorithmique et programmation C,8.25,9.0,3,0.67
+ETU-0078,G3,S1,Architecture des ordinateurs,8.25,10.25,6,0.6
+ETU-0078,G3,S1,Anglais 1,12.75,11.0,2,0.75
+ETU-0078,G3,S1,Techniques d'expression,11.5,15.0,2,0.75
+ETU-0078,G3,S2,Analyse 2,14.25,11.25,1,0.67
+ETU-0078,G3,S2,Probabilités et statistiques,15.0,13.0,1,0.6
+ETU-0078,G3,S2,Structures de données,9.5,10.75,2,0.5
+ETU-0078,G3,S2,Systèmes d'exploitation,9.75,8.75,2,0.8
+ETU-0078,G3,S2,Anglais 2,12.25,11.25,0,0.75
+ETU-0078,G3,S2,Gestion de projet,15.75,16.0,1,1.0
+ETU-0078,G3,S3,Bases de données,11.0,11.0,3,0.67
+ETU-0078,G3,S3,Réseaux informatiques,10.25,11.0,3,0.8
+ETU-0078,G3,S3,Programmation orientée objet,13.5,11.5,1,0.83
+ETU-0078,G3,S3,Recherche opérationnelle,13.75,11.0,2,0.6
+ETU-0078,G3,S3,Anglais 3,9.25,6.25,1,0.0
+ETU-0078,G3,S3,Économie de l'entreprise,14.5,10.0,2,0.75
+ETU-0078,G3,S4,Développement web,9.75,9.75,7,0.83
+ETU-0078,G3,S4,Génie logiciel,10.0,11.75,3,0.6
+ETU-0078,G3,S4,Administration systèmes,9.5,12.5,1,0.6
+ETU-0078,G3,S4,Introduction à l'apprentissage automatique,13.0,12.25,2,1.0
+ETU-0078,G3,S4,Anglais 4,11.5,13.0,0,0.5
+ETU-0078,G3,S4,Droit du numérique,13.75,9.25,0,1.0
+ETU-0079,G3,S1,Analyse 1,18.5,15.25,0,1.0
+ETU-0079,G3,S1,Algèbre linéaire,18.25,16.0,0,1.0
+ETU-0079,G3,S1,Algorithmique et programmation C,19.0,15.5,0,1.0
+ETU-0079,G3,S1,Architecture des ordinateurs,18.75,20.0,0,1.0
+ETU-0079,G3,S1,Anglais 1,18.5,17.25,0,1.0
+ETU-0079,G3,S1,Techniques d'expression,17.0,17.25,0,0.75
+ETU-0079,G3,S2,Analyse 2,18.75,19.0,0,1.0
+ETU-0079,G3,S2,Probabilités et statistiques,20.0,18.75,0,1.0
+ETU-0079,G3,S2,Structures de données,20.0,20.0,0,1.0
+ETU-0079,G3,S2,Systèmes d'exploitation,20.0,16.75,0,1.0
+ETU-0079,G3,S2,Anglais 2,20.0,16.0,0,1.0
+ETU-0079,G3,S2,Gestion de projet,20.0,20.0,0,1.0
+ETU-0079,G3,S3,Bases de données,19.0,18.5,0,1.0
+ETU-0079,G3,S3,Réseaux informatiques,19.75,20.0,0,1.0
+ETU-0079,G3,S3,Programmation orientée objet,20.0,17.0,1,1.0
+ETU-0079,G3,S3,Recherche opérationnelle,20.0,16.25,1,1.0
+ETU-0079,G3,S3,Anglais 3,20.0,14.0,0,1.0
+ETU-0079,G3,S3,Économie de l'entreprise,20.0,15.25,0,1.0
+ETU-0079,G3,S4,Développement web,20.0,19.75,0,1.0
+ETU-0079,G3,S4,Génie logiciel,20.0,20.0,0,1.0
+ETU-0079,G3,S4,Administration systèmes,20.0,19.5,0,1.0
+ETU-0079,G3,S4,Introduction à l'apprentissage automatique,20.0,19.75,0,1.0
+ETU-0079,G3,S4,Anglais 4,20.0,19.75,0,1.0
+ETU-0079,G3,S4,Droit du numérique,20.0,20.0,0,1.0
+ETU-0080,G3,S1,Analyse 1,11.0,10.0,1,1.0
+ETU-0080,G3,S1,Algèbre linéaire,11.75,12.75,0,1.0
+ETU-0080,G3,S1,Algorithmique et programmation C,10.5,5.25,1,1.0
+ETU-0080,G3,S1,Architecture des ordinateurs,7.75,8.0,0,1.0
+ETU-0080,G3,S1,Anglais 1,13.0,7.5,0,1.0
+ETU-0080,G3,S1,Techniques d'expression,10.75,9.75,0,1.0
+ETU-0080,G3,S2,Analyse 2,11.25,6.75,0,1.0
+ETU-0080,G3,S2,Probabilités et statistiques,12.5,12.75,0,1.0
+ETU-0080,G3,S2,Structures de données,9.5,11.75,0,1.0
+ETU-0080,G3,S2,Systèmes d'exploitation,7.5,8.5,0,1.0
+ETU-0080,G3,S2,Anglais 2,11.75,11.0,0,1.0
+ETU-0080,G3,S2,Gestion de projet,11.5,11.25,0,1.0
+ETU-0080,G3,S3,Bases de données,9.5,9.75,0,1.0
+ETU-0080,G3,S3,Réseaux informatiques,11.75,10.5,0,1.0
+ETU-0080,G3,S3,Programmation orientée objet,5.0,7.5,2,1.0
+ETU-0080,G3,S3,Recherche opérationnelle,12.25,12.25,1,0.8
+ETU-0080,G3,S3,Anglais 3,13.75,9.25,1,0.75
+ETU-0080,G3,S3,Économie de l'entreprise,10.5,11.0,0,1.0
+ETU-0080,G3,S4,Développement web,11.25,11.75,2,1.0
+ETU-0080,G3,S4,Génie logiciel,7.5,5.0,1,0.8
+ETU-0080,G3,S4,Administration systèmes,10.75,6.25,1,0.8
+ETU-0080,G3,S4,Introduction à l'apprentissage automatique,12.75,9.5,1,1.0
+ETU-0080,G3,S4,Anglais 4,9.0,11.25,2,0.75
+ETU-0080,G3,S4,Droit du numérique,12.5,8.0,0,1.0
+ETU-0081,G3,S1,Analyse 1,15.0,10.25,5,1.0
+ETU-0081,G3,S1,Algèbre linéaire,16.25,14.0,3,1.0
+ETU-0081,G3,S1,Algorithmique et programmation C,12.0,13.75,3,0.67
+ETU-0081,G3,S1,Architecture des ordinateurs,15.0,14.0,2,0.8
+ETU-0081,G3,S1,Anglais 1,16.75,15.75,1,1.0
+ETU-0081,G3,S1,Techniques d'expression,17.25,15.25,1,0.75
+ETU-0081,G3,S2,Analyse 2,15.0,11.25,4,0.67
+ETU-0081,G3,S2,Probabilités et statistiques,14.25,12.0,2,0.8
+ETU-0081,G3,S2,Structures de données,14.75,10.25,5,0.83
+ETU-0081,G3,S2,Systèmes d'exploitation,14.75,13.0,1,1.0
+ETU-0081,G3,S2,Anglais 2,16.75,18.5,2,0.75
+ETU-0081,G3,S2,Gestion de projet,13.25,10.75,2,0.5
+ETU-0081,G3,S3,Bases de données,12.5,11.0,3,0.5
+ETU-0081,G3,S3,Réseaux informatiques,13.25,15.0,2,0.8
+ETU-0081,G3,S3,Programmation orientée objet,11.5,7.25,3,0.33
+ETU-0081,G3,S3,Recherche opérationnelle,14.25,12.75,2,0.6
+ETU-0081,G3,S3,Anglais 3,19.5,17.25,2,1.0
+ETU-0081,G3,S3,Économie de l'entreprise,17.5,14.5,0,0.75
+ETU-0081,G3,S4,Développement web,14.5,13.75,4,0.83
+ETU-0081,G3,S4,Génie logiciel,13.5,12.5,1,0.2
+ETU-0081,G3,S4,Administration systèmes,12.75,8.75,3,0.8
+ETU-0081,G3,S4,Introduction à l'apprentissage automatique,16.0,14.5,0,1.0
+ETU-0081,G3,S4,Anglais 4,18.25,13.25,1,0.5
+ETU-0081,G3,S4,Droit du numérique,12.75,16.0,3,0.75
+ETU-0082,G3,S1,Analyse 1,7.5,6.5,2,1.0
+ETU-0082,G3,S1,Algèbre linéaire,9.75,6.5,3,0.6
+ETU-0082,G3,S1,Algorithmique et programmation C,14.5,13.75,7,1.0
+ETU-0082,G3,S1,Architecture des ordinateurs,11.75,15.75,4,0.8
+ETU-0082,G3,S1,Anglais 1,12.0,8.25,1,1.0
+ETU-0082,G3,S1,Techniques d'expression,11.25,8.25,1,1.0
+ETU-0082,G3,S2,Analyse 2,8.5,6.75,2,0.83
+ETU-0082,G3,S2,Probabilités et statistiques,7.25,10.25,1,1.0
+ETU-0082,G3,S2,Structures de données,14.25,9.25,0,1.0
+ETU-0082,G3,S2,Systèmes d'exploitation,12.5,12.0,1,1.0
+ETU-0082,G3,S2,Anglais 2,11.75,13.75,0,1.0
+ETU-0082,G3,S2,Gestion de projet,14.25,8.75,0,1.0
+ETU-0082,G3,S3,Bases de données,14.5,13.25,1,0.83
+ETU-0082,G3,S3,Réseaux informatiques,11.5,16.25,1,1.0
+ETU-0082,G3,S3,Programmation orientée objet,14.5,16.0,1,1.0
+ETU-0082,G3,S3,Recherche opérationnelle,6.75,7.5,0,1.0
+ETU-0082,G3,S3,Anglais 3,7.5,5.75,0,0.75
+ETU-0082,G3,S3,Économie de l'entreprise,10.0,10.25,1,0.75
+ETU-0082,G3,S4,Développement web,15.5,13.5,1,1.0
+ETU-0082,G3,S4,Génie logiciel,13.5,11.0,1,1.0
+ETU-0082,G3,S4,Administration systèmes,14.5,8.5,0,1.0
+ETU-0082,G3,S4,Introduction à l'apprentissage automatique,11.75,10.25,1,1.0
+ETU-0082,G3,S4,Anglais 4,12.5,6.5,0,1.0
+ETU-0082,G3,S4,Droit du numérique,12.25,12.75,0,1.0
+ETU-0083,G3,S1,Analyse 1,10.5,7.25,0,1.0
+ETU-0083,G3,S1,Algèbre linéaire,11.0,11.25,0,1.0
+ETU-0083,G3,S1,Algorithmique et programmation C,13.5,19.0,0,0.83
+ETU-0083,G3,S1,Architecture des ordinateurs,16.25,16.25,0,1.0
+ETU-0083,G3,S1,Anglais 1,14.25,15.0,0,1.0
+ETU-0083,G3,S1,Techniques d'expression,20.0,17.25,1,1.0
+ETU-0083,G3,S2,Analyse 2,9.75,12.25,1,1.0
+ETU-0083,G3,S2,Probabilités et statistiques,12.5,7.0,1,1.0
+ETU-0083,G3,S2,Structures de données,16.75,8.0,0,0.67
+ETU-0083,G3,S2,Systèmes d'exploitation,15.75,16.5,0,0.8
+ETU-0083,G3,S2,Anglais 2,18.0,14.5,0,0.75
+ETU-0083,G3,S2,Gestion de projet,19.25,15.0,0,1.0
+ETU-0083,G3,S3,Bases de données,13.5,18.5,0,0.83
+ETU-0083,G3,S3,Réseaux informatiques,17.5,18.75,0,1.0
+ETU-0083,G3,S3,Programmation orientée objet,17.5,14.5,0,1.0
+ETU-0083,G3,S3,Recherche opérationnelle,14.5,18.0,0,1.0
+ETU-0083,G3,S3,Anglais 3,15.25,17.0,0,1.0
+ETU-0083,G3,S3,Économie de l'entreprise,20.0,18.25,1,1.0
+ETU-0083,G3,S4,Développement web,17.0,20.0,0,1.0
+ETU-0083,G3,S4,Génie logiciel,19.75,20.0,0,1.0
+ETU-0083,G3,S4,Administration systèmes,18.25,16.5,0,1.0
+ETU-0083,G3,S4,Introduction à l'apprentissage automatique,15.5,12.0,0,0.83
+ETU-0083,G3,S4,Anglais 4,17.0,18.25,0,1.0
+ETU-0083,G3,S4,Droit du numérique,20.0,17.5,0,1.0
+ETU-0084,G3,S1,Analyse 1,10.75,12.75,5,0.33
+ETU-0084,G3,S1,Algèbre linéaire,15.75,11.5,2,1.0
+ETU-0084,G3,S1,Algorithmique et programmation C,14.75,13.25,2,1.0
+ETU-0084,G3,S1,Architecture des ordinateurs,15.5,14.0,2,1.0
+ETU-0084,G3,S1,Anglais 1,14.5,11.5,0,0.5
+ETU-0084,G3,S1,Techniques d'expression,13.5,12.0,2,1.0
+ETU-0084,G3,S2,Analyse 2,12.5,14.0,4,0.83
+ETU-0084,G3,S2,Probabilités et statistiques,16.5,14.0,1,1.0
+ETU-0084,G3,S2,Structures de données,12.5,13.5,4,0.67
+ETU-0084,G3,S2,Systèmes d'exploitation,15.0,13.0,0,0.8
+ETU-0084,G3,S2,Anglais 2,15.0,12.0,1,1.0
+ETU-0084,G3,S2,Gestion de projet,14.0,7.5,0,1.0
+ETU-0084,G3,S3,Bases de données,14.5,10.0,4,0.83
+ETU-0084,G3,S3,Réseaux informatiques,14.5,14.5,1,1.0
+ETU-0084,G3,S3,Programmation orientée objet,13.75,12.5,1,0.83
+ETU-0084,G3,S3,Recherche opérationnelle,12.75,11.0,3,0.8
+ETU-0084,G3,S3,Anglais 3,11.25,14.0,1,1.0
+ETU-0084,G3,S3,Économie de l'entreprise,14.5,15.25,1,0.25
+ETU-0084,G3,S4,Développement web,14.75,12.75,3,0.83
+ETU-0084,G3,S4,Génie logiciel,14.5,13.0,2,0.6
+ETU-0084,G3,S4,Administration systèmes,12.5,15.25,4,1.0
+ETU-0084,G3,S4,Introduction à l'apprentissage automatique,14.0,10.25,3,0.83
+ETU-0084,G3,S4,Anglais 4,12.0,11.25,1,1.0
+ETU-0084,G3,S4,Droit du numérique,11.75,12.0,1,0.5
+ETU-0085,G3,S1,Analyse 1,14.25,8.5,3,0.83
+ETU-0085,G3,S1,Algèbre linéaire,10.75,9.75,2,0.8
+ETU-0085,G3,S1,Algorithmique et programmation C,7.0,5.75,2,0.67
+ETU-0085,G3,S1,Architecture des ordinateurs,10.75,6.75,0,0.8
+ETU-0085,G3,S1,Anglais 1,9.25,10.25,1,1.0
+ETU-0085,G3,S1,Techniques d'expression,15.0,9.75,2,0.75
+ETU-0085,G3,S2,Analyse 2,11.75,9.0,3,0.67
+ETU-0085,G3,S2,Probabilités et statistiques,10.0,15.75,2,0.6
+ETU-0085,G3,S2,Structures de données,11.0,8.25,3,0.83
+ETU-0085,G3,S2,Systèmes d'exploitation,10.75,7.0,1,0.6
+ETU-0085,G3,S2,Anglais 2,8.0,6.75,1,0.5
+ETU-0085,G3,S2,Gestion de projet,14.0,12.25,2,1.0
+ETU-0085,G3,S3,Bases de données,10.25,7.5,3,0.5
+ETU-0085,G3,S3,Réseaux informatiques,11.0,4.5,1,0.8
+ETU-0085,G3,S3,Programmation orientée objet,8.25,7.0,8,0.5
+ETU-0085,G3,S3,Recherche opérationnelle,16.0,12.5,1,0.2
+ETU-0085,G3,S3,Anglais 3,11.0,6.5,2,0.75
+ETU-0085,G3,S3,Économie de l'entreprise,14.25,8.0,0,1.0
+ETU-0085,G3,S4,Développement web,13.75,5.0,3,0.5
+ETU-0085,G3,S4,Génie logiciel,7.0,7.5,8,0.6
+ETU-0085,G3,S4,Administration systèmes,7.75,8.75,3,0.6
+ETU-0085,G3,S4,Introduction à l'apprentissage automatique,9.5,6.25,3,0.33
+ETU-0085,G3,S4,Anglais 4,8.25,6.0,0,1.0
+ETU-0085,G3,S4,Droit du numérique,13.75,10.5,4,1.0
+ETU-0086,G3,S1,Analyse 1,9.0,4.0,5,0.67
+ETU-0086,G3,S1,Algèbre linéaire,4.5,5.75,6,0.2
+ETU-0086,G3,S1,Algorithmique et programmation C,7.25,5.5,3,0.33
+ETU-0086,G3,S1,Architecture des ordinateurs,6.25,7.25,4,0.8
+ETU-0086,G3,S1,Anglais 1,6.25,7.0,1,0.25
+ETU-0086,G3,S1,Techniques d'expression,6.5,7.5,3,0.0
+ETU-0086,G3,S2,Analyse 2,9.5,8.5,6,0.83
+ETU-0086,G3,S2,Probabilités et statistiques,3.5,5.5,3,0.6
+ETU-0086,G3,S2,Structures de données,5.75,3.25,5,0.5
+ETU-0086,G3,S2,Systèmes d'exploitation,6.0,2.5,6,0.8
+ETU-0086,G3,S2,Anglais 2,4.75,5.75,1,1.0
+ETU-0086,G3,S2,Gestion de projet,6.5,5.75,2,0.5
+ETU-0087,G3,S1,Analyse 1,9.75,6.5,2,0.67
+ETU-0087,G3,S1,Algèbre linéaire,13.75,6.25,1,0.6
+ETU-0087,G3,S1,Algorithmique et programmation C,14.25,14.75,3,1.0
+ETU-0087,G3,S1,Architecture des ordinateurs,13.75,10.75,3,0.6
+ETU-0087,G3,S1,Anglais 1,13.5,11.75,2,1.0
+ETU-0087,G3,S1,Techniques d'expression,14.25,10.25,3,0.75
+ETU-0087,G3,S2,Analyse 2,11.25,9.25,2,1.0
+ETU-0087,G3,S2,Probabilités et statistiques,9.25,7.25,1,0.4
+ETU-0087,G3,S2,Structures de données,13.75,9.0,6,0.83
+ETU-0087,G3,S2,Systèmes d'exploitation,11.5,10.25,2,1.0
+ETU-0087,G3,S2,Anglais 2,11.0,13.0,0,1.0
+ETU-0087,G3,S2,Gestion de projet,10.0,6.5,0,0.75
+ETU-0087,G3,S3,Bases de données,12.25,9.0,2,0.33
+ETU-0087,G3,S3,Réseaux informatiques,10.5,10.25,5,0.8
+ETU-0087,G3,S3,Programmation orientée objet,15.25,13.75,0,0.67
+ETU-0087,G3,S3,Recherche opérationnelle,9.0,7.75,2,0.6
+ETU-0087,G3,S3,Anglais 3,14.75,8.5,0,0.5
+ETU-0087,G3,S3,Économie de l'entreprise,10.25,9.0,1,1.0
+ETU-0087,G3,S4,Développement web,12.0,11.0,3,1.0
+ETU-0087,G3,S4,Génie logiciel,12.0,7.5,2,0.6
+ETU-0087,G3,S4,Administration systèmes,13.75,11.5,1,0.6
+ETU-0087,G3,S4,Introduction à l'apprentissage automatique,6.75,4.75,5,0.83
+ETU-0087,G3,S4,Anglais 4,14.0,12.25,2,0.75
+ETU-0087,G3,S4,Droit du numérique,9.75,10.5,2,0.75
+ETU-0088,G3,S1,Analyse 1,12.25,15.0,2,0.83
+ETU-0088,G3,S1,Algèbre linéaire,16.5,11.75,2,0.8
+ETU-0088,G3,S1,Algorithmique et programmation C,15.25,20.0,1,0.83
+ETU-0088,G3,S1,Architecture des ordinateurs,14.5,14.0,5,0.8
+ETU-0088,G3,S1,Anglais 1,15.75,11.5,2,0.5
+ETU-0088,G3,S1,Techniques d'expression,16.0,18.25,2,0.75
+ETU-0089,G3,S1,Analyse 1,11.25,7.0,2,0.67
+ETU-0089,G3,S1,Algèbre linéaire,8.0,7.0,1,0.6
+ETU-0089,G3,S1,Algorithmique et programmation C,10.5,14.5,5,1.0
+ETU-0089,G3,S1,Architecture des ordinateurs,9.0,13.75,0,1.0
+ETU-0089,G3,S1,Anglais 1,11.25,9.5,1,1.0
+ETU-0089,G3,S1,Techniques d'expression,15.25,12.5,1,0.75
+ETU-0089,G3,S2,Analyse 2,9.25,4.25,3,1.0
+ETU-0089,G3,S2,Probabilités et statistiques,9.0,7.5,1,0.8
+ETU-0089,G3,S2,Structures de données,13.25,16.25,1,0.67
+ETU-0089,G3,S2,Systèmes d'exploitation,11.25,11.0,1,0.8
+ETU-0089,G3,S2,Anglais 2,12.75,12.25,1,0.75
+ETU-0089,G3,S2,Gestion de projet,13.75,14.75,1,0.75
+ETU-0089,G3,S3,Bases de données,11.75,11.25,0,1.0
+ETU-0089,G3,S3,Réseaux informatiques,13.0,11.0,0,1.0
+ETU-0089,G3,S3,Programmation orientée objet,11.5,11.75,0,1.0
+ETU-0089,G3,S3,Recherche opérationnelle,11.0,8.25,0,1.0
+ETU-0089,G3,S3,Anglais 3,11.75,9.75,0,1.0
+ETU-0089,G3,S3,Économie de l'entreprise,16.5,17.75,0,1.0
+ETU-0089,G3,S4,Développement web,12.0,14.5,0,1.0
+ETU-0089,G3,S4,Génie logiciel,14.0,12.75,0,1.0
+ETU-0089,G3,S4,Administration systèmes,11.75,12.75,0,0.8
+ETU-0089,G3,S4,Introduction à l'apprentissage automatique,9.75,12.25,0,1.0
+ETU-0089,G3,S4,Anglais 4,9.75,11.25,0,1.0
+ETU-0089,G3,S4,Droit du numérique,15.5,16.25,0,1.0
+ETU-0090,G3,S1,Analyse 1,17.25,15.5,1,1.0
+ETU-0090,G3,S1,Algèbre linéaire,15.5,15.5,0,1.0
+ETU-0090,G3,S1,Algorithmique et programmation C,17.75,18.75,1,1.0
+ETU-0090,G3,S1,Architecture des ordinateurs,20.0,20.0,0,1.0
+ETU-0090,G3,S1,Anglais 1,16.25,14.75,1,1.0
+ETU-0090,G3,S1,Techniques d'expression,14.25,13.0,0,1.0
+ETU-0090,G3,S2,Analyse 2,16.0,14.25,1,1.0
+ETU-0090,G3,S2,Probabilités et statistiques,15.5,13.0,1,1.0
+ETU-0090,G3,S2,Structures de données,18.75,20.0,1,0.83
+ETU-0090,G3,S2,Systèmes d'exploitation,18.75,18.75,0,1.0
+ETU-0090,G3,S2,Anglais 2,12.25,13.75,0,0.75
+ETU-0090,G3,S2,Gestion de projet,17.75,14.5,0,0.75
+ETU-0090,G3,S3,Bases de données,16.25,18.25,2,0.83
+ETU-0090,G3,S3,Réseaux informatiques,15.75,12.5,2,1.0
+ETU-0090,G3,S3,Programmation orientée objet,20.0,15.75,1,0.83
+ETU-0090,G3,S3,Recherche opérationnelle,14.75,18.75,1,1.0
+ETU-0090,G3,S3,Anglais 3,16.0,17.25,0,0.75
+ETU-0090,G3,S3,Économie de l'entreprise,16.75,10.25,0,1.0
+ETU-0090,G3,S4,Développement web,20.0,17.5,0,1.0
+ETU-0090,G3,S4,Génie logiciel,20.0,18.25,0,1.0
+ETU-0090,G3,S4,Administration systèmes,20.0,19.0,0,1.0
+ETU-0090,G3,S4,Introduction à l'apprentissage automatique,17.75,16.75,1,1.0
+ETU-0090,G3,S4,Anglais 4,16.75,12.25,0,1.0
+ETU-0090,G3,S4,Droit du numérique,16.25,16.75,0,1.0
+ETU-0091,G3,S1,Analyse 1,5.5,7.25,4,0.5
+ETU-0091,G3,S1,Algèbre linéaire,4.75,5.0,2,0.6
+ETU-0091,G3,S1,Algorithmique et programmation C,7.5,3.0,8,1.0
+ETU-0091,G3,S1,Architecture des ordinateurs,7.5,9.25,4,0.8
+ETU-0091,G3,S1,Anglais 1,4.75,5.75,0,0.0
+ETU-0091,G3,S1,Techniques d'expression,6.75,6.25,1,0.5
+ETU-0092,G3,S1,Analyse 1,15.75,5.75,0,1.0
+ETU-0092,G3,S1,Algèbre linéaire,15.5,10.0,0,1.0
+ETU-0092,G3,S1,Algorithmique et programmation C,15.0,8.5,0,1.0
+ETU-0092,G3,S1,Architecture des ordinateurs,13.75,14.25,1,1.0
+ETU-0092,G3,S1,Anglais 1,12.5,14.5,0,1.0
+ETU-0092,G3,S1,Techniques d'expression,12.5,11.0,0,1.0
+ETU-0092,G3,S2,Analyse 2,15.25,16.0,1,0.83
+ETU-0092,G3,S2,Probabilités et statistiques,17.0,10.25,0,1.0
+ETU-0092,G3,S2,Structures de données,15.25,15.5,0,1.0
+ETU-0092,G3,S2,Systèmes d'exploitation,12.5,13.0,2,0.8
+ETU-0092,G3,S2,Anglais 2,12.25,14.75,1,1.0
+ETU-0092,G3,S2,Gestion de projet,15.5,13.5,1,1.0
+ETU-0092,G3,S3,Bases de données,14.25,13.5,2,0.83
+ETU-0092,G3,S3,Réseaux informatiques,12.25,11.75,0,1.0
+ETU-0092,G3,S3,Programmation orientée objet,14.5,12.75,3,1.0
+ETU-0092,G3,S3,Recherche opérationnelle,13.0,8.5,2,0.4
+ETU-0092,G3,S3,Anglais 3,15.5,11.75,2,1.0
+ETU-0092,G3,S3,Économie de l'entreprise,9.75,9.25,1,0.5
+ETU-0092,G3,S4,Développement web,12.5,15.0,3,1.0
+ETU-0092,G3,S4,Génie logiciel,17.0,13.0,0,0.8
+ETU-0092,G3,S4,Administration systèmes,15.0,12.5,0,1.0
+ETU-0092,G3,S4,Introduction à l'apprentissage automatique,14.5,11.5,3,0.83
+ETU-0092,G3,S4,Anglais 4,12.75,13.25,1,0.75
+ETU-0092,G3,S4,Droit du numérique,12.0,11.75,1,0.5
+ETU-0093,G3,S1,Analyse 1,5.5,4.75,2,0.5
+ETU-0093,G3,S1,Algèbre linéaire,11.5,12.5,2,0.8
+ETU-0093,G3,S1,Algorithmique et programmation C,13.75,14.0,0,0.83
+ETU-0093,G3,S1,Architecture des ordinateurs,16.5,10.5,2,0.8
+ETU-0093,G3,S1,Anglais 1,14.25,11.0,0,1.0
+ETU-0093,G3,S1,Techniques d'expression,14.0,9.25,0,0.25
+ETU-0093,G3,S2,Analyse 2,10.75,8.5,3,0.83
+ETU-0093,G3,S2,Probabilités et statistiques,7.25,8.0,2,0.8
+ETU-0093,G3,S2,Structures de données,13.0,11.25,3,0.83
+ETU-0093,G3,S2,Systèmes d'exploitation,14.25,13.25,3,1.0
+ETU-0093,G3,S2,Anglais 2,13.0,10.25,1,0.75
+ETU-0093,G3,S2,Gestion de projet,15.75,9.0,1,1.0
+ETU-0093,G3,S3,Bases de données,14.0,13.0,0,0.83
+ETU-0093,G3,S3,Réseaux informatiques,12.75,13.0,0,0.6
+ETU-0093,G3,S3,Programmation orientée objet,14.25,15.0,3,1.0
+ETU-0093,G3,S3,Recherche opérationnelle,10.75,6.75,3,1.0
+ETU-0093,G3,S3,Anglais 3,13.5,11.5,0,0.75
+ETU-0093,G3,S3,Économie de l'entreprise,13.75,9.5,2,0.75
+ETU-0093,G3,S4,Développement web,19.0,16.25,0,1.0
+ETU-0093,G3,S4,Génie logiciel,13.0,14.5,0,1.0
+ETU-0093,G3,S4,Administration systèmes,16.5,13.25,2,1.0
+ETU-0093,G3,S4,Introduction à l'apprentissage automatique,9.5,7.75,2,0.83
+ETU-0093,G3,S4,Anglais 4,15.5,12.0,0,0.75
+ETU-0093,G3,S4,Droit du numérique,11.75,11.5,0,1.0
+ETU-0094,G4,S1,Analyse 1,11.75,12.5,3,0.83
+ETU-0094,G4,S1,Algèbre linéaire,9.75,11.0,2,0.8
+ETU-0094,G4,S1,Algorithmique et programmation C,12.25,11.25,0,1.0
+ETU-0094,G4,S1,Architecture des ordinateurs,12.75,13.25,1,1.0
+ETU-0094,G4,S1,Anglais 1,16.5,14.0,0,1.0
+ETU-0094,G4,S1,Techniques d'expression,10.5,13.75,0,1.0
+ETU-0094,G4,S2,Analyse 2,9.5,9.75,4,0.67
+ETU-0094,G4,S2,Probabilités et statistiques,11.5,10.0,1,0.8
+ETU-0094,G4,S2,Structures de données,11.25,13.75,1,0.83
+ETU-0094,G4,S2,Systèmes d'exploitation,9.0,8.75,4,1.0
+ETU-0094,G4,S2,Anglais 2,16.0,15.0,1,1.0
+ETU-0094,G4,S2,Gestion de projet,10.75,9.75,0,0.75
+ETU-0094,G4,S3,Bases de données,12.0,14.75,3,0.83
+ETU-0094,G4,S3,Réseaux informatiques,12.25,5.25,2,0.6
+ETU-0094,G4,S3,Programmation orientée objet,12.25,10.75,1,1.0
+ETU-0094,G4,S3,Recherche opérationnelle,13.25,10.5,2,1.0
+ETU-0094,G4,S3,Anglais 3,13.5,14.5,2,1.0
+ETU-0094,G4,S3,Économie de l'entreprise,11.5,6.25,2,0.75
+ETU-0094,G4,S4,Développement web,9.25,10.0,3,0.5
+ETU-0094,G4,S4,Génie logiciel,11.25,10.5,1,0.6
+ETU-0094,G4,S4,Administration systèmes,6.0,12.75,2,0.6
+ETU-0094,G4,S4,Introduction à l'apprentissage automatique,9.75,4.5,5,0.83
+ETU-0094,G4,S4,Anglais 4,13.25,10.5,1,0.5
+ETU-0094,G4,S4,Droit du numérique,12.0,6.75,2,1.0
+ETU-0095,G4,S1,Analyse 1,6.75,4.5,2,0.67
+ETU-0095,G4,S1,Algèbre linéaire,8.5,2.25,2,0.6
+ETU-0095,G4,S1,Algorithmique et programmation C,9.0,9.75,1,0.67
+ETU-0095,G4,S1,Architecture des ordinateurs,10.25,7.5,1,0.8
+ETU-0095,G4,S1,Anglais 1,10.5,6.75,1,0.75
+ETU-0095,G4,S1,Techniques d'expression,9.5,9.0,1,0.75
+ETU-0095,G4,S2,Analyse 2,9.75,10.25,0,0.83
+ETU-0095,G4,S2,Probabilités et statistiques,8.75,9.25,3,1.0
+ETU-0095,G4,S2,Structures de données,10.5,6.25,0,0.83
+ETU-0095,G4,S2,Systèmes d'exploitation,10.5,11.0,0,1.0
+ETU-0095,G4,S2,Anglais 2,8.5,8.25,1,1.0
+ETU-0095,G4,S2,Gestion de projet,16.0,11.0,0,1.0
+ETU-0095,G4,S3,Bases de données,10.0,10.75,2,0.83
+ETU-0095,G4,S3,Réseaux informatiques,10.0,11.0,0,1.0
+ETU-0095,G4,S3,Programmation orientée objet,10.5,5.25,3,1.0
+ETU-0095,G4,S3,Recherche opérationnelle,9.0,6.25,0,1.0
+ETU-0095,G4,S3,Anglais 3,9.75,7.75,1,1.0
+ETU-0095,G4,S3,Économie de l'entreprise,11.5,9.25,0,1.0
+ETU-0095,G4,S4,Développement web,8.5,8.25,3,1.0
+ETU-0095,G4,S4,Génie logiciel,10.75,6.25,1,0.8
+ETU-0095,G4,S4,Administration systèmes,7.25,7.75,3,0.8
+ETU-0095,G4,S4,Introduction à l'apprentissage automatique,12.25,5.75,3,0.83
+ETU-0095,G4,S4,Anglais 4,7.5,8.75,5,1.0
+ETU-0095,G4,S4,Droit du numérique,11.25,8.0,1,1.0
+ETU-0096,G4,S1,Analyse 1,11.0,12.0,2,1.0
+ETU-0096,G4,S1,Algèbre linéaire,13.0,12.5,1,1.0
+ETU-0096,G4,S1,Algorithmique et programmation C,12.0,15.0,4,0.83
+ETU-0096,G4,S1,Architecture des ordinateurs,12.25,10.25,0,0.6
+ETU-0096,G4,S1,Anglais 1,15.5,12.5,1,1.0
+ETU-0096,G4,S1,Techniques d'expression,14.75,15.25,1,0.75
+ETU-0096,G4,S2,Analyse 2,13.25,12.75,3,0.5
+ETU-0096,G4,S2,Probabilités et statistiques,14.0,12.75,1,1.0
+ETU-0096,G4,S2,Structures de données,11.75,10.25,0,0.5
+ETU-0096,G4,S2,Systèmes d'exploitation,10.25,9.5,1,0.6
+ETU-0096,G4,S2,Anglais 2,18.0,16.5,2,1.0
+ETU-0096,G4,S2,Gestion de projet,16.75,12.5,1,1.0
+ETU-0096,G4,S3,Bases de données,12.0,12.25,1,1.0
+ETU-0096,G4,S3,Réseaux informatiques,12.75,9.25,1,0.8
+ETU-0096,G4,S3,Programmation orientée objet,14.5,10.75,3,1.0
+ETU-0096,G4,S3,Recherche opérationnelle,12.0,5.25,1,0.6
+ETU-0096,G4,S3,Anglais 3,15.5,14.25,0,0.75
+ETU-0096,G4,S3,Économie de l'entreprise,15.75,17.0,1,1.0
+ETU-0096,G4,S4,Développement web,15.5,12.0,0,1.0
+ETU-0096,G4,S4,Génie logiciel,11.75,8.5,1,0.6
+ETU-0096,G4,S4,Administration systèmes,13.25,13.75,0,0.8
+ETU-0096,G4,S4,Introduction à l'apprentissage automatique,13.0,14.25,1,1.0
+ETU-0096,G4,S4,Anglais 4,15.0,17.0,2,1.0
+ETU-0096,G4,S4,Droit du numérique,14.0,15.75,1,0.75
+ETU-0097,G4,S1,Analyse 1,9.0,12.5,4,0.83
+ETU-0097,G4,S1,Algèbre linéaire,10.75,11.75,2,0.8
+ETU-0097,G4,S1,Algorithmique et programmation C,11.75,9.5,3,0.67
+ETU-0097,G4,S1,Architecture des ordinateurs,11.75,9.75,0,0.6
+ETU-0097,G4,S1,Anglais 1,11.0,14.0,1,0.75
+ETU-0097,G4,S1,Techniques d'expression,11.0,8.75,3,1.0
+ETU-0097,G4,S2,Analyse 2,9.0,9.0,2,0.83
+ETU-0097,G4,S2,Probabilités et statistiques,8.25,10.5,0,0.6
+ETU-0097,G4,S2,Structures de données,12.75,13.5,3,0.83
+ETU-0097,G4,S2,Systèmes d'exploitation,9.25,9.75,1,0.6
+ETU-0097,G4,S2,Anglais 2,12.75,11.0,0,1.0
+ETU-0097,G4,S2,Gestion de projet,13.75,10.25,1,1.0
+ETU-0097,G4,S3,Bases de données,10.0,12.5,1,0.67
+ETU-0097,G4,S3,Réseaux informatiques,11.25,15.25,2,1.0
+ETU-0097,G4,S3,Programmation orientée objet,11.75,7.75,2,1.0
+ETU-0097,G4,S3,Recherche opérationnelle,14.0,13.5,2,0.8
+ETU-0097,G4,S3,Anglais 3,11.5,12.5,2,0.75
+ETU-0097,G4,S3,Économie de l'entreprise,13.75,12.0,2,0.75
+ETU-0097,G4,S4,Développement web,11.75,10.25,2,0.83
+ETU-0097,G4,S4,Génie logiciel,13.75,11.5,3,1.0
+ETU-0097,G4,S4,Administration systèmes,11.75,12.0,3,0.6
+ETU-0097,G4,S4,Introduction à l'apprentissage automatique,8.75,9.5,1,0.67
+ETU-0097,G4,S4,Anglais 4,13.25,9.5,0,0.75
+ETU-0097,G4,S4,Droit du numérique,11.25,9.25,0,1.0
+ETU-0098,G4,S1,Analyse 1,10.75,8.25,2,0.83
+ETU-0098,G4,S1,Algèbre linéaire,14.5,6.5,1,0.8
+ETU-0098,G4,S1,Algorithmique et programmation C,13.0,9.5,4,0.67
+ETU-0098,G4,S1,Architecture des ordinateurs,13.0,14.5,0,0.8
+ETU-0098,G4,S1,Anglais 1,12.0,12.75,1,0.75
+ETU-0098,G4,S1,Techniques d'expression,12.75,14.25,0,1.0
+ETU-0098,G4,S2,Analyse 2,14.75,12.75,1,0.83
+ETU-0098,G4,S2,Probabilités et statistiques,15.25,13.5,0,1.0
+ETU-0098,G4,S2,Structures de données,15.0,14.5,1,0.83
+ETU-0098,G4,S2,Systèmes d'exploitation,14.25,13.0,0,1.0
+ETU-0098,G4,S2,Anglais 2,12.0,14.0,2,0.25
+ETU-0098,G4,S2,Gestion de projet,14.0,11.0,1,0.75
+ETU-0098,G4,S3,Bases de données,14.75,15.0,0,1.0
+ETU-0098,G4,S3,Réseaux informatiques,15.0,15.25,0,1.0
+ETU-0098,G4,S3,Programmation orientée objet,15.75,19.5,0,1.0
+ETU-0098,G4,S3,Recherche opérationnelle,14.0,11.75,0,1.0
+ETU-0098,G4,S3,Anglais 3,16.75,14.75,0,1.0
+ETU-0098,G4,S3,Économie de l'entreprise,16.5,12.75,0,1.0
+ETU-0098,G4,S4,Développement web,17.0,16.25,0,1.0
+ETU-0098,G4,S4,Génie logiciel,16.75,18.25,0,1.0
+ETU-0098,G4,S4,Administration systèmes,16.5,16.0,0,1.0
+ETU-0098,G4,S4,Introduction à l'apprentissage automatique,14.5,10.75,0,1.0
+ETU-0098,G4,S4,Anglais 4,18.75,9.75,0,1.0
+ETU-0098,G4,S4,Droit du numérique,17.0,17.25,0,1.0
+ETU-0099,G4,S1,Analyse 1,12.0,7.25,2,1.0
+ETU-0099,G4,S1,Algèbre linéaire,11.5,10.0,3,1.0
+ETU-0099,G4,S1,Algorithmique et programmation C,10.25,12.5,2,1.0
+ETU-0099,G4,S1,Architecture des ordinateurs,9.0,8.75,3,0.8
+ETU-0099,G4,S1,Anglais 1,14.25,6.25,1,1.0
+ETU-0099,G4,S1,Techniques d'expression,14.5,7.75,1,1.0
+ETU-0099,G4,S2,Analyse 2,8.5,8.5,1,0.83
+ETU-0099,G4,S2,Probabilités et statistiques,11.25,10.5,1,1.0
+ETU-0099,G4,S2,Structures de données,10.5,13.5,1,0.83
+ETU-0099,G4,S2,Systèmes d'exploitation,9.75,7.5,1,0.8
+ETU-0099,G4,S2,Anglais 2,9.25,12.0,1,0.75
+ETU-0099,G4,S2,Gestion de projet,10.75,8.5,0,0.75
+ETU-0099,G4,S3,Bases de données,9.5,10.5,1,0.83
+ETU-0099,G4,S3,Réseaux informatiques,12.5,12.25,0,0.8
+ETU-0099,G4,S3,Programmation orientée objet,12.0,10.5,1,1.0
+ETU-0099,G4,S3,Recherche opérationnelle,10.75,11.25,0,0.8
+ETU-0099,G4,S3,Anglais 3,11.0,14.75,0,0.75
+ETU-0099,G4,S3,Économie de l'entreprise,11.5,13.0,0,0.75
+ETU-0099,G4,S4,Développement web,10.5,13.75,2,0.67
+ETU-0099,G4,S4,Génie logiciel,12.25,18.5,3,1.0
+ETU-0099,G4,S4,Administration systèmes,10.75,15.0,1,1.0
+ETU-0099,G4,S4,Introduction à l'apprentissage automatique,11.25,12.5,4,0.83
+ETU-0099,G4,S4,Anglais 4,13.5,15.0,1,0.75
+ETU-0099,G4,S4,Droit du numérique,12.5,7.25,0,1.0
+ETU-0100,G4,S1,Analyse 1,11.75,14.75,1,0.83
+ETU-0100,G4,S1,Algèbre linéaire,13.75,10.75,0,0.8
+ETU-0100,G4,S1,Algorithmique et programmation C,17.0,12.5,1,1.0
+ETU-0100,G4,S1,Architecture des ordinateurs,17.0,14.0,0,1.0
+ETU-0100,G4,S1,Anglais 1,17.5,17.75,0,1.0
+ETU-0100,G4,S1,Techniques d'expression,20.0,16.75,0,1.0
+ETU-0100,G4,S2,Analyse 2,13.0,12.25,1,1.0
+ETU-0100,G4,S2,Probabilités et statistiques,16.0,17.0,2,0.8
+ETU-0100,G4,S2,Structures de données,16.25,14.5,0,0.67
+ETU-0100,G4,S2,Systèmes d'exploitation,13.75,11.25,2,0.6
+ETU-0100,G4,S2,Anglais 2,18.0,13.75,0,0.5
+ETU-0100,G4,S2,Gestion de projet,19.5,17.25,2,1.0
+ETU-0100,G4,S3,Bases de données,16.25,15.75,1,0.83
+ETU-0100,G4,S3,Réseaux informatiques,16.5,16.5,0,0.8
+ETU-0100,G4,S3,Programmation orientée objet,15.25,13.5,0,0.83
+ETU-0100,G4,S3,Recherche opérationnelle,15.75,12.0,0,1.0
+ETU-0100,G4,S3,Anglais 3,13.0,16.5,0,1.0
+ETU-0100,G4,S3,Économie de l'entreprise,17.25,17.75,1,0.75
+ETU-0100,G4,S4,Développement web,16.75,16.5,3,0.83
+ETU-0100,G4,S4,Génie logiciel,14.0,11.5,0,0.6
+ETU-0100,G4,S4,Administration systèmes,14.5,9.5,0,0.6
+ETU-0100,G4,S4,Introduction à l'apprentissage automatique,16.75,11.5,3,0.83
+ETU-0100,G4,S4,Anglais 4,14.75,15.25,0,0.5
+ETU-0100,G4,S4,Droit du numérique,19.0,14.0,1,1.0
+ETU-0101,G4,S1,Analyse 1,13.75,9.75,1,1.0
+ETU-0101,G4,S1,Algèbre linéaire,11.25,7.5,2,0.8
+ETU-0101,G4,S1,Algorithmique et programmation C,11.0,14.5,1,0.83
+ETU-0101,G4,S1,Architecture des ordinateurs,17.25,12.25,1,1.0
+ETU-0101,G4,S1,Anglais 1,11.0,12.75,1,1.0
+ETU-0101,G4,S1,Techniques d'expression,12.25,12.0,0,1.0
+ETU-0101,G4,S2,Analyse 2,11.5,9.75,1,0.67
+ETU-0101,G4,S2,Probabilités et statistiques,13.0,11.25,1,1.0
+ETU-0101,G4,S2,Structures de données,14.25,11.25,1,0.67
+ETU-0101,G4,S2,Systèmes d'exploitation,17.0,9.75,1,0.6
+ETU-0101,G4,S2,Anglais 2,15.0,11.25,0,0.5
+ETU-0101,G4,S2,Gestion de projet,15.0,15.25,1,1.0
+ETU-0101,G4,S3,Bases de données,12.25,10.75,1,0.33
+ETU-0101,G4,S3,Réseaux informatiques,13.0,6.75,3,0.8
+ETU-0101,G4,S3,Programmation orientée objet,15.75,15.25,2,0.83
+ETU-0101,G4,S3,Recherche opérationnelle,12.75,11.5,0,0.8
+ETU-0101,G4,S3,Anglais 3,13.25,10.5,2,1.0
+ETU-0101,G4,S3,Économie de l'entreprise,15.25,16.75,2,1.0
+ETU-0101,G4,S4,Développement web,17.5,15.25,0,1.0
+ETU-0101,G4,S4,Génie logiciel,14.0,15.5,0,1.0
+ETU-0101,G4,S4,Administration systèmes,13.5,16.0,1,0.8
+ETU-0101,G4,S4,Introduction à l'apprentissage automatique,14.25,5.0,0,0.67
+ETU-0101,G4,S4,Anglais 4,14.5,11.0,0,1.0
+ETU-0101,G4,S4,Droit du numérique,12.25,13.25,0,1.0
+ETU-0102,G4,S1,Analyse 1,12.75,12.75,1,0.83
+ETU-0102,G4,S1,Algèbre linéaire,15.25,14.5,0,0.8
+ETU-0102,G4,S1,Algorithmique et programmation C,16.25,11.75,1,0.67
+ETU-0102,G4,S1,Architecture des ordinateurs,13.0,12.5,3,0.6
+ETU-0102,G4,S1,Anglais 1,15.75,16.0,0,0.75
+ETU-0102,G4,S1,Techniques d'expression,18.25,16.5,2,0.75
+ETU-0102,G4,S2,Analyse 2,17.0,11.0,3,0.67
+ETU-0102,G4,S2,Probabilités et statistiques,14.75,17.0,1,0.8
+ETU-0102,G4,S2,Structures de données,14.75,11.5,2,1.0
+ETU-0102,G4,S2,Systèmes d'exploitation,15.25,12.5,3,1.0
+ETU-0102,G4,S2,Anglais 2,18.25,15.75,1,1.0
+ETU-0102,G4,S2,Gestion de projet,16.75,18.0,0,0.75
+ETU-0102,G4,S3,Bases de données,11.5,18.5,1,1.0
+ETU-0102,G4,S3,Réseaux informatiques,12.0,15.25,2,1.0
+ETU-0102,G4,S3,Programmation orientée objet,11.25,13.25,2,0.67
+ETU-0102,G4,S3,Recherche opérationnelle,16.75,16.25,2,0.6
+ETU-0102,G4,S3,Anglais 3,16.0,14.75,0,1.0
+ETU-0102,G4,S3,Économie de l'entreprise,14.0,16.5,1,0.75
+ETU-0102,G4,S4,Développement web,15.0,13.75,1,1.0
+ETU-0102,G4,S4,Génie logiciel,12.25,17.0,2,1.0
+ETU-0102,G4,S4,Administration systèmes,16.5,16.25,2,0.8
+ETU-0102,G4,S4,Introduction à l'apprentissage automatique,15.75,16.0,2,0.83
+ETU-0102,G4,S4,Anglais 4,16.5,13.25,0,1.0
+ETU-0102,G4,S4,Droit du numérique,20.0,18.0,0,1.0
+ETU-0103,G4,S1,Analyse 1,12.5,10.5,1,1.0
+ETU-0103,G4,S1,Algèbre linéaire,12.5,10.75,1,1.0
+ETU-0103,G4,S1,Algorithmique et programmation C,12.75,10.25,1,0.83
+ETU-0103,G4,S1,Architecture des ordinateurs,16.0,11.0,0,1.0
+ETU-0103,G4,S1,Anglais 1,10.25,9.25,0,1.0
+ETU-0103,G4,S1,Techniques d'expression,15.0,14.5,0,1.0
+ETU-0103,G4,S2,Analyse 2,13.75,9.0,1,0.5
+ETU-0103,G4,S2,Probabilités et statistiques,10.75,12.5,0,0.6
+ETU-0103,G4,S2,Structures de données,13.0,16.25,2,0.83
+ETU-0103,G4,S2,Systèmes d'exploitation,13.5,12.5,3,0.8
+ETU-0103,G4,S2,Anglais 2,11.25,9.0,3,0.5
+ETU-0103,G4,S2,Gestion de projet,14.25,13.5,1,1.0
+ETU-0103,G4,S3,Bases de données,15.5,15.25,2,1.0
+ETU-0103,G4,S3,Réseaux informatiques,14.75,9.0,1,1.0
+ETU-0103,G4,S3,Programmation orientée objet,14.25,20.0,1,1.0
+ETU-0103,G4,S3,Recherche opérationnelle,13.0,10.0,0,1.0
+ETU-0103,G4,S3,Anglais 3,11.0,8.75,2,0.5
+ETU-0103,G4,S3,Économie de l'entreprise,16.25,13.25,0,1.0
+ETU-0103,G4,S4,Développement web,16.5,16.25,0,1.0
+ETU-0103,G4,S4,Génie logiciel,15.75,17.25,0,1.0
+ETU-0103,G4,S4,Administration systèmes,16.5,12.25,0,1.0
+ETU-0103,G4,S4,Introduction à l'apprentissage automatique,12.5,7.5,0,1.0
+ETU-0103,G4,S4,Anglais 4,11.75,12.75,0,1.0
+ETU-0103,G4,S4,Droit du numérique,15.25,12.25,0,1.0
+ETU-0104,G4,S1,Analyse 1,11.5,10.0,0,0.67
+ETU-0104,G4,S1,Algèbre linéaire,11.25,11.0,1,1.0
+ETU-0104,G4,S1,Algorithmique et programmation C,15.5,12.75,1,1.0
+ETU-0104,G4,S1,Architecture des ordinateurs,16.0,12.0,0,1.0
+ETU-0104,G4,S1,Anglais 1,13.75,9.75,0,1.0
+ETU-0104,G4,S1,Techniques d'expression,12.5,12.5,0,1.0
+ETU-0104,G4,S2,Analyse 2,12.25,11.25,4,0.83
+ETU-0104,G4,S2,Probabilités et statistiques,13.0,11.0,0,0.8
+ETU-0104,G4,S2,Structures de données,12.25,12.25,1,0.83
+ETU-0104,G4,S2,Systèmes d'exploitation,13.75,14.0,0,0.8
+ETU-0104,G4,S2,Anglais 2,14.25,10.0,1,0.75
+ETU-0104,G4,S2,Gestion de projet,15.75,12.5,2,0.75
+ETU-0104,G4,S3,Bases de données,12.5,14.0,3,1.0
+ETU-0104,G4,S3,Réseaux informatiques,16.75,12.5,0,1.0
+ETU-0104,G4,S3,Programmation orientée objet,12.75,12.0,2,0.83
+ETU-0104,G4,S3,Recherche opérationnelle,15.75,11.5,2,0.6
+ETU-0104,G4,S3,Anglais 3,15.75,13.25,0,1.0
+ETU-0104,G4,S3,Économie de l'entreprise,16.0,12.5,2,1.0
+ETU-0104,G4,S4,Développement web,14.5,16.25,0,0.83
+ETU-0104,G4,S4,Génie logiciel,13.75,11.25,0,0.6
+ETU-0104,G4,S4,Administration systèmes,12.75,11.0,1,0.8
+ETU-0104,G4,S4,Introduction à l'apprentissage automatique,12.0,11.25,1,0.67
+ETU-0104,G4,S4,Anglais 4,15.25,15.0,0,1.0
+ETU-0104,G4,S4,Droit du numérique,17.25,11.75,0,1.0
+ETU-0105,G4,S1,Analyse 1,9.75,9.0,1,0.67
+ETU-0105,G4,S1,Algèbre linéaire,7.75,7.0,0,1.0
+ETU-0105,G4,S1,Algorithmique et programmation C,9.75,8.0,0,0.5
+ETU-0105,G4,S1,Architecture des ordinateurs,9.5,5.5,1,0.8
+ETU-0105,G4,S1,Anglais 1,5.75,7.0,2,1.0
+ETU-0105,G4,S1,Techniques d'expression,8.0,2.5,2,1.0
+ETU-0105,G4,S2,Analyse 2,10.25,8.25,2,0.33
+ETU-0105,G4,S2,Probabilités et statistiques,10.5,4.5,2,0.8
+ETU-0105,G4,S2,Structures de données,12.0,7.5,0,0.5
+ETU-0105,G4,S2,Systèmes d'exploitation,11.5,8.0,3,0.6
+ETU-0105,G4,S2,Anglais 2,5.0,1.0,0,0.75
+ETU-0105,G4,S2,Gestion de projet,10.25,10.0,1,1.0
+ETU-0105,G4,S3,Bases de données,10.5,8.75,4,0.83
+ETU-0105,G4,S3,Réseaux informatiques,9.0,8.0,1,0.8
+ETU-0105,G4,S3,Programmation orientée objet,7.5,10.5,5,0.67
+ETU-0105,G4,S3,Recherche opérationnelle,7.0,12.75,2,1.0
+ETU-0105,G4,S3,Anglais 3,5.25,8.0,2,0.5
+ETU-0105,G4,S3,Économie de l'entreprise,7.5,4.25,0,1.0
+ETU-0105,G4,S4,Développement web,7.75,9.5,4,0.33
+ETU-0105,G4,S4,Génie logiciel,9.25,12.0,3,1.0
+ETU-0105,G4,S4,Administration systèmes,9.0,9.25,2,0.8
+ETU-0105,G4,S4,Introduction à l'apprentissage automatique,5.25,4.25,2,0.83
+ETU-0105,G4,S4,Anglais 4,5.0,3.75,2,1.0
+ETU-0105,G4,S4,Droit du numérique,9.0,9.0,1,1.0
+ETU-0106,G4,S1,Analyse 1,12.5,8.75,4,1.0
+ETU-0106,G4,S1,Algèbre linéaire,11.25,6.75,0,1.0
+ETU-0106,G4,S1,Algorithmique et programmation C,11.75,8.0,1,1.0
+ETU-0106,G4,S1,Architecture des ordinateurs,11.5,10.0,0,1.0
+ETU-0106,G4,S1,Anglais 1,14.25,8.75,0,0.75
+ETU-0106,G4,S1,Techniques d'expression,9.5,6.25,1,0.75
+ETU-0106,G4,S2,Analyse 2,8.75,9.25,2,0.83
+ETU-0106,G4,S2,Probabilités et statistiques,11.0,7.75,1,0.8
+ETU-0106,G4,S2,Structures de données,8.25,11.5,3,0.5
+ETU-0106,G4,S2,Systèmes d'exploitation,10.25,12.0,1,0.8
+ETU-0106,G4,S2,Anglais 2,12.0,13.25,1,1.0
+ETU-0106,G4,S2,Gestion de projet,9.75,8.5,0,1.0
+ETU-0106,G4,S3,Bases de données,9.25,9.0,2,1.0
+ETU-0106,G4,S3,Réseaux informatiques,11.75,11.5,1,1.0
+ETU-0106,G4,S3,Programmation orientée objet,12.25,8.25,2,0.83
+ETU-0106,G4,S3,Recherche opérationnelle,12.0,9.5,2,0.8
+ETU-0106,G4,S3,Anglais 3,10.75,9.75,2,1.0
+ETU-0106,G4,S3,Économie de l'entreprise,8.25,10.5,3,0.75
+ETU-0106,G4,S4,Développement web,9.75,10.0,4,0.67
+ETU-0106,G4,S4,Génie logiciel,10.0,13.5,2,0.8
+ETU-0106,G4,S4,Administration systèmes,12.0,7.75,1,1.0
+ETU-0106,G4,S4,Introduction à l'apprentissage automatique,11.5,4.75,3,0.83
+ETU-0106,G4,S4,Anglais 4,14.25,11.0,1,0.75
+ETU-0106,G4,S4,Droit du numérique,10.25,11.0,0,0.75
+ETU-0107,G4,S1,Analyse 1,14.0,7.25,1,1.0
+ETU-0107,G4,S1,Algèbre linéaire,12.5,8.75,1,1.0
+ETU-0107,G4,S1,Algorithmique et programmation C,14.25,9.75,0,1.0
+ETU-0107,G4,S1,Architecture des ordinateurs,13.25,8.25,0,0.8
+ETU-0107,G4,S1,Anglais 1,16.0,11.5,0,0.75
+ETU-0107,G4,S1,Techniques d'expression,11.75,10.0,1,1.0
+ETU-0107,G4,S2,Analyse 2,11.0,11.0,0,1.0
+ETU-0107,G4,S2,Probabilités et statistiques,16.25,12.75,0,1.0
+ETU-0107,G4,S2,Structures de données,12.5,13.5,0,1.0
+ETU-0107,G4,S2,Systèmes d'exploitation,14.0,14.5,1,1.0
+ETU-0107,G4,S2,Anglais 2,17.0,15.5,0,1.0
+ETU-0107,G4,S2,Gestion de projet,16.0,13.0,1,1.0
+ETU-0107,G4,S3,Bases de données,14.0,11.0,0,1.0
+ETU-0107,G4,S3,Réseaux informatiques,17.0,14.75,0,1.0
+ETU-0107,G4,S3,Programmation orientée objet,15.25,16.5,1,1.0
+ETU-0107,G4,S3,Recherche opérationnelle,12.25,11.25,0,1.0
+ETU-0107,G4,S3,Anglais 3,18.0,19.0,0,1.0
+ETU-0107,G4,S3,Économie de l'entreprise,16.5,12.0,0,1.0
+ETU-0107,G4,S4,Développement web,17.25,16.75,0,1.0
+ETU-0107,G4,S4,Génie logiciel,17.75,13.5,0,1.0
+ETU-0107,G4,S4,Administration systèmes,14.25,12.75,0,1.0
+ETU-0107,G4,S4,Introduction à l'apprentissage automatique,15.25,15.25,1,1.0
+ETU-0107,G4,S4,Anglais 4,19.5,18.75,0,1.0
+ETU-0107,G4,S4,Droit du numérique,17.5,18.5,0,1.0
+ETU-0108,G4,S1,Analyse 1,10.25,6.5,3,0.83
+ETU-0108,G4,S1,Algèbre linéaire,10.0,8.75,2,0.4
+ETU-0108,G4,S1,Algorithmique et programmation C,9.25,9.0,5,0.5
+ETU-0108,G4,S1,Architecture des ordinateurs,10.5,10.0,2,0.8
+ETU-0108,G4,S1,Anglais 1,10.75,9.5,0,1.0
+ETU-0108,G4,S1,Techniques d'expression,10.0,15.5,1,0.5
+ETU-0108,G4,S2,Analyse 2,16.0,10.75,2,0.5
+ETU-0108,G4,S2,Probabilités et statistiques,9.0,11.5,2,0.8
+ETU-0108,G4,S2,Structures de données,8.25,11.25,1,1.0
+ETU-0108,G4,S2,Systèmes d'exploitation,9.75,6.0,0,0.8
+ETU-0108,G4,S2,Anglais 2,7.5,7.25,0,1.0
+ETU-0108,G4,S2,Gestion de projet,13.75,8.25,2,0.75
+ETU-0108,G4,S3,Bases de données,11.25,8.75,2,1.0
+ETU-0108,G4,S3,Réseaux informatiques,8.25,8.0,1,0.8
+ETU-0108,G4,S3,Programmation orientée objet,8.25,12.0,0,1.0
+ETU-0108,G4,S3,Recherche opérationnelle,10.0,8.75,1,1.0
+ETU-0108,G4,S3,Anglais 3,7.5,6.5,1,0.75
+ETU-0108,G4,S3,Économie de l'entreprise,14.0,13.0,1,0.75
+ETU-0108,G4,S4,Développement web,13.0,6.75,3,0.67
+ETU-0108,G4,S4,Génie logiciel,10.75,8.75,2,0.8
+ETU-0108,G4,S4,Administration systèmes,9.0,5.25,1,0.8
+ETU-0108,G4,S4,Introduction à l'apprentissage automatique,8.25,6.25,3,0.67
+ETU-0108,G4,S4,Anglais 4,9.5,8.25,0,0.75
+ETU-0108,G4,S4,Droit du numérique,8.0,6.5,2,0.0
+ETU-0109,G4,S1,Analyse 1,15.25,14.25,2,0.67
+ETU-0109,G4,S1,Algèbre linéaire,11.5,10.25,5,0.6
+ETU-0109,G4,S1,Algorithmique et programmation C,8.75,10.75,0,0.67
+ETU-0109,G4,S1,Architecture des ordinateurs,8.75,9.5,0,0.8
+ETU-0109,G4,S1,Anglais 1,10.5,10.75,0,0.75
+ETU-0109,G4,S1,Techniques d'expression,14.75,12.75,0,0.75
+ETU-0109,G4,S2,Analyse 2,13.75,13.0,0,1.0
+ETU-0109,G4,S2,Probabilités et statistiques,16.5,10.0,1,1.0
+ETU-0109,G4,S2,Structures de données,8.25,7.75,0,1.0
+ETU-0109,G4,S2,Systèmes d'exploitation,9.25,8.25,2,0.8
+ETU-0109,G4,S2,Anglais 2,11.75,11.5,1,1.0
+ETU-0109,G4,S2,Gestion de projet,16.5,7.75,0,1.0
+ETU-0109,G4,S3,Bases de données,9.5,2.25,5,1.0
+ETU-0109,G4,S3,Réseaux informatiques,7.0,11.25,3,0.8
+ETU-0109,G4,S3,Programmation orientée objet,9.25,8.75,0,0.67
+ETU-0109,G4,S3,Recherche opérationnelle,13.25,13.25,0,0.2
+ETU-0109,G4,S3,Anglais 3,14.25,12.25,0,1.0
+ETU-0109,G4,S3,Économie de l'entreprise,9.75,12.0,0,0.75
+ETU-0109,G4,S4,Développement web,10.75,9.75,1,0.67
+ETU-0109,G4,S4,Génie logiciel,9.75,9.75,1,0.6
+ETU-0109,G4,S4,Administration systèmes,11.0,10.25,3,0.8
+ETU-0109,G4,S4,Introduction à l'apprentissage automatique,10.75,9.5,5,1.0
+ETU-0109,G4,S4,Anglais 4,11.75,7.75,1,0.75
+ETU-0109,G4,S4,Droit du numérique,14.0,9.75,1,1.0
+ETU-0110,G4,S1,Analyse 1,8.25,8.5,0,1.0
+ETU-0110,G4,S1,Algèbre linéaire,9.5,5.5,1,1.0
+ETU-0110,G4,S1,Algorithmique et programmation C,11.25,9.5,0,1.0
+ETU-0110,G4,S1,Architecture des ordinateurs,14.0,10.75,1,1.0
+ETU-0110,G4,S1,Anglais 1,11.25,7.5,0,1.0
+ETU-0110,G4,S1,Techniques d'expression,12.25,10.75,0,1.0
+ETU-0110,G4,S2,Analyse 2,9.0,9.0,1,1.0
+ETU-0110,G4,S2,Probabilités et statistiques,10.0,6.75,0,1.0
+ETU-0110,G4,S2,Structures de données,12.5,9.5,2,0.83
+ETU-0110,G4,S2,Systèmes d'exploitation,14.5,10.25,0,1.0
+ETU-0110,G4,S2,Anglais 2,10.75,11.0,1,1.0
+ETU-0110,G4,S2,Gestion de projet,9.5,13.25,0,1.0
+ETU-0110,G4,S3,Bases de données,9.75,10.0,2,1.0
+ETU-0110,G4,S3,Réseaux informatiques,13.75,8.75,1,1.0
+ETU-0110,G4,S3,Programmation orientée objet,12.0,8.75,2,1.0
+ETU-0110,G4,S3,Recherche opérationnelle,8.5,11.25,2,1.0
+ETU-0110,G4,S3,Anglais 3,11.5,8.25,1,0.75
+ETU-0110,G4,S3,Économie de l'entreprise,12.5,11.25,1,0.75
+ETU-0110,G4,S4,Développement web,14.5,11.75,1,1.0
+ETU-0110,G4,S4,Génie logiciel,13.25,10.75,0,0.8
+ETU-0110,G4,S4,Administration systèmes,14.25,14.75,3,0.8
+ETU-0110,G4,S4,Introduction à l'apprentissage automatique,6.0,4.0,3,0.67
+ETU-0110,G4,S4,Anglais 4,11.25,6.5,0,0.75
+ETU-0110,G4,S4,Droit du numérique,14.75,14.0,0,1.0
+ETU-0111,G4,S1,Analyse 1,10.5,11.5,1,1.0
+ETU-0111,G4,S1,Algèbre linéaire,10.0,14.0,1,0.8
+ETU-0111,G4,S1,Algorithmique et programmation C,14.75,11.75,0,1.0
+ETU-0111,G4,S1,Architecture des ordinateurs,13.75,9.25,0,1.0
+ETU-0111,G4,S1,Anglais 1,10.75,10.5,0,1.0
+ETU-0111,G4,S1,Techniques d'expression,11.5,8.5,0,1.0
+ETU-0111,G4,S2,Analyse 2,10.5,15.25,0,1.0
+ETU-0111,G4,S2,Probabilités et statistiques,10.75,9.0,0,1.0
+ETU-0111,G4,S2,Structures de données,12.5,11.0,0,0.83
+ETU-0111,G4,S2,Systèmes d'exploitation,11.0,11.5,0,1.0
+ETU-0111,G4,S2,Anglais 2,13.75,11.75,0,1.0
+ETU-0111,G4,S2,Gestion de projet,12.0,11.0,0,1.0
+ETU-0111,G4,S3,Bases de données,12.75,14.0,1,1.0
+ETU-0111,G4,S3,Réseaux informatiques,15.0,9.25,1,1.0
+ETU-0111,G4,S3,Programmation orientée objet,19.5,14.0,0,1.0
+ETU-0111,G4,S3,Recherche opérationnelle,14.0,9.75,0,1.0
+ETU-0111,G4,S3,Anglais 3,13.0,12.25,0,1.0
+ETU-0111,G4,S3,Économie de l'entreprise,13.0,12.25,0,1.0
+ETU-0111,G4,S4,Développement web,17.75,11.25,0,1.0
+ETU-0111,G4,S4,Génie logiciel,18.5,12.0,0,1.0
+ETU-0111,G4,S4,Administration systèmes,15.0,14.75,0,1.0
+ETU-0111,G4,S4,Introduction à l'apprentissage automatique,11.75,10.5,1,1.0
+ETU-0111,G4,S4,Anglais 4,12.25,10.75,0,1.0
+ETU-0111,G4,S4,Droit du numérique,14.75,10.0,0,1.0
+ETU-0112,G4,S1,Analyse 1,9.75,7.5,2,0.67
+ETU-0112,G4,S1,Algèbre linéaire,6.75,7.0,9,1.0
+ETU-0112,G4,S1,Algorithmique et programmation C,10.0,6.25,2,0.67
+ETU-0112,G4,S1,Architecture des ordinateurs,11.75,11.75,3,0.8
+ETU-0112,G4,S1,Anglais 1,11.5,17.25,2,0.75
+ETU-0112,G4,S1,Techniques d'expression,12.75,11.75,1,0.5
+ETU-0112,G4,S2,Analyse 2,10.25,2.25,3,0.83
+ETU-0112,G4,S2,Probabilités et statistiques,10.25,8.75,2,1.0
+ETU-0112,G4,S2,Structures de données,8.75,7.25,2,0.67
+ETU-0112,G4,S2,Systèmes d'exploitation,9.0,4.5,3,0.8
+ETU-0112,G4,S2,Anglais 2,13.0,2.25,1,0.5
+ETU-0112,G4,S2,Gestion de projet,9.75,7.75,3,0.5
+ETU-0112,G4,S3,Bases de données,6.25,9.0,4,0.83
+ETU-0112,G4,S3,Réseaux informatiques,7.0,11.75,1,0.8
+ETU-0112,G4,S3,Programmation orientée objet,6.25,6.75,5,0.33
+ETU-0112,G4,S3,Recherche opérationnelle,10.25,7.25,1,0.8
+ETU-0112,G4,S3,Anglais 3,9.75,7.5,3,1.0
+ETU-0112,G4,S3,Économie de l'entreprise,9.5,8.25,3,1.0
+ETU-0112,G4,S4,Développement web,7.75,5.0,5,0.67
+ETU-0112,G4,S4,Génie logiciel,9.75,4.5,2,0.6
+ETU-0112,G4,S4,Administration systèmes,6.5,6.25,2,1.0
+ETU-0112,G4,S4,Introduction à l'apprentissage automatique,6.5,5.0,4,0.83
+ETU-0112,G4,S4,Anglais 4,10.0,12.0,0,1.0
+ETU-0112,G4,S4,Droit du numérique,11.25,5.25,1,1.0
+ETU-0113,G4,S1,Analyse 1,12.0,9.25,2,0.83
+ETU-0113,G4,S1,Algèbre linéaire,11.0,9.5,1,0.6
+ETU-0113,G4,S1,Algorithmique et programmation C,10.75,10.75,1,1.0
+ETU-0113,G4,S1,Architecture des ordinateurs,10.75,11.0,1,1.0
+ETU-0113,G4,S1,Anglais 1,7.0,10.25,1,0.75
+ETU-0113,G4,S1,Techniques d'expression,13.5,7.75,0,0.75
+ETU-0113,G4,S2,Analyse 2,10.0,8.0,0,0.83
+ETU-0113,G4,S2,Probabilités et statistiques,8.5,13.0,1,1.0
+ETU-0113,G4,S2,Structures de données,8.75,11.0,0,0.83
+ETU-0113,G4,S2,Systèmes d'exploitation,9.75,8.0,1,1.0
+ETU-0113,G4,S2,Anglais 2,9.75,9.0,1,1.0
+ETU-0113,G4,S2,Gestion de projet,13.75,7.25,1,1.0
+ETU-0113,G4,S3,Bases de données,7.5,11.25,3,1.0
+ETU-0113,G4,S3,Réseaux informatiques,7.25,9.5,0,0.8
+ETU-0113,G4,S3,Programmation orientée objet,11.5,9.75,0,0.83
+ETU-0113,G4,S3,Recherche opérationnelle,7.75,11.5,1,0.6
+ETU-0113,G4,S3,Anglais 3,10.5,13.0,1,1.0
+ETU-0113,G4,S3,Économie de l'entreprise,11.0,10.5,1,1.0
+ETU-0113,G4,S4,Développement web,9.75,12.0,2,0.67
+ETU-0113,G4,S4,Génie logiciel,9.5,7.25,1,1.0
+ETU-0113,G4,S4,Administration systèmes,8.25,8.75,2,1.0
+ETU-0113,G4,S4,Introduction à l'apprentissage automatique,9.5,8.75,2,1.0
+ETU-0113,G4,S4,Anglais 4,8.75,9.75,2,0.75
+ETU-0113,G4,S4,Droit du numérique,10.75,4.75,0,0.75
+ETU-0114,G4,S1,Analyse 1,10.0,8.75,0,0.83
+ETU-0114,G4,S1,Algèbre linéaire,12.25,8.75,0,1.0
+ETU-0114,G4,S1,Algorithmique et programmation C,13.25,9.0,1,1.0
+ETU-0114,G4,S1,Architecture des ordinateurs,10.0,11.5,1,0.8
+ETU-0114,G4,S1,Anglais 1,12.25,8.5,1,1.0
+ETU-0114,G4,S1,Techniques d'expression,13.75,16.25,1,0.75
+ETU-0114,G4,S2,Analyse 2,8.75,9.5,1,0.83
+ETU-0114,G4,S2,Probabilités et statistiques,12.75,10.0,0,1.0
+ETU-0114,G4,S2,Structures de données,8.75,13.5,0,1.0
+ETU-0114,G4,S2,Systèmes d'exploitation,10.5,8.0,0,1.0
+ETU-0114,G4,S2,Anglais 2,11.25,11.0,3,1.0
+ETU-0114,G4,S2,Gestion de projet,11.25,14.0,1,1.0
+ETU-0114,G4,S3,Bases de données,11.75,12.0,2,1.0
+ETU-0114,G4,S3,Réseaux informatiques,7.0,7.0,3,0.8
+ETU-0114,G4,S3,Programmation orientée objet,11.5,10.0,2,0.83
+ETU-0114,G4,S3,Recherche opérationnelle,11.5,8.0,3,0.6
+ETU-0114,G4,S3,Anglais 3,10.5,8.0,2,0.5
+ETU-0114,G4,S3,Économie de l'entreprise,14.0,14.75,1,0.75
+ETU-0114,G4,S4,Développement web,8.75,11.75,3,0.5
+ETU-0114,G4,S4,Génie logiciel,11.0,11.0,3,1.0
+ETU-0114,G4,S4,Administration systèmes,10.25,12.75,1,0.6
+ETU-0114,G4,S4,Introduction à l'apprentissage automatique,9.0,7.25,2,0.33
+ETU-0114,G4,S4,Anglais 4,11.75,6.0,2,0.75
+ETU-0114,G4,S4,Droit du numérique,12.5,14.75,1,1.0
+ETU-0115,G4,S1,Analyse 1,8.75,5.0,2,0.83
+ETU-0115,G4,S1,Algèbre linéaire,10.0,8.75,1,1.0
+ETU-0115,G4,S1,Algorithmique et programmation C,7.75,7.5,1,1.0
+ETU-0115,G4,S1,Architecture des ordinateurs,9.5,7.5,2,1.0
+ETU-0115,G4,S1,Anglais 1,7.25,4.0,1,1.0
+ETU-0115,G4,S1,Techniques d'expression,9.0,10.5,0,0.5
+ETU-0115,G4,S2,Analyse 2,11.0,7.75,0,0.67
+ETU-0115,G4,S2,Probabilités et statistiques,10.0,7.25,1,0.6
+ETU-0115,G4,S2,Structures de données,10.5,8.25,1,1.0
+ETU-0115,G4,S2,Systèmes d'exploitation,5.0,8.25,1,0.8
+ETU-0115,G4,S2,Anglais 2,5.5,5.0,0,1.0
+ETU-0115,G4,S2,Gestion de projet,11.5,11.0,2,1.0
+ETU-0115,G4,S3,Bases de données,7.0,5.75,1,0.83
+ETU-0115,G4,S3,Réseaux informatiques,6.5,8.25,2,0.8
+ETU-0115,G4,S3,Programmation orientée objet,7.5,3.75,2,0.83
+ETU-0115,G4,S3,Recherche opérationnelle,12.0,8.25,1,1.0
+ETU-0115,G4,S3,Anglais 3,8.0,6.25,1,1.0
+ETU-0115,G4,S3,Économie de l'entreprise,11.75,7.75,0,1.0
+ETU-0115,G4,S4,Développement web,10.25,5.0,0,1.0
+ETU-0115,G4,S4,Génie logiciel,9.0,5.25,0,0.8
+ETU-0115,G4,S4,Administration systèmes,6.0,9.0,1,0.6
+ETU-0115,G4,S4,Introduction à l'apprentissage automatique,11.5,9.0,2,0.83
+ETU-0115,G4,S4,Anglais 4,6.0,6.25,2,1.0
+ETU-0115,G4,S4,Droit du numérique,9.75,8.0,0,1.0
+ETU-0116,G4,S1,Analyse 1,17.75,13.5,5,0.67
+ETU-0116,G4,S1,Algèbre linéaire,12.0,14.75,2,0.8
+ETU-0116,G4,S1,Algorithmique et programmation C,17.0,13.75,2,0.67
+ETU-0116,G4,S1,Architecture des ordinateurs,15.75,12.5,0,0.8
+ETU-0116,G4,S1,Anglais 1,14.5,15.0,1,0.75
+ETU-0116,G4,S1,Techniques d'expression,18.5,14.0,0,0.75
+ETU-0116,G4,S2,Analyse 2,17.25,11.0,2,0.83
+ETU-0116,G4,S2,Probabilités et statistiques,13.0,13.0,2,0.6
+ETU-0116,G4,S2,Structures de données,12.25,13.75,3,1.0
+ETU-0116,G4,S2,Systèmes d'exploitation,16.5,14.75,1,0.8
+ETU-0116,G4,S2,Anglais 2,13.25,9.25,1,0.5
+ETU-0116,G4,S2,Gestion de projet,20.0,17.75,0,0.75
+ETU-0116,G4,S3,Bases de données,14.0,11.5,4,0.67
+ETU-0116,G4,S3,Réseaux informatiques,16.5,10.0,1,0.8
+ETU-0116,G4,S3,Programmation orientée objet,14.0,12.25,2,0.67
+ETU-0116,G4,S3,Recherche opérationnelle,14.75,15.0,3,0.6
+ETU-0116,G4,S3,Anglais 3,13.75,15.0,0,0.5
+ETU-0116,G4,S3,Économie de l'entreprise,17.75,17.25,1,1.0
+ETU-0116,G4,S4,Développement web,16.25,11.75,3,0.17
+ETU-0116,G4,S4,Génie logiciel,14.25,12.25,4,1.0
+ETU-0116,G4,S4,Administration systèmes,14.5,17.0,2,0.6
+ETU-0116,G4,S4,Introduction à l'apprentissage automatique,11.25,10.75,4,0.33
+ETU-0116,G4,S4,Anglais 4,14.25,15.5,0,1.0
+ETU-0116,G4,S4,Droit du numérique,14.0,14.0,1,0.5
+ETU-0117,G4,S1,Analyse 1,10.75,11.25,4,0.83
+ETU-0117,G4,S1,Algèbre linéaire,13.5,13.0,1,0.8
+ETU-0117,G4,S1,Algorithmique et programmation C,15.75,9.25,3,0.83
+ETU-0117,G4,S1,Architecture des ordinateurs,14.25,10.25,3,0.8
+ETU-0117,G4,S1,Anglais 1,11.0,11.0,1,0.75
+ETU-0117,G4,S1,Techniques d'expression,15.25,12.0,0,0.75
+ETU-0117,G4,S2,Analyse 2,13.5,13.0,2,0.67
+ETU-0117,G4,S2,Probabilités et statistiques,13.5,8.5,1,0.6
+ETU-0117,G4,S2,Structures de données,13.75,10.75,2,1.0
+ETU-0117,G4,S2,Systèmes d'exploitation,11.75,13.0,1,0.4
+ETU-0117,G4,S2,Anglais 2,12.0,12.25,1,0.5
+ETU-0117,G4,S2,Gestion de projet,13.25,17.5,1,0.5
+ETU-0117,G4,S3,Bases de données,15.0,10.5,0,1.0
+ETU-0117,G4,S3,Réseaux informatiques,11.5,16.5,1,0.8
+ETU-0117,G4,S3,Programmation orientée objet,12.75,12.25,1,1.0
+ETU-0117,G4,S3,Recherche opérationnelle,12.75,9.5,1,0.8
+ETU-0117,G4,S3,Anglais 3,12.5,11.5,2,0.75
+ETU-0117,G4,S3,Économie de l'entreprise,14.25,14.25,1,1.0
+ETU-0117,G4,S4,Développement web,13.0,13.75,4,0.83
+ETU-0117,G4,S4,Génie logiciel,12.0,14.75,4,0.6
+ETU-0117,G4,S4,Administration systèmes,14.5,10.0,3,0.6
+ETU-0117,G4,S4,Introduction à l'apprentissage automatique,11.25,11.25,1,1.0
+ETU-0117,G4,S4,Anglais 4,17.0,12.5,1,0.5
+ETU-0117,G4,S4,Droit du numérique,13.5,15.25,0,0.75
+ETU-0118,G4,S1,Analyse 1,10.25,5.5,1,1.0
+ETU-0118,G4,S1,Algèbre linéaire,6.0,3.5,1,0.6
+ETU-0118,G4,S1,Algorithmique et programmation C,10.25,9.5,1,1.0
+ETU-0118,G4,S1,Architecture des ordinateurs,13.5,12.25,1,1.0
+ETU-0118,G4,S1,Anglais 1,9.75,6.25,0,0.75
+ETU-0118,G4,S1,Techniques d'expression,10.25,14.75,1,0.5
+ETU-0118,G4,S2,Analyse 2,8.0,5.0,2,1.0
+ETU-0118,G4,S2,Probabilités et statistiques,10.25,6.25,2,1.0
+ETU-0118,G4,S2,Structures de données,13.5,11.0,2,0.83
+ETU-0118,G4,S2,Systèmes d'exploitation,13.75,9.25,0,0.8
+ETU-0118,G4,S2,Anglais 2,8.5,4.25,0,0.75
+ETU-0118,G4,S2,Gestion de projet,11.5,4.75,0,0.25
+ETU-0119,G4,S1,Analyse 1,13.5,8.5,2,0.83
+ETU-0119,G4,S1,Algèbre linéaire,13.5,11.75,0,0.6
+ETU-0119,G4,S1,Algorithmique et programmation C,15.0,8.75,2,0.33
+ETU-0119,G4,S1,Architecture des ordinateurs,15.0,11.5,2,1.0
+ETU-0119,G4,S1,Anglais 1,16.25,16.75,0,0.75
+ETU-0119,G4,S1,Techniques d'expression,18.0,11.75,2,0.75
+ETU-0119,G4,S2,Analyse 2,14.25,10.5,8,0.67
+ETU-0119,G4,S2,Probabilités et statistiques,16.5,15.5,3,0.8
+ETU-0119,G4,S2,Structures de données,13.0,8.5,2,0.5
+ETU-0119,G4,S2,Systèmes d'exploitation,13.75,12.75,3,0.8
+ETU-0119,G4,S2,Anglais 2,16.5,17.5,2,1.0
+ETU-0119,G4,S2,Gestion de projet,19.75,16.75,1,1.0
+ETU-0119,G4,S3,Bases de données,12.25,12.0,6,0.67
+ETU-0119,G4,S3,Réseaux informatiques,13.0,15.75,3,0.8
+ETU-0119,G4,S3,Programmation orientée objet,13.5,14.25,2,0.33
+ETU-0119,G4,S3,Recherche opérationnelle,15.25,14.25,3,0.6
+ETU-0119,G4,S3,Anglais 3,15.75,12.75,2,0.25
+ETU-0119,G4,S3,Économie de l'entreprise,19.5,13.75,2,0.5
+ETU-0119,G4,S4,Développement web,14.75,8.25,4,0.83
+ETU-0119,G4,S4,Génie logiciel,14.75,10.75,2,0.8
+ETU-0119,G4,S4,Administration systèmes,13.25,10.75,0,0.8
+ETU-0119,G4,S4,Introduction à l'apprentissage automatique,13.25,11.75,1,0.33
+ETU-0119,G4,S4,Anglais 4,15.5,15.0,1,0.5
+ETU-0119,G4,S4,Droit du numérique,17.5,13.75,2,0.25
+ETU-0120,G4,S1,Analyse 1,8.5,7.0,2,0.83
+ETU-0120,G4,S1,Algèbre linéaire,14.5,11.25,6,1.0
+ETU-0120,G4,S1,Algorithmique et programmation C,13.5,16.5,1,1.0
+ETU-0120,G4,S1,Architecture des ordinateurs,10.75,9.0,1,0.4
+ETU-0120,G4,S1,Anglais 1,17.25,13.75,0,1.0
+ETU-0120,G4,S1,Techniques d'expression,13.0,13.5,0,1.0
+ETU-0120,G4,S2,Analyse 2,11.25,13.25,3,0.83
+ETU-0120,G4,S2,Probabilités et statistiques,11.25,9.0,4,1.0
+ETU-0120,G4,S2,Structures de données,12.0,11.75,0,0.67
+ETU-0120,G4,S2,Systèmes d'exploitation,11.5,9.75,2,0.8
+ETU-0120,G4,S2,Anglais 2,9.25,14.5,3,0.5
+ETU-0120,G4,S2,Gestion de projet,14.25,10.0,1,0.5
+ETU-0120,G4,S3,Bases de données,10.75,3.0,4,0.5
+ETU-0120,G4,S3,Réseaux informatiques,10.25,7.25,3,0.8
+ETU-0120,G4,S3,Programmation orientée objet,9.25,12.0,2,0.5
+ETU-0120,G4,S3,Recherche opérationnelle,6.0,4.75,4,0.6
+ETU-0120,G4,S3,Anglais 3,9.5,8.75,1,0.5
+ETU-0120,G4,S3,Économie de l'entreprise,9.25,10.75,1,0.75
+ETU-0120,G4,S4,Développement web,10.75,9.75,2,0.5
+ETU-0120,G4,S4,Génie logiciel,7.0,13.25,0,0.8
+ETU-0120,G4,S4,Administration systèmes,11.5,8.25,0,0.6
+ETU-0120,G4,S4,Introduction à l'apprentissage automatique,9.75,5.75,6,0.67
+ETU-0120,G4,S4,Anglais 4,11.75,10.25,1,0.75
+ETU-0120,G4,S4,Droit du numérique,11.0,11.0,2,0.75
+ETU-0121,G4,S1,Analyse 1,11.25,9.0,8,0.83
+ETU-0121,G4,S1,Algèbre linéaire,7.25,8.25,4,0.4
+ETU-0121,G4,S1,Algorithmique et programmation C,10.5,9.75,3,0.83
+ETU-0121,G4,S1,Architecture des ordinateurs,11.75,9.25,2,0.8
+ETU-0121,G4,S1,Anglais 1,12.75,9.5,2,0.5
+ETU-0121,G4,S1,Techniques d'expression,11.5,7.0,2,1.0
+ETU-0121,G4,S2,Analyse 2,12.0,8.0,4,1.0
+ETU-0121,G4,S2,Probabilités et statistiques,12.0,10.0,1,0.8
+ETU-0121,G4,S2,Structures de données,11.5,10.75,1,0.83
+ETU-0121,G4,S2,Systèmes d'exploitation,7.75,7.25,6,0.6
+ETU-0121,G4,S2,Anglais 2,11.5,10.25,1,1.0
+ETU-0121,G4,S2,Gestion de projet,8.5,13.75,1,0.75
+ETU-0121,G4,S3,Bases de données,7.5,10.25,2,0.83
+ETU-0121,G4,S3,Réseaux informatiques,10.25,8.0,1,0.4
+ETU-0121,G4,S3,Programmation orientée objet,7.75,7.25,4,0.5
+ETU-0121,G4,S3,Recherche opérationnelle,10.75,5.75,4,0.6
+ETU-0121,G4,S3,Anglais 3,9.0,12.5,1,1.0
+ETU-0121,G4,S3,Économie de l'entreprise,10.25,3.75,1,1.0
+ETU-0121,G4,S4,Développement web,9.5,8.25,3,0.5
+ETU-0121,G4,S4,Génie logiciel,8.25,10.0,3,1.0
+ETU-0121,G4,S4,Administration systèmes,6.75,6.25,6,0.8
+ETU-0121,G4,S4,Introduction à l'apprentissage automatique,5.25,8.0,6,0.67
+ETU-0121,G4,S4,Anglais 4,7.5,10.25,0,0.5
+ETU-0121,G4,S4,Droit du numérique,4.25,4.0,4,0.5
+ETU-0122,G4,S1,Analyse 1,13.25,12.25,2,0.5
+ETU-0122,G4,S1,Algèbre linéaire,13.5,14.75,2,0.8
+ETU-0122,G4,S1,Algorithmique et programmation C,8.5,7.75,6,0.67
+ETU-0122,G4,S1,Architecture des ordinateurs,7.0,8.75,6,0.6
+ETU-0122,G4,S1,Anglais 1,13.25,10.0,2,0.25
+ETU-0122,G4,S1,Techniques d'expression,15.25,11.0,2,0.75
+ETU-0122,G4,S2,Analyse 2,12.75,5.0,4,0.67
+ETU-0122,G4,S2,Probabilités et statistiques,13.0,11.75,3,0.8
+ETU-0122,G4,S2,Structures de données,10.75,8.5,2,0.5
+ETU-0122,G4,S2,Systèmes d'exploitation,8.25,5.0,5,0.6
+ETU-0122,G4,S2,Anglais 2,10.5,9.75,1,0.25
+ETU-0122,G4,S2,Gestion de projet,12.75,8.75,2,0.75
+ETU-0122,G4,S3,Bases de données,9.5,6.5,4,0.67
+ETU-0122,G4,S3,Réseaux informatiques,7.25,13.0,4,1.0
+ETU-0122,G4,S3,Programmation orientée objet,9.5,12.25,2,0.83
+ETU-0122,G4,S3,Recherche opérationnelle,13.0,12.0,1,0.8
+ETU-0122,G4,S3,Anglais 3,9.5,11.0,2,0.5
+ETU-0122,G4,S3,Économie de l'entreprise,13.0,12.5,1,1.0
+ETU-0122,G4,S4,Développement web,11.75,10.25,2,0.67
+ETU-0122,G4,S4,Génie logiciel,6.25,10.75,5,0.4
+ETU-0122,G4,S4,Administration systèmes,8.75,6.0,3,0.8
+ETU-0122,G4,S4,Introduction à l'apprentissage automatique,7.75,5.75,5,0.33
+ETU-0122,G4,S4,Anglais 4,9.0,8.75,1,1.0
+ETU-0122,G4,S4,Droit du numérique,12.5,7.0,3,0.75

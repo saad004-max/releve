@@ -1,0 +1,117 @@
+{
+  "version": "risque-logreg-1.0",
+  "date_entrainement": "2026-12-19T22:24:45+00:00",
+  "decoupage": {
+    "entrainement": "S1->S2, S2->S3",
+    "test": "S3->S4",
+    "n_train": 240,
+    "n_test": 114,
+    "taux_risque_train": 0.2875,
+    "taux_risque_test": 0.2982
+  },
+  "features": [
+    "moyenne",
+    "absences_total",
+    "taux_devoirs_moyen"
+  ],
+  "features_candidates": [
+    "moyenne",
+    "note_min",
+    "nb_echecs",
+    "absences_total",
+    "taux_devoirs_moyen",
+    "evolution"
+  ],
+  "variables_exclues": [
+    "sexe",
+    "âge",
+    "origine",
+    "nationalité",
+    "situation sociale",
+    "bourse",
+    "handicap",
+    "adresse"
+  ],
+  "selection": {
+    "methode": "validation temporelle (apprentissage S1->S2, validation S2->S3), critère F2 (rappel privilégié), contrainte de cohérence des signes",
+    "features": [
+      "moyenne",
+      "absences_total",
+      "taux_devoirs_moyen"
+    ],
+    "C": 1.0,
+    "seuil": 0.3,
+    "f2_validation": 0.81,
+    "signes_attendus": {
+      "moyenne": -1,
+      "note_min": -1,
+      "nb_echecs": 1,
+      "absences_total": 1,
+      "taux_devoirs_moyen": -1,
+      "evolution": -1
+    }
+  },
+  "seuil_decision": 0.3,
+  "baseline": {
+    "description": "À risque si moyenne du semestre < 10",
+    "accuracy": 0.9035,
+    "precision": 0.8966,
+    "rappel": 0.7647,
+    "f1": 0.8254,
+    "f2": 0.7879,
+    "matrice_confusion": [
+      [
+        77,
+        3
+      ],
+      [
+        8,
+        26
+      ]
+    ],
+    "roc_auc": 0.9676,
+    "brier": 0.0713
+  },
+  "modele": {
+    "description": "Régression logistique standardisée (C=1.0, seuil=0.3)",
+    "accuracy": 0.9035,
+    "precision": 0.8108,
+    "rappel": 0.8824,
+    "f1": 0.8451,
+    "f2": 0.8671,
+    "matrice_confusion": [
+      [
+        73,
+        7
+      ],
+      [
+        4,
+        30
+      ]
+    ],
+    "roc_auc": 0.9699,
+    "brier": 0.0708
+  },
+  "calibration": {
+    "proba_moyenne_predite": [
+      0.003,
+      0.031,
+      0.11,
+      0.361,
+      0.854
+    ],
+    "frequence_observee": [
+      0.0,
+      0.0,
+      0.045,
+      0.478,
+      0.957
+    ]
+  },
+  "coefficients": {
+    "moyenne": -2.602,
+    "absences_total": 0.2303,
+    "taux_devoirs_moyen": -0.3501
+  },
+  "avertissement": "Estimation statistique sur données synthétiques. Une prédiction n'est pas une décision académique."
+}

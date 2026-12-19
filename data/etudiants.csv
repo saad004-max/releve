@@ -1,0 +1,123 @@
+etudiant_id,nom,prenom,groupe,annee_entree
+ETU-0001,Ouali,Hicham,G1,2024
+ETU-0002,Lahlou,Rania,G1,2024
+ETU-0003,Bouzidi,Wiam,G1,2024
+ETU-0004,Mernissi,Hiba,G1,2024
+ETU-0005,Hajji,Hicham,G1,2024
+ETU-0006,Belhaj,Youssef,G1,2024
+ETU-0007,Ouazzani,Asmae,G1,2024
+ETU-0008,Hajji,Siham,G1,2024
+ETU-0009,Saidi,Marouane,G1,2024
+ETU-0010,Saidi,Salma,G1,2024
+ETU-0011,Ouazzani,Houda,G1,2024
+ETU-0012,Naciri,Wiam,G1,2024
+ETU-0013,Marzouki,Asmae,G1,2024
+ETU-0014,Hamdaoui,Nabil,G1,2024
+ETU-0015,Amrani,Ghita,G1,2024
+ETU-0016,Kettani,Amine,G1,2024
+ETU-0017,El Khatib,Hicham,G1,2024
+ETU-0018,Kabbaj,Douae,G1,2024
+ETU-0019,Lamrani,Yassine,G1,2024
+ETU-0020,Daoudi,Hatim,G1,2024
+ETU-0021,Moussaoui,Salma,G1,2024
+ETU-0022,Lahlou,Meryem,G1,2024
+ETU-0023,Hajji,Zineb,G1,2024
+ETU-0024,Mansouri,Lina,G1,2024
+ETU-0025,Alaoui,Reda,G1,2024
+ETU-0026,Lamrani,Manal,G1,2024
+ETU-0027,Moussaoui,Imane,G1,2024
+ETU-0028,Raji,Kawtar,G1,2024
+ETU-0029,Hamdaoui,Hicham,G1,2024
+ETU-0030,El Idrissi,Meryem,G1,2024
+ETU-0031,Filali,Amine,G1,2024
+ETU-0032,Saidi,Loubna,G1,2024
+ETU-0033,Berrada,Ikram,G2,2024
+ETU-0034,Ait Lahcen,Manal,G2,2024
+ETU-0035,Filali,Meryem,G2,2024
+ETU-0036,Sefrioui,Fatima-Zahra,G2,2024
+ETU-0037,El Idrissi,Othmane,G2,2024
+ETU-0038,Fikri,Loubna,G2,2024
+ETU-0039,El Idrissi,Rayane,G2,2024
+ETU-0040,Skalli,Anas,G2,2024
+ETU-0041,Belkadi,Malak,G2,2024
+ETU-0042,Daoudi,Ikram,G2,2024
+ETU-0043,Ait Ali,Hatim,G2,2024
+ETU-0044,Fikri,Saad,G2,2024
+ETU-0045,Benali,Yassine,G2,2024
+ETU-0046,Saidi,Yasmine,G2,2024
+ETU-0047,Chraibi,Ikram,G2,2024
+ETU-0048,Zerouali,Ikram,G2,2024
+ETU-0049,Belkadi,Wiam,G2,2024
+ETU-0050,Rahmouni,Manal,G2,2024
+ETU-0051,Kabbaj,Ikram,G2,2024
+ETU-0052,Sbai,Ilias,G2,2024
+ETU-0053,Skalli,Saad,G2,2024
+ETU-0054,Cherkaoui,Hajar,G2,2024
+ETU-0055,Zerouali,Adil,G2,2024
+ETU-0056,Mansouri,Amine,G2,2024
+ETU-0057,Sbai,Hatim,G2,2024
+ETU-0058,Mansouri,Manal,G2,2024
+ETU-0059,Naciri,Houda,G2,2024
+ETU-0060,El Amrani,Adam,G2,2024
+ETU-0061,Alaoui,Kawtar,G2,2024
+ETU-0062,Fikri,Ilyas,G2,2024
+ETU-0063,Hajji,Adam,G3,2024
+ETU-0064,Ait Lahcen,Ilias,G3,2024
+ETU-0065,Belhaj,Othmane,G3,2024
+ETU-0066,Ouali,Othmane,G3,2024
+ETU-0067,Zerouali,Sara,G3,2024
+ETU-0068,Bouzidi,Walid,G3,2024
+ETU-0069,Hajji,Hatim,G3,2024
+ETU-0070,Ouali,Salma,G3,2024
+ETU-0071,Sbai,Safae,G3,2024
+ETU-0072,Mansouri,Fatima-Zahra,G3,2024
+ETU-0073,Benali,Taha,G3,2024
+ETU-0074,Ziani,Khadija,G3,2024
+ETU-0075,Marzouki,Manal,G3,2024
+ETU-0076,Raji,Ilias,G3,2024
+ETU-0077,Bennani,Adam,G3,2024
+ETU-0078,El Khatib,Walid,G3,2024
+ETU-0079,Benjelloun,Othmane,G3,2024
+ETU-0080,Daoudi,Wiam,G3,2024
+ETU-0081,Kettani,Marouane,G3,2024
+ETU-0082,Marzouki,Mehdi,G3,2024
+ETU-0083,Bennani,Ilias,G3,2024
+ETU-0084,Jebari,Houda,G3,2024
+ETU-0085,Saidi,Manal,G3,2024
+ETU-0086,El Ouafi,Yasmine,G3,2024
+ETU-0087,Cherkaoui,Yasmine,G3,2024
+ETU-0088,Sefrioui,Salma,G3,2024
+ETU-0089,Kabbaj,Sara,G3,2024
+ETU-0090,Lahlou,Fatima-Zahra,G3,2024
+ETU-0091,Ait Ali,Wiam,G3,2024
+ETU-0092,Hajji,Omar,G3,2024
+ETU-0093,Saidi,Hatim,G3,2024
+ETU-0094,Rahmouni,Douae,G4,2024
+ETU-0095,Naciri,Meryem,G4,2024
+ETU-0096,El Khatib,Yasmine,G4,2024
+ETU-0097,Marzouki,Rayane,G4,2024
+ETU-0098,Saidi,Nour,G4,2024
+ETU-0099,Raji,Marouane,G4,2024
+ETU-0100,Zerouali,Ilyas,G4,2024
+ETU-0101,Hajji,Mohamed,G4,2024
+ETU-0102,Ouazzani,Loubna,G4,2024
+ETU-0103,Marzouki,Lina,G4,2024
+ETU-0104,Berrada,Youssef,G4,2024
+ETU-0105,Ait Lahcen,Adil,G4,2024
+ETU-0106,Haddad,Douae,G4,2024
+ETU-0107,Amrani,Aya,G4,2024
+ETU-0108,Kettani,Nisrine,G4,2024
+ETU-0109,Benjelloun,Walid,G4,2024
+ETU-0110,Essaadi,Loubna,G4,2024
+ETU-0111,Haddad,Omar,G4,2024
+ETU-0112,Tahiri,Omar,G4,2024
+ETU-0113,Bennani,Nisrine,G4,2024
+ETU-0114,Zerouali,Adam,G4,2024
+ETU-0115,Raji,Achraf,G4,2024
+ETU-0116,Bouchta,Hamza,G4,2024
+ETU-0117,Berrada,Nabil,G4,2024
+ETU-0118,Berrada,Hamza,G4,2024
+ETU-0119,Saidi,Khadija,G4,2024
+ETU-0120,Cherkaoui,Soufiane,G4,2024
+ETU-0121,Kabbaj,Manal,G4,2024
+ETU-0122,Lahlou,Ali,G4,2024

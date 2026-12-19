@@ -1,0 +1,25 @@
+code,intitule,semestre,coefficient,volume_horaire,enseignant,domaine
+M101,Analyse 1,S1,3,56,Pr. N. Bensaid,maths
+M102,Algèbre linéaire,S1,2,42,Pr. K. El Ouardi,maths
+M103,Algorithmique et programmation C,S1,3,56,Pr. S. Alami,info
+M104,Architecture des ordinateurs,S1,2,42,Pr. M. Chafik,info
+M105,Anglais 1,S1,1,28,Pr. L. Berrahou,langues
+M106,Techniques d'expression,S1,1,28,Pr. A. Moutaouakil,humaines
+M201,Analyse 2,S2,3,56,Pr. N. Bensaid,maths
+M202,Probabilités et statistiques,S2,2,42,Pr. H. Lazrak,maths
+M203,Structures de données,S2,3,56,Pr. S. Alami,info
+M204,Systèmes d'exploitation,S2,2,42,Pr. R. Doukkali,info
+M205,Anglais 2,S2,1,28,Pr. L. Berrahou,langues
+M206,Gestion de projet,S2,1,28,Pr. F. Squalli,humaines
+M301,Bases de données,S3,3,56,Pr. Y. Benkirane,info
+M302,Réseaux informatiques,S3,2,42,Pr. R. Doukkali,info
+M303,Programmation orientée objet,S3,3,56,Pr. I. Zouhair,info
+M304,Recherche opérationnelle,S3,2,42,Pr. H. Lazrak,maths
+M305,Anglais 3,S3,1,28,Pr. L. Berrahou,langues
+M306,Économie de l'entreprise,S3,1,28,Pr. F. Squalli,humaines
+M401,Développement web,S4,3,56,Pr. O. Fadili,info
+M402,Génie logiciel,S4,2,42,Pr. I. Zouhair,info
+M403,Administration systèmes,S4,2,42,Pr. R. Doukkali,info
+M404,Introduction à l'apprentissage automatique,S4,3,56,Pr. K. El Ouardi,maths
+M405,Anglais 4,S4,1,28,Pr. L. Berrahou,langues
+M406,Droit du numérique,S4,1,28,Pr. A. Moutaouakil,humaines
